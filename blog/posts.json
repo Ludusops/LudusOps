@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-21T14:21:06.226Z",
+  "updated": "2026-11-22T14:12:45.859Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -18,6 +18,15 @@
       "lang": "en",
       "date": "2026-11-25T14:00:00.000Z",
       "excerpt": "Adam Julien has a rule about Fridays. \"I never want to put anything live on a Friday and then be gone for the weekend,\" he says. He is a marketing coordinator at Panoramic Properties, with some programming experience and a background in game development.…"
+    },
+    {
+      "id": "1xzmknq",
+      "title": "[Podcast] Exploring The Intelligent Endpoint",
+      "url": "https://www.ciodive.com/spons/podcast-exploring-the-intelligent-endpoint/829883/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-11-22T10:45:44.000Z",
+      "excerpt": "Discover how AI-powered PCs, Intel AMT, and Kyndryl’s managed services are reshaping endpoint management to create a smarter, more secure, and resilient workplace."
     },
     {
       "id": "ij1afm",
@@ -891,15 +900,6 @@
       "lang": "en",
       "date": "2026-11-18T17:59:26.000Z",
       "excerpt": "Waymo paused US freeway rides after a California DMV order. See what triggered the restriction, which markets are affected, and what riders should check."
-    },
-    {
-      "id": "yqok97",
-      "title": "Amazon’s first Puerto Rico delivery station speeds up shipping",
-      "url": "https://www.supplychaindive.com/news/amazons-first-puerto-rico-delivery-station-speeds-up-shipping/874996/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-11-18T17:35:00.000Z",
-      "excerpt": "The 100,000-square-foot site can bring delivery time down to about two days for customers in the San Juan metro area, compared to two weeks."
     }
   ]
 }
