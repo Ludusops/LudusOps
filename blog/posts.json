@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-25T16:54:20.002Z",
+  "updated": "2026-11-26T16:31:26.169Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,168 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1gx8xug",
+      "title": "Jesús Monleón y Holded: las decisiones detrás de una inversión extraordinaria",
+      "url": "https://www.iebschool.com/hub/jesus-monleon-holded-podcast/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-11-26T14:18:34.000Z",
+      "excerpt": "Jesús Monleón revisa su inversión en Holded: dudas iniciales, ventas parciales, nuevas rondas y el riesgo de confundir un acierto con una receta. Podcast de archivo de SeedRocket."
+    },
+    {
+      "id": "1t2xb9s",
+      "title": "Plantilla para comparar tres programas de IA",
+      "url": "https://www.iebschool.com/hub/plantilla-comparar-programas-ia/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-11-26T14:16:17.000Z",
+      "excerpt": "Descarga una ficha imprimible para comparar tres programas de IA y aprende a completarla con criterios y evidencias."
+    },
+    {
+      "id": "1ngj73o",
+      "title": "What CIOs use to build an agentic enterprise",
+      "url": "https://www.cio.com/article/4253028/what-cios-use-to-build-an-agentic-enterprise.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-11-26T10:00:00.000Z",
+      "excerpt": "At Bloomberg’s recent Building the Agentic Enterprise summit, in partnership with HPE, it was apparent that while most businesses and IT leaders are in the early stages of agentic AI, few have moved beyond pilots and well-fenced use cases. CIOs are clear that…"
+    },
+    {
+      "id": "iccy9p",
+      "title": "The patient safety divide: When cyber threats become clinical hazards",
+      "url": "https://www.cio.com/article/4253385/the-patient-safety-divide-when-cyber-threats-become-clinical-hazards.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-11-25T20:08:48.000Z",
+      "excerpt": "Walk into any modern hospital, and the convergence of physical care and digital infrastructure is everywhere. From smart HVAC systems maintaining negative pressure in isolation wards to internet-connected infusion pumps and robotic surgical assistants, modern…"
+    },
+    {
+      "id": "y8fn8b",
+      "title": "Nvidia 621.40 Targets SSD-Writing Bug: Which GPUs Are Affected?",
+      "url": "https://www.techrepublic.com/article/news-nvidia-621-40-ssd-write-bug-fix-affected-gpus/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T19:39:34.000Z",
+      "excerpt": "Nvidia's 621.40 driver includes another fix for excessive SSD writes after its earlier hotfix left some users reporting problems. Here's which GPUs have reports and how to check your system."
+    },
+    {
+      "id": "967g5c",
+      "title": "Google Search Can Now Access Your Wallet Data: How Personal Intelligence Works",
+      "url": "https://www.techrepublic.com/article/news-google-search-wallet-data-personal-intelligence/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T19:20:17.000Z",
+      "excerpt": "Google Search can now use connected Wallet data to personalize financial advice. Here's how to enable the feature, what Google does with your information, and which privacy settings to review."
+    },
+    {
+      "id": "a0u5se",
+      "title": "Claude Turns Artifacts Into Desktop Apps: What Changes on Mac and Windows",
+      "url": "https://www.techrepublic.com/article/news-claude-artifacts-desktop-apps/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T18:58:26.000Z",
+      "excerpt": "Claude can turn artifacts into Mac and Windows apps. Learn what permissions they can request, what IT can control, and how to run a pilot with limited access."
+    },
+    {
+      "id": "w8917x",
+      "title": "Huawei Mate X8: Price, Release Dates and Specs",
+      "url": "https://www.techrepublic.com/article/news-huawei-mate-x8-price-specs-apac-china/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T18:43:40.000Z",
+      "excerpt": "The Huawei Mate X8 starts at CNY 12,999 in China. Compare release dates, specs and the Collector’s Edition, plus what to check before importing."
+    },
+    {
+      "id": "1sh3nna",
+      "title": "Molson Coors, Primo Brands use fuel hedging to tackle logistics costs",
+      "url": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-11-25T18:41:00.000Z",
+      "excerpt": "While fuel hedging can offer predictability, it can also be costly and difficult to execute, experts said."
+    },
+    {
+      "id": "1fytt9s",
+      "title": "Samsung Odyssey G6 Hits 1,100Hz at 720p: $899.99 Price and Release Date",
+      "url": "https://www.techrepublic.com/article/news-samsung-odyssey-g6-1100hz-monitor-price-specs/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T18:32:42.000Z",
+      "excerpt": "Samsung's Odyssey G6 reaches 1,100Hz at 720p, but its native QHD mode tops out at 600Hz. Here's what the $899.99 monitor offers and when it arrives."
+    },
+    {
+      "id": "1k61v68",
+      "title": "Apple Is Reportedly Testing macOS on iPads: What It Means for the Future of Mobile Computing",
+      "url": "https://www.techrepublic.com/article/news-apple-macos-ipad-testing-mobile-computing/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T18:20:29.000Z",
+      "excerpt": "Apple is reportedly running macOS on iPads internally. Explore what this means for mobile computing, professional workflows, and the future of iPadOS."
+    },
+    {
+      "id": "dq9tds",
+      "title": "Nintendo Switch 2 Black Friday Deals: Is the $50 Discount Worth It?",
+      "url": "https://www.techrepublic.com/article/news-nintendo-switch-2-black-friday-deals-2026/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T18:03:22.000Z",
+      "excerpt": "Nintendo Switch 2 Black Friday deals offer $50 off the Mario Kart World bundle. Compare actual savings, upgrade costs, and whether it's worth buying."
+    },
+    {
+      "id": "1k64681",
+      "title": "Dell Q3 FY27 AI Server Revenue Hits $22B as Backlog Tops $132B",
+      "url": "https://www.techrepublic.com/article/news-dell-ai-server-revenue-q3-fy27-backlog/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-25T17:49:22.000Z",
+      "excerpt": "Dell's AI server revenue rose 291% to $22 billion in Q3 FY27, while its backlog reached $132.3 billion. Here's what the updated forecasts and delivery claims mean for IT buyers."
+    },
+    {
+      "id": "iyw9bq",
+      "title": "Qnity to pay $840M for adhesive maker’s electronics segment",
+      "url": "https://www.manufacturingdive.com/news/qnity-meridian-adhesives-group-electronics-business-semiconductor/875685/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-11-25T17:28:53.000Z",
+      "excerpt": "The addition of Meridian Adhesive Group’s electronics unit aims to bolster the Dupont spinoff’s financial position in highly competitive end markets, including AI data centers, semiconductor equipment, aerospace and defense."
+    },
+    {
+      "id": "blw4jm",
+      "title": "Deere posts 15% decline in tractor business, offers optimistic outlook",
+      "url": "https://www.manufacturingdive.com/news/deere-posts-q4-2026-decline-tractor-business-optimistic-outlook-2027/875763/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-11-25T17:11:00.000Z",
+      "excerpt": "Its overall earnings dip was partially offset by positive construction and small farm equipment sales driven by data center projects and livestock market demand."
+    },
+    {
+      "id": "126kpmj",
+      "title": "OpenAI, Cisco debut tool that lets AI agents safely block vulnerability exploitation",
+      "url": "https://www.ciodive.com/news/ai-vulnerability-openai-cisco-shirudo-linux/875774/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-11-25T17:09:00.000Z",
+      "excerpt": "The new framework can provide temporary protection while organizations test patches."
+    },
+    {
+      "id": "1if4za5",
+      "title": "US readies tariffs over manufacturing capacity, production concerns",
+      "url": "https://www.manufacturingdive.com/news/us-readies-tariffs-manufacturing-capacity-production-concerns-china/875784/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-11-25T16:54:00.000Z",
+      "excerpt": "The proposed levies, ranging from 15% to 35%, target goods from China, the European Union and 12 other partners following a Section 301 probe earlier this year."
+    },
+    {
+      "id": "1d3g61i",
+      "title": "Dole Packaged Foods to lay off over 400 workers amid plant closures",
+      "url": "https://www.fooddive.com/news/Dole-closing-plants-california-fruit-layoffs/875787/",
+      "source": "Food Dive",
+      "lang": "en",
+      "date": "2026-11-25T16:49:39.000Z",
+      "excerpt": "The company, owned by Japan-based Itochu, said shuttering two California facilities will streamline its supply chain and ensure \"long-term competitiveness.”"
     },
     {
       "id": "1vv14m5",
@@ -279,6 +441,15 @@
       "lang": "en",
       "date": "2026-11-25T09:00:00.000Z",
       "excerpt": "As a CTO, I’ve found that building AI automations gives me a better understanding of what I’m asking my team to do. I’ve spent the past year building four iterations of an AI agent designed to route customer issues to the right engineering team. The first…"
+    },
+    {
+      "id": "15kbob3",
+      "title": "Pipedream Workflows is shutting down: How to export workflows and move to Zapier",
+      "url": "https://zapier.com/blog/pipedream-workflows",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-11-25T05:00:00.000Z",
+      "excerpt": "Pipedream Workflows is shutting down on March 31, 2027, along with String, Pipedream's AI agent builder. Pipedream will permanently delete all Workflows data by April 30, 2027. If you have workflows running there, you'll need to export them and rebuild them…"
     },
     {
       "id": "1qli9mj",
@@ -729,177 +900,6 @@
       "lang": "en",
       "date": "2026-11-23T18:17:04.000Z",
       "excerpt": "Organizations are redefining CRM with AI-enabled systems that deliver highly personalized, responsive customer experiences and create competitive advantage. Yet technology on its own isn’t enough to power the transition. Organizations need a partner willing…"
-    },
-    {
-      "id": "w29d0s",
-      "title": "From PLCs to AI: How Rockwell Automation is evolving in the digital age",
-      "url": "https://www.manufacturingdive.com/news/how-rockwell-automation-evolving-digital-age-plcs-ai-orchestration/875468/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-11-23T17:02:00.000Z",
-      "excerpt": "The company previewed its digital orchestration platform at its automation fair in Boston last week. It also recently expanded its digital twins, computing and robotics capabilities."
-    },
-    {
-      "id": "1wirf4s",
-      "title": "When a cyber vulnerability becomes a production risk",
-      "url": "https://www.manufacturingdive.com/spons/when-a-cyber-vulnerability-becomes-a-production-risk/875400/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-11-23T16:50:04.000Z",
-      "excerpt": "Your production line can't wait for a cyber incident. But can it afford an emergency patch?"
-    },
-    {
-      "id": "1xvkgib",
-      "title": "House likely to pass permitting bill with minimal changes: NAM",
-      "url": "https://www.manufacturingdive.com/news/house-passage-permitting-bill-likely-minimal-changes-nam/875349/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-11-23T16:37:00.000Z",
-      "excerpt": "The Bipartisan American Affordability and Jobs Act will make permitting much faster and cheaper for manufacturers, industry groups say."
-    },
-    {
-      "id": "4k2si3",
-      "title": "Fareway makes 4 C-suite changes",
-      "url": "https://www.grocerydive.com/news/fareway-announces-internal-promotions-csuite-executives/875458/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-11-23T16:31:00.000Z",
-      "excerpt": "The Midwestern grocer’s nine appointments include a new CIO and chief merchandising officer."
-    },
-    {
-      "id": "hg88cz",
-      "title": "More than a Store: Why grocers need to become trendsetters",
-      "url": "https://www.grocerydive.com/news/more-than-a-store-grocers-trends-social-media/828548/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-11-23T16:28:00.000Z",
-      "excerpt": "From tiramisu ravioli to purple sweet potato pie, retailers are tapping into viral flavors and products to entice shoppers."
-    },
-    {
-      "id": "12kctvz",
-      "title": "Harps names 2 C-suite executives",
-      "url": "https://www.grocerydive.com/news/harps-executive-promotions-cfo-cmo-grocery-supermarkets/875459/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-11-23T16:10:00.000Z",
-      "excerpt": "The employee-owned supermarket operator appointed a new CFO and a chief marketing officer as well as a vice president of operations."
-    },
-    {
-      "id": "1w0bzga",
-      "title": "Best Buy taps AI platform for supplier insights",
-      "url": "https://www.supplychaindive.com/news/best-buy-taps-ai-platform-for-supplier-insights/875211/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-11-23T16:05:59.000Z",
-      "excerpt": "The retailer is teaming up with Circana to gain visibility for more effective planning and informed decisions."
-    },
-    {
-      "id": "1yhm1vi",
-      "title": "Post Holdings chairman takes medical leave of absence",
-      "url": "https://www.fooddive.com/news/post-holdings-chairman-medical-leave-of-absence-cereal-bellring-brands/875456/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-11-23T16:00:00.000Z",
-      "excerpt": "Rob Vitale, the cereal giant’s former CEO, is also temporarily stepping away from the top board position at BellRing Brands."
-    },
-    {
-      "id": "1f04onp",
-      "title": "Saputo invests $600M to expand high-protein dairy",
-      "url": "https://www.fooddive.com/news/saputo-600m-manufacturing-protein-whey-cottage-cheese/875475/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-11-23T15:57:00.000Z",
-      "excerpt": "The investment will help the cheesemaker take advantage of opportunities in categories including cottage cheese and functional beverages."
-    },
-    {
-      "id": "1inm2ww",
-      "title": "7-Eleven taps grocery industry veterans for key C-suite roles",
-      "url": "https://www.grocerydive.com/news/7-eleven-taps-grocery-industry-veterans-for-key-c-suite-roles/875457/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-11-23T15:53:24.000Z",
-      "excerpt": "Scott Neal, formerly of Sprouts Farmers Market, and Keith Nicks, who worked for Ahold Delhaize USA, join as chief merchandising officer and chief growth officer, respectively."
-    },
-    {
-      "id": "1afrmxk",
-      "title": "How restaurant operators can decrease real estate costs",
-      "url": "https://www.restaurantdive.com/news/restaurant-real-estate-cost-savings-lease-renewals/873113/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-11-23T15:36:02.000Z",
-      "excerpt": "Restaurant owners should engage with landlords well before lease renewals to negotiate concessions, get better terms and discuss ways to lower rent."
-    },
-    {
-      "id": "f9u9xx",
-      "title": "Jensen Huang returns as CEO of Nvidia",
-      "url": "https://www.cio.com/article/4252139/jensen-huang-returns-as-ceo-of-nvidia-2.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-23T15:30:46.000Z",
-      "excerpt": "Nvidia’s board of directors announced Monday that Jensen Huang has been reinstated as CEO of the company. Huang resigned on November 12 after it was revealed that he had had multiple extramarital affairs, including with a woman who is being identified as a…"
-    },
-    {
-      "id": "vj0wfz",
-      "title": "Walgreens scales micro-fulfillment strategy with Pennsylvania site",
-      "url": "https://www.supplychaindive.com/news/walgreens-scales-micro-fulfillment-strategy-with-pennsylvania-site/875245/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-11-23T15:19:16.000Z",
-      "excerpt": "The 68,000-square-foot Allentown facility can process more than 28 million prescriptions annually and will serve nearly 650 Walgreens stores."
-    },
-    {
-      "id": "1dosouf",
-      "title": "Tractor Supply boosts same-day delivery options",
-      "url": "https://www.supplychaindive.com/news/tractor-supply-boosts-same-day-delivery-options/875304/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-11-23T15:06:22.000Z",
-      "excerpt": "The retailer is growing its delivery offerings at the same time Amazon is expanding its rural delivery network."
-    },
-    {
-      "id": "kypace",
-      "title": "USDA faces lawsuit over remaining state SNAP waivers",
-      "url": "https://www.fooddive.com/news/usda-lawsuit-18-state-snap-food-restriction-waivers/875341/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-11-23T14:39:00.000Z",
-      "excerpt": "The class action suit comes a few months after a federal district court blocked five other state waivers."
-    },
-    {
-      "id": "1idz2fw",
-      "title": "Add-backs: The hidden costs of buying a restaurant",
-      "url": "https://www.restaurantdive.com/news/leo-johns-add-backs-sba-lending-rules/874968/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-11-23T14:19:00.000Z",
-      "excerpt": "A seller’s add-backs, such as a family member and the owner’s salaries, may not survive lender scrutiny if not properly documented, writes Leo Johns of CapitalAx Commercial Lending."
-    },
-    {
-      "id": "1679zsz",
-      "title": "Starbucks inventory availability at ‘all-time high’ with daily deliveries, CEO says",
-      "url": "https://www.restaurantdive.com/news/starbucks-inventory-availability-at-all-time-high-with-daily-deliveries/875178/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-11-23T14:10:00.000Z",
-      "excerpt": "The coffeehouse chain has been testing a 24-hour operating model to improve inventory availability and build a faster, more reliable supply chain."
-    },
-    {
-      "id": "hu2pqg",
-      "title": "How Lego is leveraging automation with its latest Portugal factory",
-      "url": "https://www.manufacturingdive.com/news/lego-group-coo-carsten-rasmussen-manufacturing-portugal-virginia/875444/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-11-23T13:20:07.000Z",
-      "excerpt": "COO Carsten Rasmussen also discussed the toy brick maker’s upcoming U.S. plant set to open soon and what it has in store for 2027."
-    },
-    {
-      "id": "1kt6j5n",
-      "title": "How CIOs can keep tech updates from bringing systems down",
-      "url": "https://www.ciodive.com/news/cios-tech-updates-prevent-outages/875406/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-11-23T12:00:00.000Z",
-      "excerpt": "Due diligence, testing and dedicated processes can keep organizations from experiencing challenges when updating legacy systems."
     }
   ]
 }
