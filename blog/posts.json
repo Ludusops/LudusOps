@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T16:31:26.169Z",
+  "updated": "2026-11-27T16:17:27.988Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,96 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "12wy5qd",
+      "title": "Why SAP’s second 10,000-job overhaul in two years matters to CIOs",
+      "url": "https://www.cio.com/article/4253973/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-11-27T12:11:37.000Z",
+      "excerpt": "When SAP restructured roughly 10,000 roles in 2024, executives framed the move as a workforce transformation designed to prepare the company for cloud computing and AI. Two years later, SAP is reportedly considering eliminating another 10,000 positions, but…"
+    },
+    {
+      "id": "l52k4u",
+      "title": "How Adesso defies the AI cost spiral",
+      "url": "https://www.cio.com/article/4250252/how-adesso-is-coping-with-the-ai-cost-spiral.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-11-27T10:00:00.000Z",
+      "excerpt": "With the switch to agent-based software development, token consumption at Adesso increased exponentially, forcing the company to rethink its approach. According to a recent KPMG study, while many companies have implemented initial measures to manage AI spend,…"
+    },
+    {
+      "id": "oc8wdx",
+      "title": "XPENG’s WorldGPT: One AI Model for Cars, Robots, and Drones",
+      "url": "https://www.techrepublic.com/article/news-xpeng-worldgpt-physical-ai-apac-china/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T19:38:54.000Z",
+      "excerpt": "XPENG’s WorldGPT learns from six types of machines, including cars and drones. See what its benchmarks show and what businesses should test before deployment."
+    },
+    {
+      "id": "12ebb6m",
+      "title": "New York’s AI Chatbot Toy Ban: Which Toys Are Covered",
+      "url": "https://www.techrepublic.com/article/news-new-york-ai-chatbot-toy-ban/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T19:30:56.000Z",
+      "excerpt": "New York’s five-year ban on toys with AI companions starts Feb. 22, 2027. See which toys are covered and what the law means for retailers and toy makers."
+    },
+    {
+      "id": "zcwex1",
+      "title": "Fake Roblox Cheats Can Steal Passwords and Browser Sessions",
+      "url": "https://www.techrepublic.com/article/news-fake-roblox-cheats-malware/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T19:00:00.000Z",
+      "excerpt": "Fake Roblox cheat downloads can steal passwords and browser sessions. Here’s what Windows users and IT teams should do if someone runs a fake installer."
+    },
+    {
+      "id": "1n016jx",
+      "title": "Anthropic Launches Claude Ship to Review, Fix and Approve GitHub Pull Requests",
+      "url": "https://www.techrepublic.com/article/news-anthropic-claude-ship-github-pull-requests/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T18:59:52.000Z",
+      "excerpt": "Anthropic's Claude Ship brings AI-powered reviews, fixes, and approvals to GitHub pull requests. Here's how its three agents work, what they cost, and where human reviewers remain essential."
+    },
+    {
+      "id": "9igfta",
+      "title": "Motorola Edge 70 Neo vs. Edge 70 Pro: Which Is Better for Indian Buyers?",
+      "url": "https://www.techrepublic.com/article/news-motorola-edge-70-neo-vs-edge-70-pro-india-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T18:41:18.000Z",
+      "excerpt": "Compare the Motorola Edge 70 Neo and Edge 70 Pro on price, performance, cameras, battery, and durability to find the better buy in India."
+    },
+    {
+      "id": "1ek9x24",
+      "title": "Cloudflare Launches Search for Agents Beta: What Site Owners Should Check",
+      "url": "https://www.techrepublic.com/article/news-cloudflare-search-for-agents-website-index/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T18:31:43.000Z",
+      "excerpt": "Cloudflare’s Search for Agents beta lets site owners offer AI agents a searchable index. See what gets crawled, how results refresh, and when billing starts."
+    },
+    {
+      "id": "1up27vd",
+      "title": "Anthropic Lets MCP Servers Ship Skills and Run Background Tasks in Claude",
+      "url": "https://www.techrepublic.com/article/news-anthropic-claude-mcp-skills-background-tasks/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T18:22:27.000Z",
+      "excerpt": "Anthropic is expanding Claude's MCP integrations with reusable skills, background tasks, and interactive approvals. Here's how the new capabilities work, who can use them, and what developers should test."
+    },
+    {
+      "id": "15ly7r0",
+      "title": "FCC Clears SpaceX’s Million-Satellite AI Plan: What Has to Happen Next?",
+      "url": "https://www.techrepublic.com/article/news-spacex-starmind-fcc-orbital-ai-satellites/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-26T18:20:58.000Z",
+      "excerpt": "The FCC cleared SpaceX to deploy up to 1 million Starmind satellites. See the rollout deadlines and what orbital AI would need to prove for businesses."
     },
     {
       "id": "1gx8xug",
@@ -810,96 +900,6 @@
       "lang": "en",
       "date": "2026-11-24T07:00:00.000Z",
       "excerpt": "We use software to make our lives easier. But these tools—just like the businesses and people who use them—often come with their own quirks. They might not format things just how you like it, for example. Or they might be missing a key feature or two that you…"
-    },
-    {
-      "id": "1ury1ik",
-      "title": "Zapier examples: Ways to use automation at work",
-      "url": "https://zapier.com/blog/zapier-automation-examples",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-11-24T07:00:00.000Z",
-      "excerpt": "When you want to get more done and have more impact at work, automation can help. Zapier helps you turn your tools into powerful processes. Whether you need to automate a simple task or build an entire automated system, you can do it all on Zapier. We've…"
-    },
-    {
-      "id": "ruqv2c",
-      "title": "5 systems you should automate today",
-      "url": "https://zapier.com/blog/what-you-should-automate",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-11-24T06:00:00.000Z",
-      "excerpt": "The people on your team have extraordinary ideas. But their brilliance can't surface, much less get deployed at scale, if everyone's bogged down with disconnected tools and colorless operational work. Unless they delegate that work to Zapier, that is. On our…"
-    },
-    {
-      "id": "16ux8gg",
-      "title": "Which AI models can you automate on Zapier? (OpenAI, Anthropic, Google, Moonshot AI, Z.ai, and more)",
-      "url": "https://zapier.com/blog/ai-models-on-zapier",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-11-24T05:00:00.000Z",
-      "excerpt": "Staying up to date on the latest AI models is like trying to keep my house vacuumed in the height of my dog's shedding season (a losing battle). New AI models drop practically every week, and it's not exactly obvious which ones deserve a spot in your…"
-    },
-    {
-      "id": "6cpzzw",
-      "title": "What is Google Gemini?",
-      "url": "https://zapier.com/blog/google-gemini",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-11-24T04:00:00.000Z",
-      "excerpt": "Google has been in its \"Gemini era\" for a couple years now, and while the confusing rebrandings have slowed, everything else continues to improve at a rapid pace. Gemini is the name Google gave to its current generation family of multimodal AI models, but in…"
-    },
-    {
-      "id": "17jxua6",
-      "title": "OpenAI Agent Builder is shutting down: How to export your workflows and move to Zapier",
-      "url": "https://zapier.com/blog/openai-agent-builder-alternatives",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-11-24T00:00:00.000Z",
-      "excerpt": "OpenAI is shutting down Agent Builder on November 30, 2026, so if you built workflows there, you've got a short window to get them out. And inconveniently, OpenAI hands you Agents SDK code on the way out, not a workflow you can open in another tool. Here's…"
-    },
-    {
-      "id": "1fjt2q6",
-      "title": "Trump signs Common Cents bill",
-      "url": "https://www.grocerydive.com/news/trump-signs-common-cents-bill/875493/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-11-23T23:04:00.000Z",
-      "excerpt": "The new law gives grocers and other merchants a legal basis for rounding retail cash transactions as pennies disappear."
-    },
-    {
-      "id": "fqgv0r",
-      "title": "Williams-Sonoma seeks efficiencies, personalization through AI",
-      "url": "https://www.ciodive.com/news/williams-sonoma-proprietary-ai-stack-/875551/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-11-23T21:13:44.000Z",
-      "excerpt": "The company’s in-house tech stack is helping it weather economic headwinds this year ahead of holiday shopping, its CEO Laura Alber said."
-    },
-    {
-      "id": "1sa9pe",
-      "title": "Nvidia CEO boomerang reinforces IT worries about AI risk exposure",
-      "url": "https://www.cio.com/article/4252245/nvidia-ceo-boomerang-reinforces-it-worries-about-ai-risk-exposure.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-23T20:36:15.000Z",
-      "excerpt": "Today’s move by the Nvidia board of directors is raising enterprise CIO concerns about AI over-reliance on one vendor, along with the question of whether boards can still effectively manage their CEOs, analysts and consultants said. Despite saying last week…"
-    },
-    {
-      "id": "1nvnbjd",
-      "title": "CrowdStrike to acquire Zscaler for $43.9B amid turbulent threat environment",
-      "url": "https://www.ciodive.com/news/crowdstrike-acquire-zscaler-439-billion-turbulent-threat/875524/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-11-23T19:10:00.000Z",
-      "excerpt": "The companies have partnered for years, but now will provide even stronger competition to compete for consolidated security customers."
-    },
-    {
-      "id": "tlhew2",
-      "title": "AI-powered, customer-first thinking drives CRM advantage",
-      "url": "https://www.cio.com/article/4251704/ai-powered-customer-first-thinking-drives-crm-advantage.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-23T18:17:04.000Z",
-      "excerpt": "Organizations are redefining CRM with AI-enabled systems that deliver highly personalized, responsive customer experiences and create competitive advantage. Yet technology on its own isn’t enough to power the transition. Organizations need a partner willing…"
     }
   ]
 }
