@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T16:17:27.988Z",
+  "updated": "2026-11-28T15:11:05.425Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,87 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "6vxvr9",
+      "title": "Entrepreneur Day de IEBS: ediciones y ponencias",
+      "url": "https://www.iebschool.com/hub/entrepreneur-day-iebs-creacion-empresas/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-11-28T07:31:03.000Z",
+      "excerpt": "Archivo de ediciones del Entrepreneur Day de IEBS, con ponencias sobre validación, equipo y financiación, y aprendizajes para aplicar a tu proyecto."
+    },
+    {
+      "id": "1g355lo",
+      "title": "OpenAI Combines ChatGPT and Codex Usage Limits: What Changes for Paid Users",
+      "url": "https://www.techrepublic.com/article/chatgpt-codex-shared-usage-limits/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T16:07:25.000Z",
+      "excerpt": "ChatGPT and Codex will share a usage allowance on Plus, Pro, and Business starting in December. See what counts, where to check usage, and what happens at the limit."
+    },
+    {
+      "id": "8ug9on",
+      "title": "X Rolls Out Parental Controls for Teens: How Account Linking Works",
+      "url": "https://www.techrepublic.com/article/news-x-parental-controls-teens/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T15:21:45.000Z",
+      "excerpt": "X is rolling out parental controls for teens ages 13 to 17. See how families can link accounts, set daily time limits, and manage followers and messages."
+    },
+    {
+      "id": "1bndlh4",
+      "title": "Google Humanity’s First Exam AI Benchmark Explained",
+      "url": "https://www.techrepublic.com/article/news-google-humanitys-first-exam-ai-benchmark/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T15:14:15.000Z",
+      "excerpt": "Google DeepMind's Humanity's First Exam measures whether AI models consistently answer simple questions. Its first results reveal reliability gaps that single-answer accuracy can conceal."
+    },
+    {
+      "id": "dkg2f3",
+      "title": "This Week in Tech: Gemini Makes the Call, Nvidia Brings Back Huang, and Tidal Bans AI Tracks",
+      "url": "https://www.techrepublic.com/article/this-week-in-tech-gemini-makes-the-call-nvidia-brings-back-huang-and-tidal-bans-ai-tracks/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T15:01:15.000Z",
+      "excerpt": "See what you missed in Daily Tech Insider from Nov. 23–27."
+    },
+    {
+      "id": "5p0syv",
+      "title": "Huawei’s AI Memory Design Has Twice the Interface Width of Samsung’s HBM4",
+      "url": "https://www.techrepublic.com/article/news-huawei-high-bandwidth-memory-design-china-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T14:58:37.000Z",
+      "excerpt": "Huawei plans to detail a 4,096-bit high-bandwidth memory design at ISSCC 2027. Here’s how it compares with HBM4 and what AI infrastructure buyers should watch."
+    },
+    {
+      "id": "9rerdc",
+      "title": "PhonePe Eyes a $15 Billion IPO Valuation: Who Gets the Proceeds?",
+      "url": "https://www.techrepublic.com/article/news-phonepe-ipo-india-valuation-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T14:42:30.000Z",
+      "excerpt": "Walmart-backed PhonePe has reportedly revived its IPO plans, targeting a listing in early 2027 at a valuation of up to $15 billion through a secondary share sale."
+    },
+    {
+      "id": "1rutwkn",
+      "title": "Nvidia Cosmos 3 Nano 12GB VRAM Support: RTX 5070 Benchmarks",
+      "url": "https://www.techrepublic.com/article/news-nvidia-cosmos-3-nano-rtx-5070-12gb-vram/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T13:39:04.000Z",
+      "excerpt": "Nvidia's new offloading method brings Cosmos 3 Nano video generation to 12GB GPUs such as the RTX 5070, but its benchmark results reveal significant speed and system-memory trade-offs."
+    },
+    {
+      "id": "1coex3s",
+      "title": "Amazon Prime Video Uses AI to Upgrade More Than 60 Classic MGM Movies and Shows to HD",
+      "url": "https://www.techrepublic.com/article/news-amazon-prime-video-ai-upscaling-classic-mgm-movies-hd/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-11-27T13:03:09.000Z",
+      "excerpt": "Amazon is bringing more than 60 classic MGM movies and shows to HD using AI-assisted upscaling and human review. Here's how the technology works and where to find the enhanced titles."
     },
     {
       "id": "12wy5qd",
@@ -117,6 +198,15 @@
       "lang": "es",
       "date": "2026-11-26T14:16:17.000Z",
       "excerpt": "Descarga una ficha imprimible para comparar tres programas de IA y aprende a completarla con criterios y evidencias."
+    },
+    {
+      "id": "1bvjlks",
+      "title": "How to Improve Productivity By 375%: A Case Study On Getting Shit Done",
+      "url": "https://www.process.st/how-to-improve-productivity/",
+      "source": "Process.st",
+      "lang": "en",
+      "date": "2026-11-26T14:00:00.000Z",
+      "excerpt": "A first-person productivity case study on protecting focus time, building a repeatable routine, and measuring output. The post How to Improve Productivity By 375%: A Case Study On Getting Shit Done first appeared on Process Street | Compliance Operations…"
     },
     {
       "id": "1ngj73o",
@@ -810,96 +900,6 @@
       "lang": "en",
       "date": "2026-11-24T12:49:43.000Z",
       "excerpt": "Batch tools, live Excel takeoffs, and drawing comparison help AEC teams get through revisions faster in Revu."
-    },
-    {
-      "id": "gpujnm",
-      "title": "Experian’s AI strategy stresses visibility, cost control",
-      "url": "https://www.ciodive.com/news/experians-ai-strategy-stresses-visibility-cost-control/875564/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-11-24T12:00:00.000Z",
-      "excerpt": "The company’s enterprise control plane enables broader oversight while an AI gateway gives control over model traffic flow, Chief AI Officer Vijay Mehta said."
-    },
-    {
-      "id": "1uaa6q",
-      "title": "Your AI incident clock is already running. The US-China channel hasn’t said what starts it",
-      "url": "https://www.cio.com/article/4252273/your-ai-incident-clock-is-already-running-the-us-china-channel-hasnt-said-what-starts-it.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-24T12:00:00.000Z",
-      "excerpt": "On November 19 in Shenzhen, China, Xi Jinping told Donald Trump that the two countries should coordinate on AI security risks and “ensure AI always remains under human control,” according to China’s Foreign Ministry readout. The next day, Treasury Secretary…"
-    },
-    {
-      "id": "1ly1z6b",
-      "title": "The AI invoice is a governance signal most CIOs are failing to read",
-      "url": "https://www.cio.com/article/4252236/the-ai-invoice-is-a-governance-signal-most-cios-are-failing-to-read.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-24T11:00:00.000Z",
-      "excerpt": "Generative AI has fundamentally rewritten the expectations around enterprise software development. With coding assistants dramatically accelerating output, most IT leaders naturally assume outsourced development costs should be plummeting. Yet when the…"
-    },
-    {
-      "id": "1bwxgqt",
-      "title": "Ally Financial reinvents customer personas with agentic AI",
-      "url": "https://www.cio.com/article/4249853/ally-financial-reinvents-customer-personas-with-agentic-ai.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-24T10:01:00.000Z",
-      "excerpt": "When the bottom line depends on robust, personalized digital experiences, anticipating how customers and prospects will respond to new services or offerings or to changes in existing customer journeys is paramount. For that, leading organizations turn to…"
-    },
-    {
-      "id": "1yc95ha",
-      "title": "Changing the engine while flying: How to turn AI productivity gains into business transformation",
-      "url": "https://www.cio.com/article/4252232/changing-the-engine-while-flying-how-to-turn-ai-productivity-gains-into-business-transformation.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-24T10:00:00.000Z",
-      "excerpt": "I’ve seen plenty of companies roll out copilots and AI assistants and expect individual productivity gains to translate into enterprise-level results. But it doesn’t usually work that way. Those gains, while real, almost always fall short of expectations when…"
-    },
-    {
-      "id": "b5pjps",
-      "title": "More control, fewer dependencies: Why DORA is forcing a connectivity rethink",
-      "url": "https://www.cio.com/article/4252226/more-control-fewer-dependencies-why-dora-is-forcing-a-connectivity-rethink.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-11-24T09:00:00.000Z",
-      "excerpt": "If a bank spread its investments across several funds, only to find they were all heavily exposed to the same company, its risk team would have some difficult questions to answer. I think it’s high time CIOs brought that same level of curiosity and skepticism…"
-    },
-    {
-      "id": "1fkytsi",
-      "title": "Apple May Delay or Scrap Its OLED iMac, Report Says",
-      "url": "https://www.techrepublic.com/article/news-apple-oled-imac-delay/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-11-24T08:40:20.000Z",
-      "excerpt": "Apple may delay or cancel its OLED iMac, according to a supply chain report. Here’s what Mac buyers should check before their next desktop refresh."
-    },
-    {
-      "id": "tuvo4t",
-      "title": "GTA 6 Hits $3.79B on Day One as Comcast Sets a Traffic Record",
-      "url": "https://www.techrepublic.com/article/news-gta-6-launch-sales-comcast-traffic/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-11-24T08:34:48.000Z",
-      "excerpt": "Rockstar estimates $3.79 billion in first-day GTA 6 retail sales. At peak, the console launch accounted for 24% of traffic on Comcast’s network."
-    },
-    {
-      "id": "1l2ckf1",
-      "title": "Students Sue Omnilert Over False AI Gun Alert in Baltimore County",
-      "url": "https://www.techrepublic.com/article/news-omnilert-false-ai-gun-alert-lawsuit/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-11-24T08:26:41.000Z",
-      "excerpt": "Four current and former students sued Omnilert and Baltimore County after a canceled AI gun alert led to an armed police response at a Maryland high school."
-    },
-    {
-      "id": "1jdlx3s",
-      "title": "Workflow automation: What it is, why it matters, and how you can use it",
-      "url": "https://zapier.com/blog/workflow-automation",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-11-24T07:00:00.000Z",
-      "excerpt": "We use software to make our lives easier. But these tools—just like the businesses and people who use them—often come with their own quirks. They might not format things just how you like it, for example. Or they might be missing a key feature or two that you…"
     }
   ]
 }
