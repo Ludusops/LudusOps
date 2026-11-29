@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:11:05.425Z",
+  "updated": "2026-11-29T15:13:33.328Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -389,6 +389,15 @@
       "excerpt": "The grocer has issued layoff notices to an unspecified number of workers as part of a previously announced plan to cut about 3,000 positions during the next three years."
     },
     {
+      "id": "1825ord",
+      "title": "McCormick proposes Colman’s mustard sale to resolve UK concerns over Unilever deal",
+      "url": "https://www.fooddive.com/news/Mccormick-unilever-merger-antitrust-regulator/875743/",
+      "source": "Food Dive",
+      "lang": "en",
+      "date": "2026-11-25T16:00:00.000Z",
+      "excerpt": "A market regulator previously warned the transaction risks harming competitors in dry ingredients and sauces."
+    },
+    {
       "id": "zmpr4l",
       "title": "GPT-6.2 Protein Design: What the Lab Binding Data Show",
       "url": "https://www.techrepublic.com/article/news-gpt-6-2-protein-design-lab-binding-results/",
@@ -495,6 +504,15 @@
       "lang": "en",
       "date": "2026-11-25T14:00:00.000Z",
       "excerpt": "Adam Julien has a rule about Fridays. \"I never want to put anything live on a Friday and then be gone for the weekend,\" he says. He is a marketing coordinator at Panoramic Properties, with some programming experience and a background in game development.…"
+    },
+    {
+      "id": "iyg7o6",
+      "title": "4 Proven Ways to Improve Employee Accountability in the Workplace",
+      "url": "https://www.process.st/accountability-in-the-workplace/",
+      "source": "Process.st",
+      "lang": "en",
+      "date": "2026-11-25T14:00:00.000Z",
+      "excerpt": "Improve employee accountability with clear expectations, realistic capacity, visible workflow ownership, and outcome-focused review points. The post 4 Proven Ways to Improve Employee Accountability in the Workplace first appeared on Process Street |…"
     },
     {
       "id": "my0rcr",
@@ -882,24 +900,6 @@
       "lang": "en",
       "date": "2026-11-24T12:59:00.000Z",
       "excerpt": "Along with shifting to cooked-to-order burgers system-wide, the brand wants to lean into its heritage and push boundaries through marketing."
-    },
-    {
-      "id": "1rloeeq",
-      "title": "Tropical Smoothie powers expansion with strong supplier relationships, data strategy",
-      "url": "https://www.restaurantdive.com/news/tropical-smoothie-powers-expansion-with-strong-supplier-relationships-data/875248/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-11-24T12:57:55.000Z",
-      "excerpt": "The smoothie chain aims to go beyond transactional purchasing and account manager connections to drive new products and mitigate risk."
-    },
-    {
-      "id": "h1iy8u",
-      "title": "Bluebeam Revu Complete Takes the Busywork Out of Drawing Revisions",
-      "url": "https://www.techrepublic.com/article/bluebeam-revu-complete-1-year-subscription/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-11-24T12:49:43.000Z",
-      "excerpt": "Batch tools, live Excel takeoffs, and drawing comparison help AEC teams get through revisions faster in Revu."
     }
   ]
 }
