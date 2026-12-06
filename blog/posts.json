@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:17:41.945Z",
+  "updated": "2026-12-06T15:20:57.059Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,15 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "3msn4g",
+      "title": "Google Translate vs. AirPods Live Translation: Do You Really Need New Earbuds?",
+      "url": "https://www.techrepublic.com/article/news-google-translate-vs-airpods-live-translation/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-05T01:03:52.000Z",
+      "excerpt": "Google Translate works with the headphones you already own. See how it compares with AirPods Live Translation for travel, work, and two-way conversations."
     },
     {
       "id": "1p1ep29",
@@ -891,15 +900,6 @@
       "lang": "en",
       "date": "2026-12-02T15:08:49.000Z",
       "excerpt": "AWS Shared Kiro Crew lets developers hand off AI agent sessions and reuse review rules. See how shared access, billing, and a limited pilot work for IT teams."
-    },
-    {
-      "id": "x109a1",
-      "title": "How Duke’s is waking up a sleepy mayonnaise category with ‘twang’",
-      "url": "https://www.fooddive.com/news/dukes-mayo-Unilever-Hellmanns/873891/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-02T15:00:00.000Z",
-      "excerpt": "The 109-year-old condiment brand is bucking flat sales in the $2.9 billion mayo category with its unique flavor, shrewd marketing and rabid fan base."
     }
   ]
 }
