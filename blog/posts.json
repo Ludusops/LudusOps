@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:04:22.897Z",
+  "updated": "2026-12-11T22:58:16.421Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -11,6 +11,321 @@
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
     },
     {
+      "id": "o3rgzr",
+      "title": "Ohio senator assails Kroger over layoffs",
+      "url": "https://www.grocerydive.com/news/kroger-bernie-moreno-letter-layoffs-grocery-supermarkets/877075/",
+      "source": "Grocery Dive",
+      "lang": "en",
+      "date": "2026-12-11T22:42:00.000Z",
+      "excerpt": "The grocer’s move to cut thousands of corporate roles while adding jobs in India \"is a slap in the face to the American workers who built the company,” Sen. Bernie Moreno said in a letter to its CEO."
+    },
+    {
+      "id": "1bcnn31",
+      "title": "Why Estée Lauder is building a unified data hub",
+      "url": "https://www.ciodive.com/news/estee-lauder-builds-unified-data-hub/877145/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-11T20:20:29.000Z",
+      "excerpt": "The global beauty company wants to increase connectivity across its operating system as it implements a growth turnaround strategy."
+    },
+    {
+      "id": "kw09fs",
+      "title": "Microsoft discloses another vulnerability in widely used besieged system",
+      "url": "https://www.ciodive.com/news/microsoft-nemesiis-vulnerability-cybersccurity/877141/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-11T20:18:00.000Z",
+      "excerpt": "Thousands of organizations were already scrambling to contain fallout from NemesIIS. Now they have another problem to address."
+    },
+    {
+      "id": "1wgdww9",
+      "title": "Gofo restricts heavier package entry amid peak season volume surge",
+      "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-11T20:12:00.000Z",
+      "excerpt": "Shippers should \"make every effort to route\" affected parcels to other carriers during the holiday stretch, per a customer communication."
+    },
+    {
+      "id": "m6uvfo",
+      "title": "What CIOs need to know about AI safety",
+      "url": "https://www.cio.com/article/4259954/what-cios-need-to-know-about-ai-safety.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-11T20:09:03.000Z",
+      "excerpt": "AI safety is becoming a critical priority as organizations increasingly rely on AI to automate work and execute business processes. As AI systems gain greater autonomy, CIOs face a fundamental question: How can organizations safely expand their deployment of…"
+    },
+    {
+      "id": "1gcrm62",
+      "title": "Burger King’s Peanuts Pack drives nearly 50% traffic spike",
+      "url": "https://www.restaurantdive.com/news/burger-king-peanuts-pack-traffic-spiked-50-percent-placerai/877011/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-11T19:23:00.000Z",
+      "excerpt": "Placer.ai data revealed traffic levels remained in the double-digits following the Dec. 1 launch of the chain’s holiday meal, which sold out of Snoopy beanies within days."
+    },
+    {
+      "id": "mcmu31",
+      "title": "YouTuber’s Joyride candy brand says Mondelēz lawsuit seeks to ‘shut down fair competition’",
+      "url": "https://www.fooddive.com/news/joyride-candy-says-mondelez-lawsuit-hurts-competition/877086/",
+      "source": "Food Dive",
+      "lang": "en",
+      "date": "2026-12-11T19:00:00.000Z",
+      "excerpt": "The allegation comes a month after the food giant said Joyride was illegally copying its popular Sour Patch Kids."
+    },
+    {
+      "id": "12muf",
+      "title": "Xiaomi Watch 6 vs. Huawei Watch Air: What Does Your Money Actually Buy?",
+      "url": "https://www.techrepublic.com/article/news-xiaomi-watch-6-vs-huawei-watch-air-china-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T17:42:53.000Z",
+      "excerpt": "The Xiaomi Watch 6 and Huawei Watch Air both start at 2,499 yuan in China. Compare fit, battery ratings, and eSIM costs before deciding which to buy."
+    },
+    {
+      "id": "9t8cuz",
+      "title": "Credit Cards vs. Digital Wallets: Which Is Safer for Holiday Shopping?",
+      "url": "https://www.techrepublic.com/article/news-credit-cards-vs-digital-wallets-holiday-shopping/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T17:35:15.000Z",
+      "excerpt": "See when a digital wallet protects your card number, how US credit card disputes differ from wallet claims, and what to check before buying holiday gifts."
+    },
+    {
+      "id": "q0qdpq",
+      "title": "BMW to pay almost $24M for tariff evasion allegations",
+      "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-11T17:30:00.000Z",
+      "excerpt": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ."
+    },
+    {
+      "id": "1bcxg3e",
+      "title": "AWS Greenlight Can Block a Refund, but Customers Still Need an Answer, Expert Says",
+      "url": "https://www.techrepublic.com/article/news-aws-greenlight-ai-refund-promises/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T17:27:52.000Z",
+      "excerpt": "AWS Greenlight can block unauthorized refund actions. Here’s how IT teams can test whether an AI agent’s reply matches the latest status in the payment record."
+    },
+    {
+      "id": "14oq9oq",
+      "title": "Caviar Unveils an $81,000 Samsung Galaxy With an 18K Gold Back",
+      "url": "https://www.techrepublic.com/article/news-caviar-samsung-galaxy-18k-gold/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T17:22:11.000Z",
+      "excerpt": "Caviar made two custom Samsung Galaxy phones, including an $81,000 model with an 18-karat gold back. Here’s what to check before buying a modified phone."
+    },
+    {
+      "id": "kasqpg",
+      "title": "Google Lets US Shoppers Buy Straight From YouTube Ads",
+      "url": "https://www.techrepublic.com/article/news-youtube-ads-google-pay-checkout/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T17:10:32.000Z",
+      "excerpt": "Google is rolling out checkout in eligible US YouTube ads on phones and TVs. See how Google Pay works and what retailers should check before testing it."
+    },
+    {
+      "id": "1xodigz",
+      "title": "Vivo V80 FE vs Vivo V80: Is 3× Zoom Worth Paying More For?",
+      "url": "https://www.techrepublic.com/article/news-vivo-v80-fe-vs-vivo-v80-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T16:58:32.000Z",
+      "excerpt": "Compare the Vivo V80 FE and Vivo V80 in Pakistan and the Philippines. See what the 3× zoom, ultrawide camera and storage options mean for your purchase."
+    },
+    {
+      "id": "eu4tc3",
+      "title": "FY 2027 NDAA restricts exports of advanced semiconductors",
+      "url": "https://www.manufacturingdive.com/news/fy-2027-ndaa-restricts-exports-advanced-semiconductors-nvidia/876996/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-12-11T16:56:09.000Z",
+      "excerpt": "In the wake of the Nvidia scandal, both the House and the Senate versions of the National Defense Authorization Act have identical language to limit chip sales to China and other countries of concern."
+    },
+    {
+      "id": "1vqas3b",
+      "title": "Raytheon boosts radar production; General Matter adds uranium facility",
+      "url": "https://www.manufacturingdive.com/news/raytheon-general-matter-uranium-expansion-bassett-mechanical-ses-radix/877079/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-12-11T16:48:00.000Z",
+      "excerpt": "Additionally, Bassett Mechanical, Stored Energy Systems and Radix Wire & Cable announced manufacturing expansions."
+    },
+    {
+      "id": "1q05u6e",
+      "title": "McDonald’s sues operator over failed rent payments",
+      "url": "https://www.restaurantdive.com/news/mcdonalds-sues-springfield-missouri-franchisee/877064/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-11T16:46:00.000Z",
+      "excerpt": "The fast food chain claims a three-unit franchisee owes nearly $700,000 and has not vacated its restaurants after the franchise agreements were terminated."
+    },
+    {
+      "id": "1rsp1io",
+      "title": "Meta Edits Plus Subscription Adds 200GB Cloud Storage",
+      "url": "https://www.techrepublic.com/article/news-meta-edits-plus-200gb-cloud-storage/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T16:32:45.000Z",
+      "excerpt": "Meta's Edits app now offers 10GB of free cloud storage and a $4.99 monthly subscription with 200GB. Here's how the plans compare and where compatibility and AI limitations remain."
+    },
+    {
+      "id": "f8bsb9",
+      "title": "Gemini in Chrome Skills Now Apply Automatically, Google Says",
+      "url": "https://www.techrepublic.com/article/news-gemini-chrome-automatic-skills-update/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T16:08:01.000Z",
+      "excerpt": "Google's latest Gemini in Chrome update lets users create reusable Skills through conversation, attach reference files, and have Gemini apply saved instructions automatically. Here's how to create and manage Skills, control automatic activation, and check…"
+    },
+    {
+      "id": "1119z60",
+      "title": "Food and beverage giants undergo wave of restructuring",
+      "url": "https://www.fooddive.com/news/food-bev-restructuring-hershey-general-mills/877068/",
+      "source": "Food Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:57:00.000Z",
+      "excerpt": "From Hershey to General Mills, companies are taking more aggressive steps to reorganize their businesses to jumpstart growth and improve profitability."
+    },
+    {
+      "id": "1ll4oe7",
+      "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
+      "url": "https://www.restaurantdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877089/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:55:00.000Z",
+      "excerpt": "The multiyear contract renewal gives the value-focused QSR a larger presence at NFL international games, which are also expanding."
+    },
+    {
+      "id": "1x5hrbi",
+      "title": "The Friday Checkout: Trader Joe’s magic extends beyond groceries",
+      "url": "https://www.grocerydive.com/news/the-friday-checkout-trader-joes-magic-extends-beyond-groceries/877039/",
+      "source": "Grocery Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:53:42.000Z",
+      "excerpt": "The chain’s holiday totes and revamped beauty products are driving traffic to its stores during a key time of the year."
+    },
+    {
+      "id": "7allkx",
+      "title": "Harris Teeter bolsters Southeast presence",
+      "url": "https://www.grocerydive.com/news/harris-teeter-kroger-store-expansion-southeast-florida-georgia-carolinas/877069/",
+      "source": "Grocery Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:47:46.000Z",
+      "excerpt": "The Kroger banner said six new stores across four states are part of its “strategic growth” plan for the region."
+    },
+    {
+      "id": "1b17fif",
+      "title": "Mars inks California solar deal to cut supply chain emissions",
+      "url": "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483/",
+      "source": "Food Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:36:00.000Z",
+      "excerpt": "The Snickers maker is backing two solar projects through an agreement with renewable energy developer Terra-Gen."
+    },
+    {
+      "id": "o7o44",
+      "title": "Jack in the Box appoints BJ’s vet as CFO",
+      "url": "https://www.restaurantdive.com/news/jack-in-the-box-appoints-bjs-vet-as-cfo/877050/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:02:00.000Z",
+      "excerpt": "Tom Houdek, who has also worked at Yum Brands, will likely be instrumental in the chain’s ongoing turnaround strategy."
+    },
+    {
+      "id": "jisqlb",
+      "title": "Leftovers: Dortios Protein adds first new flavor | Sour Patch Kids get crunchy",
+      "url": "https://www.fooddive.com/news/doritos-protein-sweet-spicy-chili-sour-patch-kids-crunch-kings-hawaiian-gingerbread/877070/",
+      "source": "Food Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:01:00.000Z",
+      "excerpt": "The PepsiCo-owned brand is adding spice to its protein lineup, while Kings Hawaiian give bread rolls a holiday twist."
+    },
+    {
+      "id": "z7qwtp",
+      "title": "Amazon expands coverage of same-day delivery with fresh groceries",
+      "url": "https://www.supplychaindive.com/news/amazon-expands-coverage-of-same-day-delivery-with-fresh-groceries/876806/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-11T15:00:00.000Z",
+      "excerpt": "The company has added hundreds of new markets to the service over the past year alongside a dedicated “Grocery” tab to its Amazon Shopping app and website."
+    },
+    {
+      "id": "ckknt7",
+      "title": "Denny’s faces lawsuit over franchisee menu prices",
+      "url": "https://www.restaurantdive.com/news/dennys-anti-trust-lawsuit-franchisee-price-setting/876974/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-11T13:46:12.000Z",
+      "excerpt": "Plaintiffs claim Denny’s pricing practices undermine competition, result in higher costs for consumers and contravene the independence of franchisees."
+    },
+    {
+      "id": "15z2s77",
+      "title": "Lands’ End fulfillment costs rise in thick of WMS rollout",
+      "url": "https://www.supplychaindive.com/news/lands-end-fulfillment-costs-rise-in-thick-of-wms-rollout/876918/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-11T12:06:00.000Z",
+      "excerpt": "The apparel brand faced a shipment backlog and higher labor costs while deploying the warehouse management system, CEO Charlie Cole said."
+    },
+    {
+      "id": "ku68k9",
+      "title": "Cybersecurity workforce holds steady amid tech layoffs",
+      "url": "https://www.ciodive.com/news/cybersecurity-workforce-holds-steady-amid-tech-layoffs/877002/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-11T12:00:00.000Z",
+      "excerpt": "AI is changing what cybersecurity professionals do rather than reducing the number of people needed to do it, ISC2’s Rick Gamache said."
+    },
+    {
+      "id": "n1mlts",
+      "title": "14 reasons to ignore computer science degrees",
+      "url": "https://www.cio.com/article/4258828/14-reasons-to-ignore-computer-science-degrees.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-11T10:02:38.000Z",
+      "excerpt": "Does the tech world need computer science? Not the boxes or the chips, but the abstract collection of theories taught in universities with departments sporting that name. Not science in general, but the idea of thinking about programming with a theoretical…"
+    },
+    {
+      "id": "1q256ba",
+      "title": "Delivering on AI at DHL",
+      "url": "https://www.cio.com/article/4257527/dhl-the-challenge-of-managing-ai-for-600000-employees-in-160-countries.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-11T09:32:02.000Z",
+      "excerpt": "In addition to his role as DHL’s EVP for employee experience, technology, and HR data, Tobias Schellhaas oversees global talent acquisition, HR automation, employee data, and company analytics, too. And during the recent Oracle AI World 2026 conference, he…"
+    },
+    {
+      "id": "1ljv76w",
+      "title": "MCP is quietly dismantling data vendor lock-in. Here’s how to tell which servers are real",
+      "url": "https://www.cio.com/article/4259183/mcp-is-quietly-dismantling-data-vendor-lock-in-heres-how-to-tell-which-servers-are-real.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-11T09:02:54.000Z",
+      "excerpt": "Most go-to-market teams don’t have a relationship with live market intelligence — they have a relationship with static exports of it. Today, GTM organizations treat intelligence as a destination — isolated in a browser tab and moved manually. An ops manager…"
+    },
+    {
+      "id": "1xz9evq",
+      "title": "The 6 best email clients for Mac in 2027",
+      "url": "https://zapier.com/blog/best-email-client-for-mac",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-11T04:00:00.000Z",
+      "excerpt": "Email is meant to be boring. Despite many attempts to kill it, it hasn't gone anywhere because it just kind of works. Most people just want their email app to let them check and send emails; they only really notice the app when it annoys them. For years,…"
+    },
+    {
+      "id": "14u9qi1",
+      "title": "The best AI productivity tools in 2027",
+      "url": "https://zapier.com/blog/best-ai-productivity-tools",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-10T22:00:00.000Z",
+      "excerpt": "ChatGPT is getting more impressive every year, but that's just one app in a sea of possibilities. Right now, there's a bit of everything for nearly every productivity problem: from new intelligent features on apps you already love, to entirely new platforms…"
+    },
+    {
       "id": "1rrgdfx",
       "title": "PepsiCo puts food, beverage supply chain combination on ice",
       "url": "https://www.supplychaindive.com/news/pepsico-puts-food-beverage-supply-chain-combination-on-ice/876975/",
@@ -18,6 +333,15 @@
       "lang": "en",
       "date": "2026-12-10T21:30:00.000Z",
       "excerpt": "North America CEO Ram Krishnan said the complexity and resource strain of a unified distribution model pilot across the two units in Texas outweighed the benefits."
+    },
+    {
+      "id": "1iqwzi0",
+      "title": "How Citi, Ally and Charles Schwab gain value from AI investments",
+      "url": "https://www.ciodive.com/news/citi-ally-charles-schwab-AI-value/877028/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-10T21:22:35.000Z",
+      "excerpt": "Chasing only “game-changing” AI projects, focusing on trust and improving visibility are key strategic priorities, executives said Wednesday."
     },
     {
       "id": "awb3za",
@@ -81,6 +405,15 @@
       "lang": "en",
       "date": "2026-12-10T17:41:04.000Z",
       "excerpt": "Compare free cloud vs. desktop accounting software, including features, automation, security, costs, and limitations, to find the best fit for your business."
+    },
+    {
+      "id": "czsxdn",
+      "title": "Metals are the new fuel, Phoenix Tailings CEO says",
+      "url": "https://www.manufacturingdive.com/news/phoenix-tailings-ceo-nick-myers-rare-earth-metals-st-george-mining-brazil/876577/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-12-10T17:08:42.000Z",
+      "excerpt": "Manufacturing Dive spoke with Nick Myers about the rare-earth processor’s plans for 2027 following its recent deal with Australia-based St George Mining Ltd."
     },
     {
       "id": "1v41qpz",
@@ -362,6 +695,15 @@
       "excerpt": "Predictable per-seat software license is giving way to a more complicated scenario: Paying for AI agents according to how much work they actually do. Microsoft is embracing this shift by tying Copilot Credit consumption to task complexity in Dynamics 365.…"
     },
     {
+      "id": "1vzv846",
+      "title": "IA para empresas en 2027: tendencias y herramientas clave",
+      "url": "https://www.apd.es/ia-para-empresas-tendencias-herramientas/",
+      "source": "APD",
+      "lang": "es",
+      "date": "2026-12-10T00:00:19.000Z",
+      "excerpt": "Cada vez son más los directivos que tienen claro que la IA para empresas es una prioridad en la estrategia para mantener la competitividad. De cara a 2027, la evolución de la inteligencia artificial generativa y la incorporación de agentes de IA ofrecen…"
+    },
+    {
       "id": "vi2uag",
       "title": "Dave & Buster’s hires Southwest vet as CFO",
       "url": "https://www.restaurantdive.com/news/dave-busters-hires-reid-grandle-cfo/876799/",
@@ -558,348 +900,6 @@
       "lang": "en",
       "date": "2026-12-09T14:30:46.000Z",
       "excerpt": "Cancel your individual AI subscriptions and get lifetime access to 50+ models for only $27.99 (reg. $499) with code GIFT30."
-    },
-    {
-      "id": "b8jzum",
-      "title": "Apple Expands DIY Repair: What Mac and iPad Owners Can Fix",
-      "url": "https://www.techrepublic.com/article/news-apple-self-service-repair-macbook-ipad-mini-accessories/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-09T14:29:30.000Z",
-      "excerpt": "Apple now sells repair parts for more MacBook Pro models, the iPad mini, and Mac accessories. Check model eligibility, parts prices, and repair options."
-    },
-    {
-      "id": "1fig7l2",
-      "title": "Liquid IV enters preworkout powders",
-      "url": "https://www.fooddive.com/news/liquid-iv-fitness-preworkout-supplement/876793/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-09T14:14:00.000Z",
-      "excerpt": "The Unilever-owned hydration brand is launching a new fitness supplement that gives consumers a less “extreme” alternative to what’s dominated the category, its chief marketing officer said."
-    },
-    {
-      "id": "vhuk51",
-      "title": "Why restaurant pros are cautiously optimistic for 2027",
-      "url": "https://www.restaurantdive.com/news/td-bank-2027-predictions-value-traffic-growth/876739/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-09T14:06:15.000Z",
-      "excerpt": "Most industry insiders surveyed by TD Bank are hopeful that restaurants will grow next year. But few think that growth will be strong."
-    },
-    {
-      "id": "lx1zre",
-      "title": "Stop Juggling AI Tools — This Lifetime Deal Puts GPT‑4o and More in One Place",
-      "url": "https://www.techrepublic.com/article/chatplayground-ai/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-09T14:00:24.000Z",
-      "excerpt": "Harness multiple top-tier models like GPT‑4o, Claude, Gemini, and more in one unified platform, now $55."
-    },
-    {
-      "id": "12m882d",
-      "title": "Inside the FLG AI Lab: how The Fine Living Group closed its open loops with Zapier",
-      "url": "https://zapier.com/blog/fine-living-group-next-gen-zaps",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-09T14:00:00.000Z",
-      "excerpt": "Jon Lahey has been in real estate for 22 years. For 13 of them he's run The Fine Living Group, a team in Rockville, Maryland, that has been with eXp Realty since 2021. These days the team also runs something most real estate teams don't have: its own FLG AI…"
-    },
-    {
-      "id": "1acxmvz",
-      "title": "Biscoff maker to invest more than $300M in North Carolina plant expansion",
-      "url": "https://www.fooddive.com/news/biscoff-invest-plant-snacking-mondelez/876602/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-09T14:00:00.000Z",
-      "excerpt": "Lotus Bakeries said the project will add production capacity for cookies and spreads as the brand prepares for further U.S. growth."
-    },
-    {
-      "id": "1m0gitm",
-      "title": "5 trends shaping today’s restaurant supply chains",
-      "url": "https://www.restaurantdive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876672/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-09T13:56:00.000Z",
-      "excerpt": "As freight costs rise and consumer demand changes, restaurant supply chain leaders are prioritizing supplier relationships and collaboration."
-    },
-    {
-      "id": "10v649p",
-      "title": "16 best LinkedIn banner ideas and examples",
-      "url": "https://zapier.com/blog/linkedin-banner-ideas",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-09T13:00:00.000Z",
-      "excerpt": "Your LinkedIn page is basically your digital resume, portfolio, and cover letter all wrapped into one. When you're filling out your profile with your many accolades, be sure you're not skipping a valuable piece of real estate: your LinkedIn banner. Now, to be…"
-    },
-    {
-      "id": "1t28yjj",
-      "title": "American Outdoor Brands prices tariffs into new products",
-      "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-09T12:08:00.000Z",
-      "excerpt": "The strategy reduces cost pressure on suppliers and gives the outdoor products maker more sourcing flexibility, CEO Brian Murphy said."
-    },
-    {
-      "id": "n7rwsc",
-      "title": "Agentic AI calls for new operating models: Forrester",
-      "url": "https://www.ciodive.com/news/agentic-AI-needs-new-operating-frameworks/876757/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-09T12:00:00.000Z",
-      "excerpt": "CIOs need to continuously evolve their AI controls and accountability frameworks in response to the expanding capabilities of the technology."
-    },
-    {
-      "id": "1yef4e4",
-      "title": "Assignment debt: How work allocation shapes IT careers",
-      "url": "https://www.cio.com/article/4258108/assignment-debt-how-work-allocation-shapes-it-careers.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-09T11:02:43.000Z",
-      "excerpt": "Engineering leaders understand this principle when they design software, yet often overlook it when they assign work to people. When a high-stakes platform needs building, they turn to their most proven engineer. When a major client signs on next quarter,…"
-    },
-    {
-      "id": "1kyrwap",
-      "title": "When the fix becomes the failure, Part 2: An integrity compact for AI-era modernization",
-      "url": "https://www.cio.com/article/4258003/when-the-fix-becomes-the-failure-part-2-an-integrity-compact-for-ai-era-modernization.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-09T10:05:00.000Z",
-      "excerpt": "In Part 1 of this two-part series, I wrote about the rash of outages that plagued society and industry in November. Now, let’s look at a way forward. I propose 10 requirements for any critical infrastructure operator, major bank, national-scale technology…"
-    },
-    {
-      "id": "yhhgj6",
-      "title": "What is an AI harness? An agent’s operating system for the real world",
-      "url": "https://www.cio.com/article/4256204/what-is-an-ai-harness.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-09T10:03:29.000Z",
-      "excerpt": "Nationwide online bank Axos uses agentic technology throughout its operations. “AI is a must for us,” says CISO Raghu Valipireddy. “Every function within the bank has to have a roadmap in terms of how existing tasks performed by people can be transformed into…"
-    },
-    {
-      "id": "1ysbcfr",
-      "title": "Standardized Work for AI Coaching: What a SKILL.md File Is and How to Use It",
-      "url": "https://www.lean.org/the-lean-post/articles/standardized-work-for-ai-coaching-what-a-skill-md-file-is-and-how-to-use-it/",
-      "source": "Lean.org",
-      "lang": "en",
-      "date": "2026-12-09T10:00:00.000Z",
-      "excerpt": "Art Smalley explains how a SKILL.md file turns an AI prompt into standardized work for coaching, a best method you can share and keep improving."
-    },
-    {
-      "id": "35i6jk",
-      "title": "New US CIO appointments, December 2026",
-      "url": "https://www.cio.com/article/230613/new-cio-appointments.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-09T10:00:00.000Z",
-      "excerpt": "Movers & Shakers is where you can keep up with new CIO appointments and gain valuable insight into the job market and CIO hiring trends. As every company becomes a technology company, CEOs and corporate boards are seeking multi-dimensional CIOs and IT leaders…"
-    },
-    {
-      "id": "bq7tem",
-      "title": "When the fix becomes the failure, Part 1: Aging systems, AI-generated code and the forgotten discipline of software testing",
-      "url": "https://www.cio.com/article/4257994/when-the-fix-becomes-the-failure-part-1-aging-systems-ai-generated-code-and-the-forgotten-discipline-of-software-testing.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-09T10:00:00.000Z",
-      "excerpt": "In mid-November 2026, Americans watched critical technology services fail in rapid succession: air-traffic communications, airline operations, bank transactions, collaboration platforms and other essential digital services. Officials have offered an…"
-    },
-    {
-      "id": "16nt234",
-      "title": "MCP carries no safeguards of its own",
-      "url": "https://www.cio.com/article/4257990/mcp-carries-no-safeguards-of-its-own.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-09T09:00:00.000Z",
-      "excerpt": "When CIOs hear “protocol” and “model” in the same sentence, many assume safety comes as standard. It must be safe, surely. Someone must have thought about this. In reality, it’s the complete opposite. The Model Context Protocol is a mechanism. It connects AI…"
-    },
-    {
-      "id": "2li4s1",
-      "title": "How to pull data from another sheet in Excel",
-      "url": "https://zapier.com/blog/link-spreadsheet-data",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-09T05:00:00.000Z",
-      "excerpt": "Here's the quick version: to pull data from another sheet in Excel, have both spreadsheets open. Type = into the destination cell, click the cell you want to copy, and press Enter. That links the two, so the value updates when the source changes. But there…"
-    },
-    {
-      "id": "1nhv7to",
-      "title": "How to make a phone call from your computer (on Mac and Windows)",
-      "url": "https://zapier.com/blog/call-from-computer",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-09T04:00:00.000Z",
-      "excerpt": "I bury my phone in inconvenient-to-reach hiding places during the day—it's the only method that keeps me from absentmindedly reaching for it and scrolling when I should be working. If friends and family really need to get a hold of me, they know the best way:…"
-    },
-    {
-      "id": "18klirj",
-      "title": "The 6 best MCP servers for OpenAI Codex in 2027",
-      "url": "https://zapier.com/blog/best-mcp-servers-codex",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-09T00:00:00.000Z",
-      "excerpt": "OpenAI Codex can plan a change, edit your files, and run the tests you need. MCP servers extend what it can see and touch beyond the repo: things like your issue tracker, current documentation, a browser, and the apps your business runs on. Zapier MCP gives…"
-    },
-    {
-      "id": "1n1uaj4",
-      "title": "The 7 best MCP servers for Claude Code in 2027",
-      "url": "https://zapier.com/blog/best-mcp-servers-claude-code",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-09T00:00:00.000Z",
-      "excerpt": "Claude Code is already good at reading and writing code. What it needs from MCP servers is reach: your repos, your docs, a browser, your database, your error tracking, and the apps your business runs on. It's no surprise that I think Zapier MCP is the fastest…"
-    },
-    {
-      "id": "1rb0l8n",
-      "title": "Colocation revenues boom, driven by hyperscaler demand",
-      "url": "https://www.ciodive.com/news/colocation-revenues-boom-hyperscaler-demand/876742/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-08T20:53:28.000Z",
-      "excerpt": "The need for space inside data centers to store servers is growing exponentially as companies seek to support AI, according to a Synergy Research Group report."
-    },
-    {
-      "id": "1ckfvvn",
-      "title": "Freddy’s hires Sonic vet as COO",
-      "url": "https://www.restaurantdive.com/news/reddys-frozen-custard-hires-nicki-robinson-coo/876657/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-08T20:53:00.000Z",
-      "excerpt": "Nicki Robinson will lead franchised teams, joining the chain just months after it surpassed 600 units."
-    },
-    {
-      "id": "1r4vgtr",
-      "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain: NAM",
-      "url": "https://www.manufacturingdive.com/news/manufacturers-q4-outlook-rises-cost-pressures-nam-tariffs/876605/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-08T17:35:04.000Z",
-      "excerpt": "Rising raw material costs ranked as manufacturers’ top business challenge, the National Association of Manufacturers said in its latest outlook survey."
-    },
-    {
-      "id": "18397yb",
-      "title": "Blue Origin raises over $10B in first external funding round",
-      "url": "https://www.manufacturingdive.com/news/blue-origin-10b-funding-jeff-bezos-manufacturing-terawave-project-sunrise/876626/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-08T17:34:22.000Z",
-      "excerpt": "The money will help the Jeff Bezos-founded space company ramp up manufacturing and mobilize its satellite communications network TeraWave and Project Sunrise satellite constellations."
-    },
-    {
-      "id": "rjpo0t",
-      "title": "Dollar General’s SKU cuts hit 1,600",
-      "url": "https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-08T17:26:00.000Z",
-      "excerpt": "The retailer continues its efforts to slash inventory levels and has begun store-specific initiatives to further cut its assortment."
-    },
-    {
-      "id": "b9a3v2",
-      "title": "UNFI believes it is on the cusp of returning to growth",
-      "url": "https://www.grocerydive.com/news/unfi-earnings-first-quarter-2027-grocery-wholesale-retail/876658/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-08T17:15:00.000Z",
-      "excerpt": "The grocery distributor and retailer posted another net sales decline during its latest quarter but saw continued signs of improvement, executives said."
-    },
-    {
-      "id": "abhzzn",
-      "title": "Celsius taps former Mondelēz exec to oversee Alani Nu",
-      "url": "https://www.fooddive.com/news/Celsius-energy-drinks-mondelez-mars-executive/876669/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-08T17:00:00.000Z",
-      "excerpt": "The appointment rounds out the energy drink maker's new leadership structure that looks to accelerate growth for its three brands."
-    },
-    {
-      "id": "1ygpev7",
-      "title": "Aisles Abroad: Food retailers in the UK price-match Aldi. What could that signal for US grocers?",
-      "url": "https://www.grocerydive.com/news/aldi-price-match-united-kingdom-affordability-inflation-grocery/876508/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-08T16:30:00.000Z",
-      "excerpt": "Chains including Tesco, Sainsbury’s and Co-op heavily market their “Aldi Price Match” programs, underscoring how heavily the discounter has disrupted the country’s grocery industry."
-    },
-    {
-      "id": "1qjvitf",
-      "title": "Aldi closes 2026 with Florida opening spree",
-      "url": "https://www.grocerydive.com/news/aldi-florida-opening-spree-2026-winn-dixie-store-converstions/876659/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-08T16:00:00.000Z",
-      "excerpt": "Thirteen of the 15 new stores the discounter will open in the state this month will debut on Thursday."
-    },
-    {
-      "id": "ve7g93",
-      "title": "NMFTA evaluates potential mixed-freight rule update",
-      "url": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-08T15:14:00.000Z",
-      "excerpt": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December."
-    },
-    {
-      "id": "16uojs6",
-      "title": "Ahold Delhaize USA’s top AI executive departs",
-      "url": "https://www.ciodive.com/news/ahold-delhaize-usa-chief-AI-data-officer-departs/876671/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-08T15:10:00.000Z",
-      "excerpt": "Vipin Gopal has left the grocery company several months after being named chief data and AI officer."
-    },
-    {
-      "id": "wbwat1",
-      "title": "5 trends shaping today’s restaurant supply chains",
-      "url": "https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-08T15:00:00.000Z",
-      "excerpt": "As freight costs rise and consumer demand changes, restaurant supply chain leaders are prioritizing supplier relationships and collaboration, among other strategies."
-    },
-    {
-      "id": "15p0oqd",
-      "title": "Amazon’s same-day delivery with fresh groceries now available in 3,000-plus cities and towns",
-      "url": "https://www.grocerydive.com/news/amazon-expands-same-day-grocery-delivery-perishables-app-website-updates-ecommerce-delivery/876727/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-08T15:00:00.000Z",
-      "excerpt": "The company added hundreds of new markets to the service over the past year, as well as a dedicated “Grocery” tab to its app and website."
-    },
-    {
-      "id": "czgcro",
-      "title": "Nutrabolt elevates former Hershey exec to CEO",
-      "url": "https://www.fooddive.com/news/nutrabolt-ceo-transition-bloom-c4/876662/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-08T14:30:00.000Z",
-      "excerpt": "Andrew Archambault replaces Doss Cunningham, who is moving into an executive chairman role to focus on growth and innovation."
-    },
-    {
-      "id": "14b7r0r",
-      "title": "Amazon Shipping to raise rates, surcharges in 2027",
-      "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-08T14:28:20.000Z",
-      "excerpt": "The parcel carrier's upcoming cost increases will land Jan. 5 and feature some similarities to planned hikes from FedEx and UPS, according to pricing experts."
-    },
-    {
-      "id": "4xembn",
-      "title": "Paris Baguette could reach 500 units in 2027",
-      "url": "https://www.restaurantdive.com/news/paris-baguette-could-reach-500-units-in-2027/876529/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-08T14:27:00.000Z",
-      "excerpt": "As the bakery cafe chain pursues 1,000 restaurants in the U.S. and Canada by 2030, it is expanding into airport locations and opened its first drive-thru."
-    },
-    {
-      "id": "myrwmk",
-      "title": "Burger Lounge files for bankruptcy",
-      "url": "https://www.restaurantdive.com/news/burger-lounge-california-chapter-11-bankruptcy/876592/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-08T14:24:00.000Z",
-      "excerpt": "The 25-unit California burger chain said rising labor costs, alongside beef and occupancy expenses and stiff competition, led to profitability issues."
     }
   ]
 }
