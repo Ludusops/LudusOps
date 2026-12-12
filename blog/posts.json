@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:58:16.421Z",
+  "updated": "2026-12-12T21:43:15.400Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -18,6 +18,42 @@
       "lang": "en",
       "date": "2026-12-11T22:42:00.000Z",
       "excerpt": "The grocer’s move to cut thousands of corporate roles while adding jobs in India \"is a slap in the face to the American workers who built the company,” Sen. Bernie Moreno said in a letter to its CEO."
+    },
+    {
+      "id": "1ob51e9",
+      "title": "SpaceX’s $50 Billion Arizona AI Data Center Clears a Key Hurdle: What Comes Next",
+      "url": "https://www.techrepublic.com/article/news-spacex-arizona-ai-data-center/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T21:19:53.000Z",
+      "excerpt": "SpaceX won land-use approval for its proposed Arizona AI data center. Here’s what still needs to happen before construction can start and power is available."
+    },
+    {
+      "id": "gg3qta",
+      "title": "Experimental WSM Project Runs Mac Apps on Windows",
+      "url": "https://www.techrepublic.com/article/news-windows-subsystem-macos-apps/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T21:09:00.000Z",
+      "excerpt": "Windows Subsystem for macOS runs Mac apps on Windows in a virtual machine. See what Xcode requires and where hardware and Apple’s license limit use."
+    },
+    {
+      "id": "h8f91h",
+      "title": "ElevenAI on Mac: Bot-Free Meeting Notes for Zoom, Teams, and Meet",
+      "url": "https://www.techrepublic.com/article/news-elevenai-meeting-notes-mac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T20:40:43.000Z",
+      "excerpt": "ElevenAI takes meeting notes on Mac without a bot joining the call. Here’s what IT should check about recording consent, cloud storage, and AI access."
+    },
+    {
+      "id": "v9fmm9",
+      "title": "Huawei’s New Lineup Spans a Wide Foldable and a 6.9mm Watch",
+      "url": "https://www.techrepublic.com/article/news-huawei-pura-x-max-watch-air-global-launch/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T20:40:22.000Z",
+      "excerpt": "Huawei unveiled eight devices, including the Pura X Max foldable, 6.9 mm Watch Air, MatePad Air Z, earbuds and a Wi-Fi 7 router. See what buyers should check."
     },
     {
       "id": "1bcnn31",
@@ -47,6 +83,15 @@
       "excerpt": "Shippers should \"make every effort to route\" affected parcels to other carriers during the holiday stretch, per a customer communication."
     },
     {
+      "id": "1crpsnj",
+      "title": "Free Audiobooks on YouTube: What to Check Before You Switch",
+      "url": "https://www.techrepublic.com/article/news-youtube-books-free-audiobooks-us/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T20:09:15.000Z",
+      "excerpt": "YouTube’s US books hub offers free audiobooks. Compare Spotify and Audible on price, listening limits, and which titles you can keep before you switch."
+    },
+    {
       "id": "m6uvfo",
       "title": "What CIOs need to know about AI safety",
       "url": "https://www.cio.com/article/4259954/what-cios-need-to-know-about-ai-safety.html",
@@ -72,6 +117,15 @@
       "lang": "en",
       "date": "2026-12-11T19:00:00.000Z",
       "excerpt": "The allegation comes a month after the food giant said Joyride was illegally copying its popular Sour Patch Kids."
+    },
+    {
+      "id": "1slpnso",
+      "title": "India Eases WhatsApp SIM Rules: What Changes for Existing Users",
+      "url": "https://www.techrepublic.com/article/news-whatsapp-sim-binding-apac-india/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-11T17:53:01.000Z",
+      "excerpt": "India will phase in SIM binding for existing WhatsApp and Telegram users. See what changes and how businesses can prepare for possible access disruptions."
     },
     {
       "id": "12muf",
@@ -846,60 +900,6 @@
       "lang": "en",
       "date": "2026-12-09T15:18:42.000Z",
       "excerpt": "Microsoft is testing a Windows 11 File Explorer alert that names apps blocking folder actions. See who gets it and how to troubleshoot locked folders today."
-    },
-    {
-      "id": "rgj915",
-      "title": "UK’s Under-16 Social Media Plan Could Change How Users Sign In",
-      "url": "https://www.techrepublic.com/article/news-social-media-account-ban-under-16-emea-uk/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-09T15:13:19.000Z",
-      "excerpt": "The UK plans to restrict under-16s from accessing social media accounts in May 2027. See which platforms could be covered and how age checks would work."
-    },
-    {
-      "id": "1hnk4s",
-      "title": "San Pedro Bay ports launch new truck voucher program",
-      "url": "https://www.supplychaindive.com/news/san-pedro-bay-ports-launch-new-truck-voucher-program/876810/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-09T15:00:00.000Z",
-      "excerpt": "The incentive replaces a similar framework and reduces the costs of battery-electric and hydrogen fuel cell vehicles."
-    },
-    {
-      "id": "1hzexe5",
-      "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
-      "url": "https://www.supplychaindive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876697/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-09T14:50:00.000Z",
-      "excerpt": "The new offering, OD Critical, caters to customers’ unique needs as the industry works to aid data center development."
-    },
-    {
-      "id": "13lql4i",
-      "title": "Apple’s $250M Siri Settlement: Who Qualifies and How to File",
-      "url": "https://www.techrepublic.com/article/news-apple-siri-settlement-eligibility-claim-deadline/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-09T14:43:48.000Z",
-      "excerpt": "See which iPhones qualify for Apple’s proposed $250 million Siri settlement, how to file by Dec. 21, and why payments could vary up to $95 per eligible device."
-    },
-    {
-      "id": "1qhuadz",
-      "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-      "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-09T14:38:51.000Z",
-      "excerpt": "Industry groups are urging the agency to delay the Jan. 5 implementation date for new restrictions on foreign importers."
-    },
-    {
-      "id": "1i4afpb",
-      "title": "Get 50+ AI Models for Life in One Plan for $28",
-      "url": "https://www.techrepublic.com/article/askanymodel-ai-lifetime-subscription/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-09T14:30:46.000Z",
-      "excerpt": "Cancel your individual AI subscriptions and get lifetime access to 50+ models for only $27.99 (reg. $499) with code GIFT30."
     }
   ]
 }
