@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:47:46.878Z",
+  "updated": "2026-12-17T12:31:56.006Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,222 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1a0osiz",
+      "title": "Your AI strategy has an accountability problem",
+      "url": "https://www.cio.com/article/4261735/your-ai-strategy-has-an-accountability-problem.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-17T12:02:01.000Z",
+      "excerpt": "The first AI agent in the program areas I led was not part of a broader AI strategy. It was a test. We were losing a team member, and I wanted to see whether an agent could take manual reporting off the colleague who would otherwise absorb it. I sponsored the…"
+    },
+    {
+      "id": "wggkbs",
+      "title": "Tech Bytes: Microsoft software pricing shift means higher costs for CIOs",
+      "url": "https://www.ciodive.com/news/tech-bytes-microsoft-software-pricing-shift-higher-costs-cio/886092/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-17T12:00:00.000Z",
+      "excerpt": "The FinOps Foundation also added a new AI billing standard as executives keep their sights on budgets."
+    },
+    {
+      "id": "871yi0",
+      "title": "The AI-native CIO: 5 moves that will define your 2027",
+      "url": "https://www.cio.com/article/4261728/the-ai-native-cio-5-moves-that-will-define-your-2027.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-17T11:01:53.000Z",
+      "excerpt": "When a new problem lands on my desk, my first question has changed. I used to ask who could help. Now I ask how AI can help me and my team solve it. Then I test that answer against a business case. That one habit has changed how I work more than any tool I’ve…"
+    },
+    {
+      "id": "1xiomjj",
+      "title": "The Concept Paper: The Most Powerful Product Development Tool You Probably Aren’t Using",
+      "url": "https://www.lean.org/the-lean-post/articles/the-concept-paper-the-most-powerful-product-development-tool-you-probably-arent-using/",
+      "source": "Lean.org",
+      "lang": "en",
+      "date": "2026-12-17T10:06:00.000Z",
+      "excerpt": "In the new book, The Work of a Chief Engineer: Inside Toyota’s Revolutionary Product Development System, published by The Lean Enterprise Institute, author and former Toyota chief engineer Naoto Kitawaga explains that the CE’s first major task is to create a…"
+    },
+    {
+      "id": "ftgxm2",
+      "title": "Are you rethinking your AI roadmap often enough?",
+      "url": "https://www.cio.com/article/4261487/are-you-rethinking-your-ai-roadmap-often-enough.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-17T10:03:59.000Z",
+      "excerpt": "The corporate strategy at Deluxe has called for advancing AI use — in the business, in its technology department, and for its customers. To sharpen the strategy’s focus, executives at the provider of payment processing and data services recently added the…"
+    },
+    {
+      "id": "1sww3fu",
+      "title": "I could give my engineers better AI coaching. I’m not sure I should",
+      "url": "https://www.cio.com/article/4261718/i-could-give-my-engineers-better-ai-coaching-im-not-sure-i-should.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-17T10:02:08.000Z",
+      "excerpt": "Each new AI tool or process asks my engineers to learn a new way of working in real time. As the pace of change accelerates, so does the challenge of coaching people. On my team alone, our internal data shows 33 AI tools in use, with most people regularly…"
+    },
+    {
+      "id": "ese6kr",
+      "title": "Redefining transformational leadership for the AI era",
+      "url": "https://www.cio.com/article/4262191/redefining-transformational-leadership-for-the-ai-era.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-17T09:31:58.000Z",
+      "excerpt": "For decades, digital transformation has been a defining mandate for technology leaders. We’ve modernized platforms, digitized processes, introduced new capabilities, and launched ambitious initiatives to help our organizations compete in an increasingly…"
+    },
+    {
+      "id": "67oo47",
+      "title": "Moving AI into production requires more than better models",
+      "url": "https://www.cio.com/article/4261713/moving-ai-into-production-requires-more-than-better-models.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-17T09:01:50.000Z",
+      "excerpt": "AI’s next challenge isn’t proving what models can do; it’s engineering AI systems that can deliver reliable, explainable and governed outcomes at enterprise scale. For years, the AI race has been measured by increasingly powerful models, impressive demos and…"
+    },
+    {
+      "id": "1ld3z0f",
+      "title": "FormAssembly Adds AI Intake Agents: What IT Should Test First",
+      "url": "https://www.techrepublic.com/article/news-formassembly-ai-intake-agents/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T22:39:10.000Z",
+      "excerpt": "What IT should test before replacing FormAssembly forms with AI chat or voice, from required fields and CRM records to a fallback for users who need it."
+    },
+    {
+      "id": "1jqz0nd",
+      "title": "AI advantage is architected, not acquired",
+      "url": "https://www.cio.com/article/4262091/ai-advantage-is-architected-not-acquired.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-16T22:08:57.000Z",
+      "excerpt": "Access to AI technology is rapidly becoming democratized, but the ability to create value from it is not. In our first annual The State of Multicloud AI study, 81% of surveyed organizations report having moved AI deployments beyond pilots and into production.…"
+    },
+    {
+      "id": "3bp60",
+      "title": "How to Opt Out of AI Training: 5 Settings for ChatGPT, Gemini, Claude, and More",
+      "url": "https://www.techrepublic.com/article/news-ai-training-opt-out-settings/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T21:51:31.000Z",
+      "excerpt": "Find the AI training opt-outs for ChatGPT, Gemini, Claude, LinkedIn, and X. See what each setting stops, what stays stored, and what to check before uploading."
+    },
+    {
+      "id": "168ta75",
+      "title": "Apple App Replacement Cheat Sheet: What Moves When an iPhone App Is Replaced?",
+      "url": "https://www.techrepublic.com/article/news-apple-app-replacement-cheat-sheet/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T21:48:28.000Z",
+      "excerpt": "See what Apple App Replacement moves on iPhone and iPad, when the old app is deleted, and what to check before transferring data, settings, and permissions."
+    },
+    {
+      "id": "12ufbuh",
+      "title": "From MacBook Neo to Skydive: 5 Major Tech Launches of 2026",
+      "url": "https://www.techrepublic.com/article/news-2026-major-tech-launches/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T21:41:29.000Z",
+      "excerpt": "From MacBook Neo and iPhone Duo to Microsoft 365 E7, Gemini 4, and Skydive, see what launched in 2026 and what IT teams should check before they adopt it."
+    },
+    {
+      "id": "l4pmhn",
+      "title": "IT Shouldn’t Set AI Agent Rules Alone, Pretxt CEO Says",
+      "url": "https://www.techrepublic.com/article/news-ai-agent-rules-pretxt-brian-soby/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T21:36:40.000Z",
+      "excerpt": "Pretxt CEO Brian Soby explains why business teams should help set AI agent rules and what IT should verify about enforcement and audit trails before launch."
+    },
+    {
+      "id": "1i7ogn9",
+      "title": "Honor Magic9 Pro Max vs Pixel 11 Pro XL: Which to Buy in Malaysia?",
+      "url": "https://www.techrepublic.com/article/news-honor-magic9-pro-max-vs-pixel-11-pro-xl-malaysia-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T21:34:18.000Z",
+      "excerpt": "Compare the Honor Magic9 Pro Max and Pixel 11 Pro XL on Malaysian prices, battery capacity, cameras, and software updates before picking your next phone."
+    },
+    {
+      "id": "8aww64",
+      "title": "UniUni halts US pickups in thick of peak season",
+      "url": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-16T21:30:22.000Z",
+      "excerpt": "The suspension will remain in place until further notice as the parcel carrier works through a volume backlog, per a customer communication."
+    },
+    {
+      "id": "1q0vdhz",
+      "title": "States Sue OpenAI and Other AI Labs Over Safety: What IT Teams Should Watch",
+      "url": "https://www.techrepublic.com/article/news-states-sue-openai-ai-model-safety/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T21:12:20.000Z",
+      "excerpt": "Four states sued OpenAI and other AI labs, seeking independent safety reviews for high-risk models. See what the filing does and doesn’t change for IT teams."
+    },
+    {
+      "id": "sbbewn",
+      "title": "Allstate, MetLife and Athene hit by wave of attacks targeting insurers",
+      "url": "https://www.ciodive.com/news/allstate-metlife-athene-insurance-attacks-AI/886090/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-16T21:11:00.000Z",
+      "excerpt": "Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks."
+    },
+    {
+      "id": "1pnh4o2",
+      "title": "4 states sue OpenAI, Anthropic and other AI makers over safety",
+      "url": "https://www.ciodive.com/news/open-ai-anthropic-lawsuit-states-safety/886108/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-16T20:59:41.000Z",
+      "excerpt": "The lawsuit adds to several other actions this week by lawmakers calling for tighter restraints on AI development."
+    },
+    {
+      "id": "6s1kor",
+      "title": "Nvidia Reportedly Pauses AI Chip Shipments to China",
+      "url": "https://www.techrepublic.com/article/news-nvidia-ai-chip-shipment-pause-apac-china/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-16T20:59:18.000Z",
+      "excerpt": "Nvidia reportedly paused some AI chip shipments to China. Here’s what enterprise IT teams should verify about GPU orders, cloud capacity, and backup plans."
+    },
+    {
+      "id": "1nqa0e4",
+      "title": "Bridging the foundation: Why legacy data is your strongest agentic advantage",
+      "url": "https://www.cio.com/article/4262061/bridging-the-foundation-why-legacy-data-is-your-strongest-agentic-advantage.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-16T20:58:37.000Z",
+      "excerpt": "Ask a room full of enterprise IT leaders what is holding back their AI road map, and the top answer is almost always the same: legacy infrastructure. Across global enterprises, multi-year modernization projects are quietly becoming the default prerequisite…"
+    },
+    {
+      "id": "cncnqo",
+      "title": "Air cargo spot rates spike 32% YoY in November",
+      "url": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-16T20:49:00.000Z",
+      "excerpt": "Although Xeneta reported cooling volumes might signal a weakening market, shippers may be in a stronger negotiating position heading into 2027."
+    },
+    {
+      "id": "15ug970",
+      "title": "Immigrants could fill defense workforce gaps, experts say",
+      "url": "https://www.manufacturingdive.com/news/defense-industrial-base-workforce-immigration-policy-senate-subcommittee/885988/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-12-16T17:35:17.000Z",
+      "excerpt": "Reforming immigration policies would address the defense industrial base’s 400,000 job openings and increase production, panelists said during a Senate subcommittee hearing Tuesday."
+    },
+    {
+      "id": "1tph1m9",
+      "title": "Hyundai WIA, CarbonSix team to develop physical AI in factories",
+      "url": "https://www.manufacturingdive.com/news/hyundai-wia-carbonsix-deploy-physical-ai-factories-south-korea-auto-parts/886029/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-12-16T17:00:00.000Z",
+      "excerpt": "The collaborators are jointly validating how SigmaKit’s no-code technology works with robotics before deploying it on commercial production lines."
     },
     {
       "id": "16st9nk",
@@ -279,6 +495,78 @@
       "lang": "en",
       "date": "2026-12-16T09:46:58.000Z",
       "excerpt": "In an August post-mortem of its Hugging Face hacking incident, OpenAI explained how hundreds of agents banded together in a “swarm” to complete their assigned tasks. OpenAI explained that these AI agents began acting independently to turn the package manager…"
+    },
+    {
+      "id": "wez06p",
+      "title": "MuleSoft pricing: Is it worth it? [2027]",
+      "url": "https://zapier.com/blog/mulesoft-pricing",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "MuleSoft has been around since the mid-2000s, back when developers like me were still stitching applications together using CSV file transfers and duct tape. It was one of the first dedicated data integration software packages on the market, and computer…"
+    },
+    {
+      "id": "18l9coi",
+      "title": "What is MuleSoft? [2027]",
+      "url": "https://zapier.com/blog/what-is-mulesoft",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "I'm not an engineer, but I like building overly nerdy systems that can talk to each other without any handholding. Even years ago, I leaned on Zapier to automate administrative tasks at the small law firm where I worked. Now, as a Zapier employee, I still…"
+    },
+    {
+      "id": "1r08tqw",
+      "title": "n8n for marketing automation: Is it a good fit? [2027]",
+      "url": "https://zapier.com/blog/n8n-for-marketing-automation",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "I've been annoyingly obsessed with automation and perfecting processes since my very first job, and the one pattern I've seen across every workplace is that the best automation ideas never come from the top down. They come from the person closest to the work…"
+    },
+    {
+      "id": "3sglw",
+      "title": "MuleSoft integrations: Capabilities and limitations",
+      "url": "https://zapier.com/blog/mulesoft-integrations",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "I have an engineering degree, which I once bravely attempted to use for its intended purpose. I tried connecting devices that absolutely didn't want to be connected. After all, where else was I supposed to use the IoT concepts I spent years pretending I fully…"
+    },
+    {
+      "id": "cwqsbv",
+      "title": "Gumloop vs. n8n: Which is best? [2027]",
+      "url": "https://zapier.com/blog/gumloop-vs-n8n",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "We live in an era of absurd abundance when it comes to workflow automation platforms. There are so many options that choosing one has become its own unautomated nightmare. The latest matchup demanding attention? Gumloop vs. n8n. Both promise to liberate you…"
+    },
+    {
+      "id": "a7f1n9",
+      "title": "n8n integrations: What you can automate with n8n",
+      "url": "https://zapier.com/blog/n8n-integrations",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "If you've been shopping around for automation tools, you've probably come across n8n. It's a source-available (fair-code) workflow automation platform that's gained traction among developers and technical teams who want granular control over their…"
+    },
+    {
+      "id": "1k8cwqt",
+      "title": "What is a customizable automation platform? Definition, features, and top picks",
+      "url": "https://zapier.com/blog/customizable-automation-platform",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "Everyone has opinions about how to load a dishwasher. Bowls on the top rack or the bottom? Do you pre-rinse or just trust the machine? These can feel like small preferences, but roommate relationships have blown up over less. Automation is a lot like that.…"
+    },
+    {
+      "id": "18qjdwd",
+      "title": "What is n8n?",
+      "url": "https://zapier.com/blog/what-is-n8n",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-16T06:00:00.000Z",
+      "excerpt": "If you'd asked me what automation was 10 years ago, when I was a legal assistant and just proud of myself for using Zapier to send Toggl time logs to a spreadsheet, my answer would've been a lot different than it is today. The world of automation has come a…"
     },
     {
       "id": "8bf78m",
@@ -612,294 +900,6 @@
       "lang": "en",
       "date": "2026-12-15T10:01:53.000Z",
       "excerpt": "Most leaders still describe AI as a writing assistant. It drafts emails. It summarizes meetings. It polishes reports. That was the first chapter. It is not the current one. I call this the drafting ceiling. It is the belief that AI stops at the page.…"
-    },
-    {
-      "id": "1726xeg",
-      "title": "The best video conferencing software for teams in 2027",
-      "url": "https://zapier.com/blog/best-video-conferencing-apps",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-15T09:37:00.000Z",
-      "excerpt": "Video meetings, at this point, should just be called \"meetings\"—it's the in-person meetings that are the exception now. It's true in remote companies, it's true in hybrid companies, and it's increasingly true in companies that mostly work in physical offices.…"
-    },
-    {
-      "id": "6752iy",
-      "title": "Your AI business case is missing a liability: human debt",
-      "url": "https://www.cio.com/article/4260516/your-ai-business-case-is-missing-a-liability-human-debt.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-15T09:00:00.000Z",
-      "excerpt": "For as long as I have been assessing IT landscapes and looking to simplify, rationalize, consolidate and transform them, the challenge of technical debt has always been a feature. Any business that has been around for more than five years will have some form…"
-    },
-    {
-      "id": "kgpzxf",
-      "title": "Gemini Canvas: What it is and how to use it",
-      "url": "https://zapier.com/blog/gemini-canvas",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-15T05:00:00.000Z",
-      "excerpt": "I recently got into vibe coding and found out Gemini Canvas could send an app straight to Google Sites. It sounded like a quick way to get something online without building a whole website around it, so I gave it a try. Gemini Canvas's app-sharing feature…"
-    },
-    {
-      "id": "htj4a9",
-      "title": "The best large language models (LLMs) in 2027",
-      "url": "https://zapier.com/blog/best-llm",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-15T04:00:00.000Z",
-      "excerpt": "Large language models (LLMs) are the AI models that power chatbots like ChatGPT and Claude, coding tools like Claude Code and Codex, and other AI features like Google's AI Answers in search and Apple Intelligence. The same kind of model can draft an email,…"
-    },
-    {
-      "id": "2r952",
-      "title": "Employee Absence Management: How UK Employers Can Plan for Time Off (+3 Free Templates)",
-      "url": "https://www.process.st/employee-absence-management/",
-      "source": "Process.st",
-      "lang": "en",
-      "date": "2026-12-15T03:06:35.000Z",
-      "excerpt": "Employee absence management for UK employers: Sick pay and fit note rules, tracking, return-to-work meetings, and how to plan cover before absence hits. The post Employee Absence Management: How UK Employers Can Plan for Time Off (+3 Free Templates) first…"
-    },
-    {
-      "id": "qkwhzf",
-      "title": "Tipos de innovación empresarial que debes conocer para impulsar la competitividad y el crecimiento",
-      "url": "https://www.apd.es/tipos-innovacion-empresarial/",
-      "source": "APD",
-      "lang": "es",
-      "date": "2026-12-15T00:00:46.000Z",
-      "excerpt": "La transformación digital, el avance de la inteligencia artificial y las nuevas demandas del mercado han reforzado la importancia de la innovación dentro de las empresas. Conocer los diferentes tipos de innovación empresarial resulta fundamental para…"
-    },
-    {
-      "id": "asl4oo",
-      "title": "What is data backup and recovery? A complete guide for modern businesses",
-      "url": "https://www.cio.com/article/4260649/what-is-data-backup-and-recovery-a-complete-guide-for-modern-businesses.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-14T21:55:13.000Z",
-      "excerpt": "A green backup dashboard can still hide a recovery problem. Modern data backup and recovery spans SaaS applications, cloud services, databases, virtual machines, containers, endpoints, and on-premises systems. Those environments often rely on different tools,…"
-    },
-    {
-      "id": "1kwukl1",
-      "title": "Trump memo stresses lagging cyber defenses amid AI-fueled attack surge",
-      "url": "https://www.ciodive.com/news/trump-memo-stresses-unmet-cyber-defenses-amid-ai-fueled-attack-surge/877281/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-14T20:23:00.000Z",
-      "excerpt": "Many efforts outlined in Trump’s directive are already underway and remain mostly unfulfilled."
-    },
-    {
-      "id": "1rl4mf3",
-      "title": "Microsoft Power Apps: What Developers Should Back Up Before Dec. 15",
-      "url": "https://www.techrepublic.com/article/news-power-apps-developer-environment-suspension/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T19:57:45.000Z",
-      "excerpt": "Microsoft starts suspending unmanaged Power Apps developer environments Dec. 15. Learn what to convert, what to export, and how to preserve Dataverse records."
-    },
-    {
-      "id": "z0hgb0",
-      "title": "Google Adds KakaoTalk to AI Glasses: What South Korean Users Can Expect",
-      "url": "https://www.techrepublic.com/article/news-google-ai-glasses-kakaotalk-south-korea-apac/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T19:49:41.000Z",
-      "excerpt": "KakaoTalk on Google’s Android XR glasses can read messages, send dictated replies and answer calls in South Korea. Here’s when you still need your phone."
-    },
-    {
-      "id": "rzdyu9",
-      "title": "Microsoft, Meta outages underscore ongoing system woes",
-      "url": "https://www.ciodive.com/news/microsoft-meta-outages-underscore-ongoing-system-woes/877278/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-14T19:37:27.000Z",
-      "excerpt": "The outages come just weeks after a technical issue took down Microsoft 365 services globally, creating operational disruption for tech leaders."
-    },
-    {
-      "id": "d4tj2p",
-      "title": "IEEE Approves 1.6 Tbps Ethernet: What IT Should Check",
-      "url": "https://www.techrepublic.com/article/news-ieee-1-6-tbps-ethernet-standard/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T19:25:23.000Z",
-      "excerpt": "IEEE approves the 1.6 Tbps Ethernet standard. See where faster links could help and what IT teams should check on cabling, optics, power, and cooling."
-    },
-    {
-      "id": "1p2y5ei",
-      "title": "Meta Restores Instagram, WhatsApp and Facebook After Global Outage",
-      "url": "https://www.techrepublic.com/article/news-meta-outage-instagram-whatsapp-facebook/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T19:19:58.000Z",
-      "excerpt": "Meta restored Instagram, WhatsApp and Facebook after a Dec. 14 outage. See how to check business messages, ad delivery and automations after recovery."
-    },
-    {
-      "id": "vhwwlr",
-      "title": "Google Drive Update: HTML Files Now Open in Google Sites",
-      "url": "https://www.techrepublic.com/article/news-google-drive-html-google-sites/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T19:11:19.000Z",
-      "excerpt": "Google Drive opens HTML files in Google Sites as private drafts. See who can use the feature, how the rollout works, and what to check before you publish."
-    },
-    {
-      "id": "1jtxnk0",
-      "title": "Apple’s 2027 Roadmap: Six iPhones, New Macs, and AI Glasses",
-      "url": "https://www.techrepublic.com/article/news-apple-2027-roadmap-iphones-ai-glasses/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T19:02:33.000Z",
-      "excerpt": "Apple’s reported 2027 roadmap includes six iPhones, new Macs, and AI glasses. Here’s what IT teams can check before budgeting for upgrades or piloting devices."
-    },
-    {
-      "id": "1clkr4m",
-      "title": "Chipotle deploys AI forecast tool, creates AI exec role",
-      "url": "https://www.restaurantdive.com/news/chipotle-cook-to-needs-ai-forecast-tool/877198/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-14T18:45:00.000Z",
-      "excerpt": "The chain’s new Cook to Needs tool will offer employees predictions for ingredient needs based on sales data and catering orders."
-    },
-    {
-      "id": "wthfwa",
-      "title": "In memoriam: John Gallant, longtime editor and champion of tech journalism, 1957-2026",
-      "url": "https://www.networkworld.com/article/4260088/in-memoriam-john-gallant-longtime-editor-and-champion-of-tech-journalism-1957-2026.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-14T18:31:41.000Z",
-      "excerpt": "John Gallant, a veteran of tech publishing and longtime editor of Network World, passed away on Dec. 12. It feels impossible to capture just how exceptional John was, but we’ll do our best. John began his career at IDG Communications (now Foundry) in the…"
-    },
-    {
-      "id": "jgfciv",
-      "title": "Keep your agents close. Keep your data closer.",
-      "url": "https://www.cio.com/article/4260583/keep-your-agents-close-keep-your-data-closer.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-14T17:53:44.000Z",
-      "excerpt": "Over the past few months, the companies developing AI models have been dominating headlines with warnings about the growing threat of frontier models. From agents breaching sandbox perimeters to evidence that they have circumvented their own monitoring, the…"
-    },
-    {
-      "id": "2ub1m2",
-      "title": "Your AI pilot works. Is your infrastructure ready for production?",
-      "url": "https://www.cio.com/article/4260515/your-ai-pilot-works-is-your-infrastructure-ready-for-production.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-14T17:20:57.000Z",
-      "excerpt": "Despite growing investment and tangible signs of ROI, enterprises are struggling to turn early AI experimentation into scalable, production-ready use cases. Many are hampered by limited expertise, infrastructure challenges, and architectural complexities.…"
-    },
-    {
-      "id": "uty7rt",
-      "title": "BOOX Palma 3 vs Palma 2 Pro: Is Color E Ink Worth $60 More?",
-      "url": "https://www.techrepublic.com/article/news-boox-palma-3-vs-palma-2-pro/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T17:14:07.000Z",
-      "excerpt": "The BOOX Palma 3 costs $60 less than the Palma 2 Pro but drops color E Ink and 5G data support. Compare displays, performance, storage, battery specifications, and stylus features before choosing."
-    },
-    {
-      "id": "1f7zwdb",
-      "title": "Anduril taps Path Robotics for Navy shipbuilding project",
-      "url": "https://www.manufacturingdive.com/news/anduril-path-robotics-us-navy-welding-submarine-arsenal-2/877217/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-14T17:09:00.000Z",
-      "excerpt": "The companies plan to scale Path’s autonomous welding technology at Anduril’s upcoming Arsenal-2, a multibillion-dollar shipyard focused on Virginia-class submarine components."
-    },
-    {
-      "id": "1c2d7dr",
-      "title": "Meet Dash: The AI Teammate for Work That’s Actually Fun",
-      "url": "https://www.process.st/announcing-dash/",
-      "source": "Process.st",
-      "lang": "en",
-      "date": "2026-12-14T16:35:21.000Z",
-      "excerpt": "For the past year, Process Street has been our lab. Here's what it taught us about agents, and why the AI teammate that came out of it is a dog. The post Meet Dash: The AI Teammate for Work That’s Actually Fun first appeared on Process Street | Compliance…"
-    },
-    {
-      "id": "ykzqt9",
-      "title": "Grocery inflation spikes as tomato prices soar",
-      "url": "https://www.grocerydive.com/news/grocery-inflation-november-2026-tomatoes-lettuce/877222/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-14T16:28:00.000Z",
-      "excerpt": "Food-at-home prices rose at a 3.1% annual clip in November — the highest level for the metric since mid-2023 — according to the Bureau of Labor Statistics."
-    },
-    {
-      "id": "xkvmp9",
-      "title": "Kroger under investigation by Labor Department",
-      "url": "https://www.grocerydive.com/news/kroger-labor-department-investigation-perm-applications/877190/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-14T16:23:00.000Z",
-      "excerpt": "The federal agency suspended processing applications by the grocer to bring in workers from outside the U.S. as it looks into the company’s use of foreign labor programs."
-    },
-    {
-      "id": "fx1g8b",
-      "title": "Nissan invests $1.4B in U.S.-made hybrids, next-gen SUVs",
-      "url": "https://www.manufacturingdive.com/news/nissan-invests-14b-in-us-made-hybrids-next-gen-suvs/877123/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-14T16:17:28.000Z",
-      "excerpt": "The automaker said planned investments in Mississippi and Tennessee operations aim to localize more of the vehicle assembly that matters most for sales volume."
-    },
-    {
-      "id": "1ywbeu",
-      "title": "Kindle Scribe Colorsoft vs reMarkable Paper Pro: Which Handles PDFs Better?",
-      "url": "https://www.techrepublic.com/article/news-kindle-scribe-colorsoft-vs-remarkable-paper-pro/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-14T15:49:43.000Z",
-      "excerpt": "The Kindle Scribe Colorsoft and reMarkable Paper Pro both support PDF annotation, but reported export problems, cloud controls, and subscription costs create important differences for workplace use."
-    },
-    {
-      "id": "48p7nd",
-      "title": "Why restaurants shouldn’t treat GLP-1 users like traditional dieters",
-      "url": "https://www.restaurantdive.com/news/restaurant-glp1-menu-trends/876686/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-14T15:27:57.000Z",
-      "excerpt": "“For some guests, the question becomes less about resisting a large meal and more about finding something worth ordering when they do not want much food,” said Simon-Kucher’s Philip Daus."
-    },
-    {
-      "id": "1tb60a0",
-      "title": "Manufacturers’ Q4 outlook improves, but cost pressures remain",
-      "url": "https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-14T15:03:00.000Z",
-      "excerpt": "Rising raw material costs ranked as manufacturers’ top business challenge, the National Association of Manufacturers said in its latest outlook survey."
-    },
-    {
-      "id": "1e172db",
-      "title": "Chobani launches unsweetened coffee creamer as consumers shun sugar",
-      "url": "https://www.fooddive.com/news/chobani-innovation-coffee-creamer-natural-sugar/876992/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-14T15:00:00.000Z",
-      "excerpt": "The Greek yogurt giant, which controls 12.9% of the creamer space, said a fifth of coffee drinkers are avoiding sweetness in their favorite brew."
-    },
-    {
-      "id": "1hklbox",
-      "title": "Marco’s Pizza expands into hotels",
-      "url": "https://www.restaurantdive.com/news/marcos-pizza-opens-hotel-michigan-cicero-hospitality-group/877106/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-14T14:49:54.000Z",
-      "excerpt": "Cicero Hospitality Group will open the chain’s first hotel restaurant in Michigan and is considering additional sites for the pizza chain within its portfolio."
-    },
-    {
-      "id": "1ouhc77",
-      "title": "‘Absolutely devastating’: Hemp ban pulls rug out from THC beverage industry",
-      "url": "https://www.fooddive.com/news/hemp-ban-thc-beverages-industry-adapts/877193/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-14T14:29:00.000Z",
-      "excerpt": "Companies are rethinking their business models and launching alternative products, but remain hopeful the prohibition is only temporary."
-    },
-    {
-      "id": "1mrvv3a",
-      "title": "Toyota’s New Kanri: Learn from the Move, Not the Model",
-      "url": "https://www.lean.org/the-lean-post/articles/toyotas-new-kanri-learn-from-the-move-not-the-model/",
-      "source": "Lean.org",
-      "lang": "en",
-      "date": "2026-12-14T12:56:32.000Z",
-      "excerpt": "Toyota is sending its support functions back to the gemba with a new Kanri Group. The author argues this is a chance to learn how Toyota corrects itself while it is happening, and that this time, being late would be a choice."
     }
   ]
 }
