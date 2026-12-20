@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:36:19.910Z",
+  "updated": "2026-12-20T11:44:20.952Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -128,6 +128,15 @@
       "excerpt": "I spend much of my time talking with the world’s largest hyperscalers, cloud providers, and enterprises about how AI is reshaping their businesses and the role data will play in their future growth. Regardless of industry or geography, those conversations…"
     },
     {
+      "id": "2xwwd7",
+      "title": "Can GPT-6.3 Astra Read Lips? What OpenAI’s Model Can Do With Video",
+      "url": "https://www.techrepublic.com/article/news-gpt-6-3-astra-lip-reading-video/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-18T19:41:46.000Z",
+      "excerpt": "Can GPT-6.3 Astra read lips? See what two creator tests found, how OpenAI’s model analyzes video, and why consent matters when people are filmed in public."
+    },
+    {
       "id": "hj9z5w",
       "title": "$1.1T defense bill with industrial investments stalls on Capitol Hill",
       "url": "https://www.manufacturingdive.com/news/ndaa-fy2027-congress-defense-industrial-base-dod-pete-hegseth/877010/",
@@ -243,6 +252,15 @@
       "lang": "en",
       "date": "2026-12-18T15:03:07.000Z",
       "excerpt": "Microsoft offers automatic repair for some failed Windows 11 December updates. See when to reinstall Windows and how to verify security patches."
+    },
+    {
+      "id": "coaouk",
+      "title": "This Week in Tech: Smart Glasses, AI Homework, and the Fight Over the Off Switch",
+      "url": "https://www.techrepublic.com/article/this-week-in-tech-smart-glasses-ai-homework-and-the-fight-over-the-off-switch/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-18T15:01:14.000Z",
+      "excerpt": "See what you missed in Daily Tech Insider from Dec. 14–18."
     },
     {
       "id": "sjskqz",
@@ -882,24 +900,6 @@
       "lang": "en",
       "date": "2026-12-16T21:30:22.000Z",
       "excerpt": "The suspension will remain in place until further notice as the parcel carrier works through a volume backlog, per a customer communication."
-    },
-    {
-      "id": "1q0vdhz",
-      "title": "States Sue OpenAI and Other AI Labs Over Safety: What IT Teams Should Watch",
-      "url": "https://www.techrepublic.com/article/news-states-sue-openai-ai-model-safety/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-16T21:12:20.000Z",
-      "excerpt": "Four states sued OpenAI and other AI labs, seeking independent safety reviews for high-risk models. See what the filing does and doesn’t change for IT teams."
-    },
-    {
-      "id": "sbbewn",
-      "title": "Allstate, MetLife and Athene hit by wave of attacks targeting insurers",
-      "url": "https://www.ciodive.com/news/allstate-metlife-athene-insurance-attacks-AI/886090/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-16T21:11:00.000Z",
-      "excerpt": "Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks."
     }
   ]
 }
