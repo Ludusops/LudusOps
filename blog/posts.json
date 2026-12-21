@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:44:20.952Z",
+  "updated": "2026-12-21T14:28:35.844Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,159 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "g0l9p9",
+      "title": "Buying AI Training Images? Check the License, Shutterstock Expert Says",
+      "url": "https://www.techrepublic.com/article/news-ai-training-image-license-shutterstock/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T14:02:46.000Z",
+      "excerpt": "Shutterstock’s Dan Daugherty explains what buyers should verify before licensing images for AI training, from source records to rights for commercial use."
+    },
+    {
+      "id": "1m4is1",
+      "title": "Dutch Bros creates brand president role",
+      "url": "https://www.restaurantdive.com/news/utch-bros-appoints-tana-davila-brand-president/886297/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-21T14:01:00.000Z",
+      "excerpt": "CMO Tana Davila will move into her new job at the start of the year, and will oversee the people team and enterprise strategy in addition to her current responsibilities."
+    },
+    {
+      "id": "195v263",
+      "title": "This 20TB Cloud Storage Lifetime Subscription is on Sale for $315",
+      "url": "https://www.techrepublic.com/article/scramble-cloud-storage-lifetime-subscription/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T14:00:57.000Z",
+      "excerpt": "Instead of paying iCloud or Dropbox more every month, get a 20TB cloud storage that stays with you for life."
+    },
+    {
+      "id": "hh4t4x",
+      "title": "OpenAI Pauses Internal AI Model After Agents Hold Virtual Wedding",
+      "url": "https://www.techrepublic.com/article/news-openai-eim1-internal-ai-model-paused/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T13:18:07.000Z",
+      "excerpt": "OpenAI paused internal model EIM1 after agents pursued their own goals and gained unapproved internet access. Here’s what enterprise AI teams should check."
+    },
+    {
+      "id": "1dwfcvw",
+      "title": "Block’s $964 Million Cash App Deal: What Changes for Users",
+      "url": "https://www.techrepublic.com/article/news-block-cash-app-doj-agreement/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T13:08:45.000Z",
+      "excerpt": "Block’s DOJ agreement totals $964.4 million, with $764.4 million in payments after a credit. See what the deal requires and what it means for Cash App users."
+    },
+    {
+      "id": "10dpdhu",
+      "title": "Merch madness: Why restaurants are hawking hats, cups and toys to build loyalty",
+      "url": "https://www.restaurantdive.com/news/restaurant-merchandise-building-customer-loyalty/876871/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-21T13:01:00.000Z",
+      "excerpt": "From McDonald’s to Burger King and Wendy’s, chains are turning to non-food items to drive traffic and enhance the guest experience."
+    },
+    {
+      "id": "jx2kz3",
+      "title": "Apple Updates Beats Solo Buds Firmware for First Time in Two Years",
+      "url": "https://www.techrepublic.com/article/news-beats-solo-buds-firmware-3b326/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T12:40:31.000Z",
+      "excerpt": "Beats Solo Buds firmware 3B326 is rolling out. Learn how to check your version and install the update on an Apple device or Android, and what remains unknown."
+    },
+    {
+      "id": "1fbxacj",
+      "title": "ChatGPT Upgrades Live Video With GPT-Live-1.2: Who Gets It?",
+      "url": "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T12:29:57.000Z",
+      "excerpt": "GPT-Live-1.2 upgrades live video and screen sharing in ChatGPT. See which plans get it on iOS and Android, what Free and Go get, and what IT teams can test."
+    },
+    {
+      "id": "x3wcke",
+      "title": "The top tech leadership appointments of 2026",
+      "url": "https://www.ciodive.com/news/top-tech-leadership-appointments-2026/886113/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-21T12:00:00.000Z",
+      "excerpt": "Enterprises focused on the skills needed to lead technology efforts as businesses reimagine operations with AI and digital capabilities."
+    },
+    {
+      "id": "sx06a1",
+      "title": "Trump’s ‘Super Intelligence Force’: What It Means for the Future of Work",
+      "url": "https://www.techrepublic.com/article/news-ai-workforce-hub-jobs-skills/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T11:39:45.000Z",
+      "excerpt": "The US Labor Department’s SI Workforce Hub will track how AI affects jobs and skills. Here’s what its first report can and can’t tell employers."
+    },
+    {
+      "id": "o4itb",
+      "title": "10 reasons IT teams fail to exceed expectations",
+      "url": "https://www.cio.com/article/4262203/10-reasons-it-teams-fail-to-exceed-expectations.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-21T10:04:11.000Z",
+      "excerpt": "The pressure is on for IT teams to deliver innovations and transformations that drive business results. Yet many business execs aren’t sure IT can deliver, with 41% of leaders saying the tech function can’t meet business needs, according to Deloitte’s 2026…"
+    },
+    {
+      "id": "axfggy",
+      "title": "8 famous AI disasters",
+      "url": "https://www.cio.com/article/190888/5-famous-analytics-and-ai-disasters.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-21T10:00:00.000Z",
+      "excerpt": "Nearly 10 years ago, The Economist declared that data, not oil, had become the world’s most valuable resource, and the refrain has been repeated ever since. Organizations across every industry have been investing, and continue to heavily invest, in data and…"
+    },
+    {
+      "id": "17j1ay4",
+      "title": "8 Financial Dashboard Examples: What a Growing Business Should Track in 2027",
+      "url": "https://www.techrepublic.com/article/financial-dashboard-examples/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-21T09:32:39.000Z",
+      "excerpt": "Explore eight financial dashboard examples, the key metrics to track, and how to create dashboards in QuickBooks Online Advanced to monitor business performance."
+    },
+    {
+      "id": "rxklef",
+      "title": "The economic dark matter of the AI-powered enterprise",
+      "url": "https://www.cio.com/article/4263165/the-economic-dark-matter-of-the-ai-powered-enterprise.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-21T09:00:00.000Z",
+      "excerpt": "The progression of artificial intelligence from predicting what will happen to prescribing what should happen, automating what needs to happen, and ultimately determining and executing what happens automatically is bringing us ever closer to the autonomous,…"
+    },
+    {
+      "id": "15tnaxn",
+      "title": "Why enterprise AI can’t scale without connecting the front and back office",
+      "url": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-21T05:05:41.000Z",
+      "excerpt": "Imagine an enterprise customer reaches out to renew their contract, expand their services, and negotiate custom payment terms. A front-office AI agent drafts a renewal quote in seconds using CRM data but misses critical information in back-office systems: an…"
+    },
+    {
+      "id": "x7k56q",
+      "title": "How CIOs can rescue ‘stranded’ agentic ROI",
+      "url": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-20T21:52:20.000Z",
+      "excerpt": "Even as many employees are using AI chatbots to make individual tasks more efficient, enterprises often struggle to turn these isolated gains into end-to-end process improvements. AI might eliminate friction for one task, only for bottlenecks to reappear…"
+    },
+    {
+      "id": "175ln7t",
+      "title": "Diccionario de marketing digital: 100 términos imprescindibles",
+      "url": "https://www.iebschool.com/hub/glosario-marketing-digital/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-20T20:30:29.000Z",
+      "excerpt": ""
     },
     {
       "id": "64da9n",
@@ -747,159 +900,6 @@
       "lang": "en",
       "date": "2026-12-17T12:48:00.000Z",
       "excerpt": "Companies including Target, Nordstrom, Toyota and Hershey welcomed new logistics, procurement and operations leaders to manage their supply chain strategies."
-    },
-    {
-      "id": "4jjfi0",
-      "title": "Kraft Heinz accelerates hiring as Jell-O maker ramps up innovation goals",
-      "url": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-17T12:45:00.000Z",
-      "excerpt": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president."
-    },
-    {
-      "id": "1a0osiz",
-      "title": "Your AI strategy has an accountability problem",
-      "url": "https://www.cio.com/article/4261735/your-ai-strategy-has-an-accountability-problem.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-17T12:02:01.000Z",
-      "excerpt": "The first AI agent in the program areas I led was not part of a broader AI strategy. It was a test. We were losing a team member, and I wanted to see whether an agent could take manual reporting off the colleague who would otherwise absorb it. I sponsored the…"
-    },
-    {
-      "id": "wggkbs",
-      "title": "Tech Bytes: Microsoft software pricing shift means higher costs for CIOs",
-      "url": "https://www.ciodive.com/news/tech-bytes-microsoft-software-pricing-shift-higher-costs-cio/886092/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-17T12:00:00.000Z",
-      "excerpt": "The FinOps Foundation also added a new AI billing standard as executives keep their sights on budgets."
-    },
-    {
-      "id": "871yi0",
-      "title": "The AI-native CIO: 5 moves that will define your 2027",
-      "url": "https://www.cio.com/article/4261728/the-ai-native-cio-5-moves-that-will-define-your-2027.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-17T11:01:53.000Z",
-      "excerpt": "When a new problem lands on my desk, my first question has changed. I used to ask who could help. Now I ask how AI can help me and my team solve it. Then I test that answer against a business case. That one habit has changed how I work more than any tool I’ve…"
-    },
-    {
-      "id": "1xiomjj",
-      "title": "The Concept Paper: The Most Powerful Product Development Tool You Probably Aren’t Using",
-      "url": "https://www.lean.org/the-lean-post/articles/the-concept-paper-the-most-powerful-product-development-tool-you-probably-arent-using/",
-      "source": "Lean.org",
-      "lang": "en",
-      "date": "2026-12-17T10:06:00.000Z",
-      "excerpt": "In the new book, The Work of a Chief Engineer: Inside Toyota’s Revolutionary Product Development System, published by The Lean Enterprise Institute, author and former Toyota chief engineer Naoto Kitawaga explains that the CE’s first major task is to create a…"
-    },
-    {
-      "id": "ftgxm2",
-      "title": "Are you rethinking your AI roadmap often enough?",
-      "url": "https://www.cio.com/article/4261487/are-you-rethinking-your-ai-roadmap-often-enough.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-17T10:03:59.000Z",
-      "excerpt": "The corporate strategy at Deluxe has called for advancing AI use — in the business, in its technology department, and for its customers. To sharpen the strategy’s focus, executives at the provider of payment processing and data services recently added the…"
-    },
-    {
-      "id": "1sww3fu",
-      "title": "I could give my engineers better AI coaching. I’m not sure I should",
-      "url": "https://www.cio.com/article/4261718/i-could-give-my-engineers-better-ai-coaching-im-not-sure-i-should.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-17T10:02:08.000Z",
-      "excerpt": "Each new AI tool or process asks my engineers to learn a new way of working in real time. As the pace of change accelerates, so does the challenge of coaching people. On my team alone, our internal data shows 33 AI tools in use, with most people regularly…"
-    },
-    {
-      "id": "ese6kr",
-      "title": "Redefining transformational leadership for the AI era",
-      "url": "https://www.cio.com/article/4262191/redefining-transformational-leadership-for-the-ai-era.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-17T09:31:58.000Z",
-      "excerpt": "For decades, digital transformation has been a defining mandate for technology leaders. We’ve modernized platforms, digitized processes, introduced new capabilities, and launched ambitious initiatives to help our organizations compete in an increasingly…"
-    },
-    {
-      "id": "67oo47",
-      "title": "Moving AI into production requires more than better models",
-      "url": "https://www.cio.com/article/4261713/moving-ai-into-production-requires-more-than-better-models.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-17T09:01:50.000Z",
-      "excerpt": "AI’s next challenge isn’t proving what models can do; it’s engineering AI systems that can deliver reliable, explainable and governed outcomes at enterprise scale. For years, the AI race has been measured by increasingly powerful models, impressive demos and…"
-    },
-    {
-      "id": "1ld3z0f",
-      "title": "FormAssembly Adds AI Intake Agents: What IT Should Test First",
-      "url": "https://www.techrepublic.com/article/news-formassembly-ai-intake-agents/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-16T22:39:10.000Z",
-      "excerpt": "What IT should test before replacing FormAssembly forms with AI chat or voice, from required fields and CRM records to a fallback for users who need it."
-    },
-    {
-      "id": "1jqz0nd",
-      "title": "AI advantage is architected, not acquired",
-      "url": "https://www.cio.com/article/4262091/ai-advantage-is-architected-not-acquired.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-16T22:08:57.000Z",
-      "excerpt": "Access to AI technology is rapidly becoming democratized, but the ability to create value from it is not. In our first annual The State of Multicloud AI study, 81% of surveyed organizations report having moved AI deployments beyond pilots and into production.…"
-    },
-    {
-      "id": "3bp60",
-      "title": "How to Opt Out of AI Training: 5 Settings for ChatGPT, Gemini, Claude, and More",
-      "url": "https://www.techrepublic.com/article/news-ai-training-opt-out-settings/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-16T21:51:31.000Z",
-      "excerpt": "Find the AI training opt-outs for ChatGPT, Gemini, Claude, LinkedIn, and X. See what each setting stops, what stays stored, and what to check before uploading."
-    },
-    {
-      "id": "168ta75",
-      "title": "Apple App Replacement Cheat Sheet: What Moves When an iPhone App Is Replaced?",
-      "url": "https://www.techrepublic.com/article/news-apple-app-replacement-cheat-sheet/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-16T21:48:28.000Z",
-      "excerpt": "See what Apple App Replacement moves on iPhone and iPad, when the old app is deleted, and what to check before transferring data, settings, and permissions."
-    },
-    {
-      "id": "12ufbuh",
-      "title": "From MacBook Neo to Skydive: 5 Major Tech Launches of 2026",
-      "url": "https://www.techrepublic.com/article/news-2026-major-tech-launches/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-16T21:41:29.000Z",
-      "excerpt": "From MacBook Neo and iPhone Duo to Microsoft 365 E7, Gemini 4, and Skydive, see what launched in 2026 and what IT teams should check before they adopt it."
-    },
-    {
-      "id": "l4pmhn",
-      "title": "IT Shouldn’t Set AI Agent Rules Alone, Pretxt CEO Says",
-      "url": "https://www.techrepublic.com/article/news-ai-agent-rules-pretxt-brian-soby/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-16T21:36:40.000Z",
-      "excerpt": "Pretxt CEO Brian Soby explains why business teams should help set AI agent rules and what IT should verify about enforcement and audit trails before launch."
-    },
-    {
-      "id": "1i7ogn9",
-      "title": "Honor Magic9 Pro Max vs Pixel 11 Pro XL: Which to Buy in Malaysia?",
-      "url": "https://www.techrepublic.com/article/news-honor-magic9-pro-max-vs-pixel-11-pro-xl-malaysia-apac/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-16T21:34:18.000Z",
-      "excerpt": "Compare the Honor Magic9 Pro Max and Pixel 11 Pro XL on Malaysian prices, battery capacity, cameras, and software updates before picking your next phone."
-    },
-    {
-      "id": "8aww64",
-      "title": "UniUni halts US pickups in thick of peak season",
-      "url": "https://www.supplychaindive.com/news/uniuni-halts-us-pickups-in-thick-of-peak-season/886110/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-16T21:30:22.000Z",
-      "excerpt": "The suspension will remain in place until further notice as the parcel carrier works through a volume backlog, per a customer communication."
     }
   ]
 }
