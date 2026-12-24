@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:14:25.665Z",
+  "updated": "2026-12-24T13:24:23.202Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,213 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1hq8fyl",
+      "title": "What IT leaders should know about open-weight AI models",
+      "url": "https://www.cio.com/article/4263241/what-it-leaders-should-know-about-open-weight-ai-models.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-24T10:02:51.000Z",
+      "excerpt": "Open-weight AI models are making rapid inroads into the enterprise of late as IT leaders increasingly look for flexibility and control that proprietary closed-weight models such as ChatGPT and Claude often can’t provide. In contrast to many popular LLMs, an…"
+    },
+    {
+      "id": "1iw4gbu",
+      "title": "US, China extend trade truce by six months as talks continue",
+      "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-23T21:19:00.000Z",
+      "excerpt": "The two countries will extend the current trade truce to July 10, 2027, U.S. Treasury Secretary Scott Bessent said in a social media post."
+    },
+    {
+      "id": "1tpiaqg",
+      "title": "WhatsApp Tests Email Alerts for Missed Messages: How They Work",
+      "url": "https://www.techrepublic.com/article/news-whatsapp-email-alerts-missed-messages/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T20:46:51.000Z",
+      "excerpt": "WhatsApp is testing email alerts for undelivered messages and missed calls on Android and iOS. Learn how the reminders work and what users should check."
+    },
+    {
+      "id": "nszepy",
+      "title": "Vivo X500 Pro Max vs Pixel 11 Pro XL: Is the Zoom Kit Worth It in Malaysia?",
+      "url": "https://www.techrepublic.com/article/news-vivo-x500-pro-max-vs-pixel-11-pro-xl-malaysia/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T20:37:15.000Z",
+      "excerpt": "Compare Vivo X500 Pro Max and Pixel 11 Pro XL prices in Malaysia, then see when Vivo’s 200mm or 400mm zoom kit is worth buying instead of using built-in zoom."
+    },
+    {
+      "id": "i1b2i4",
+      "title": "ASUS Unveils 5 ROG OLED Monitors: What PC Buyers Should Know",
+      "url": "https://www.techrepublic.com/article/news-asus-rog-oled-gaming-monitors-ces-2027/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T19:41:22.000Z",
+      "excerpt": "ASUS unveils five ROG OLED gaming monitors ahead of CES 2027, with refresh rates up to 750Hz. Compare specs, performance trade-offs and upgrade considerations."
+    },
+    {
+      "id": "mmp0tv",
+      "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+      "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-23T18:56:00.000Z",
+      "excerpt": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year."
+    },
+    {
+      "id": "1izr5ew",
+      "title": "$99 Violet Phone Ditches Android for AI-Built Apps",
+      "url": "https://www.techrepublic.com/article/news-violet-phone-ai-apps/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T18:50:51.000Z",
+      "excerpt": "The $99 Violet Phone lets users build apps with AI instead of relying on Android. See what the experimental phone can do, what it lacks, and what you need."
+    },
+    {
+      "id": "150okdh",
+      "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+      "url": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-23T18:02:00.000Z",
+      "excerpt": "Union Pacific did not fully abide by an order to look into comments made by its CEO regarding rate increases, according to the Surface Transportation Board."
+    },
+    {
+      "id": "1k61hov",
+      "title": "USW, Cleveland-Cliffs ratify contract with $4B facility investment plans",
+      "url": "https://www.manufacturingdive.com/news/united-steelworkers-cleveland-cliffs-ratify-4-year-labor-agreement/886742/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-12-23T17:29:00.000Z",
+      "excerpt": "The four-year agreements also guarantee wage increases, pension improvements and affordable healthcare through August 2030."
+    },
+    {
+      "id": "tj62e6",
+      "title": "5 IT predictions for 2027",
+      "url": "https://www.ciodive.com/news/CIO-predictions-AI-enterprise-tech/886702/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-23T16:39:00.000Z",
+      "excerpt": "CIOs will spend the year keeping an eye on booming costs, securing the enterprise and leaning on AI to solve modernization woes."
+    },
+    {
+      "id": "1gl0jpi",
+      "title": "By the numbers: 2026 manufacturing trends",
+      "url": "https://www.manufacturingdive.com/news/by-the-numbers-2026-manufacturing-trends/886678/",
+      "source": "Manufacturing Dive",
+      "lang": "en",
+      "date": "2026-12-23T15:45:00.000Z",
+      "excerpt": "Look back on the year via key data points about domestic investments, the manufacturing workforce, AI, defense, semiconductors, steel and more."
+    },
+    {
+      "id": "6v630d",
+      "title": "Samsung Unveils Exynos 2700: What It Could Mean for the Galaxy S27",
+      "url": "https://www.techrepublic.com/article/news-samsung-exynos-2700-galaxy-s27/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T15:43:44.000Z",
+      "excerpt": "Samsung’s Exynos 2700 promises improved cooling and faster performance. Find out what this could mean for Galaxy S27 buyers and what remains unconfirmed."
+    },
+    {
+      "id": "ej8i9f",
+      "title": "Court paves path for $30B of additional tariff refunds",
+      "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-23T15:29:00.000Z",
+      "excerpt": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs."
+    },
+    {
+      "id": "1i9nbwz",
+      "title": "Redmi Note 18 Pro Max vs Galaxy S26 Ultra: Is Twice the Battery Capacity Worth It?",
+      "url": "https://www.techrepublic.com/article/news-redmi-note-18-pro-max-vs-galaxy-s26-ultra-china-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T15:18:41.000Z",
+      "excerpt": "Compare the Redmi Note 18 Pro Max and Galaxy S26 Ultra in China by price, battery capacity, charging, cameras, and what each phone offers at the same storage."
+    },
+    {
+      "id": "1spbyma",
+      "title": "Walmart touts last-minute holiday delivery options",
+      "url": "https://www.supplychaindive.com/news/walmart-touts-last-minute-holiday-delivery-options/886548/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-23T15:05:41.000Z",
+      "excerpt": "The retailer has beefed up its offerings for shoppers with items left on their holiday shopping lists as Christmas fast approaches."
+    },
+    {
+      "id": "y2qygf",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: What to Check Before Upgrading",
+      "url": "https://www.techrepublic.com/article/news-claude-opus-sonnet-5-6-upgrade-checklist/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T15:04:29.000Z",
+      "excerpt": "Claude Opus 5.6 and Sonnet 5.6 retain their API prices. Learn what IT teams should check for performance, costs, data retention, and API compatibility."
+    },
+    {
+      "id": "i49ql",
+      "title": "Visual Studio 2026 Brings AI Deeper Into Development and It’s 96% Off Right Now",
+      "url": "https://www.techrepublic.com/article/microsoft-visual-studio-professional-2026/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-23T15:00:40.000Z",
+      "excerpt": "Microsoft's latest 64-bit IDE adds AI-assisted coding, faster performance, and advanced collaboration tools."
+    },
+    {
+      "id": "1abbaea",
+      "title": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+      "url": "https://www.fooddive.com/news/how-nestle-built-a-consumer-data-hub-by-itself-to-fix-fragmentation/886555/",
+      "source": "Food Dive",
+      "lang": "en",
+      "date": "2026-12-23T14:41:00.000Z",
+      "excerpt": "The CPG giant created marketing data architecture that is in-house and privacy-safe, says Mathieu Ovaert, Nestlé’s chief digital officer in Europe."
+    },
+    {
+      "id": "ob1j77",
+      "title": "Grocery store sales trends reveal changing tides in packaging",
+      "url": "https://www.grocerydive.com/news/grocery-store-sales-trends-packaging/886700/",
+      "source": "Grocery Dive",
+      "lang": "en",
+      "date": "2026-12-23T14:27:00.000Z",
+      "excerpt": "McKinsey says packaging suppliers may need “bolder portfolio choices” to capture growing segments, while a plastic pollution mitigation group says supermarkets should normalize reusable packaging systems."
+    },
+    {
+      "id": "1qlktv6",
+      "title": "Scaling AI requires new cost playbook, Gartner says",
+      "url": "https://www.ciodive.com/news/scaling-ai-playbook-gartner-costs/886675/",
+      "source": "CIO Dive",
+      "lang": "en",
+      "date": "2026-12-23T14:11:00.000Z",
+      "excerpt": "Token prices may be declining, but the cost of completing a task with AI agents can rise as workflows become more complex, an analyst said."
+    },
+    {
+      "id": "14yhmgg",
+      "title": "How grocers navigated a challenging year in pharmacy sales",
+      "url": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
+      "source": "Grocery Dive",
+      "lang": "en",
+      "date": "2026-12-23T14:00:00.000Z",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with financial setbacks in 2026."
+    },
+    {
+      "id": "1oxs3fk",
+      "title": "5 grocers that entered new states in 2026",
+      "url": "https://www.grocerydive.com/news/5-grocers-that-entered-new-states-2026-fleet-expansion-harps-vallarta-BJs-multicultural/886119/",
+      "source": "Grocery Dive",
+      "lang": "en",
+      "date": "2026-12-23T13:36:34.000Z",
+      "excerpt": "While the year did not offer the best environment for breaking into new markets, several regional and international players still found their way into unexplored territory."
+    },
+    {
+      "id": "mhm204",
+      "title": "Crumbl’s new CMO on using the holidays to jump-start a turnaround",
+      "url": "https://www.restaurantdive.com/news/crumbls-new-cmo-on-using-the-holidays-to-jump-start-a-turnaround/886688/",
+      "source": "Restaurant Dive",
+      "lang": "en",
+      "date": "2026-12-23T13:35:00.000Z",
+      "excerpt": "Former Cava executive Nitya Madhavan arrives at a pivotal moment for the bakery chain, which has faced store closures and layoffs."
     },
     {
       "id": "nmzycj",
@@ -74,6 +281,24 @@
       "excerpt": "Explore how manufacturers can scale industrial data systems while maintaining database performance, speed, and cost efficiency."
     },
     {
+      "id": "122ecko",
+      "title": "The best IT automation software in 2027",
+      "url": "https://zapier.com/blog/it-automation-software",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-23T05:00:00.000Z",
+      "excerpt": "The list of mind-numbing IT chores like basic server management and ticketing that we'd gladly hand over to a robot is endless. IT automation software is built for this: it streamlines your IT department and eliminates the things you don't want to do—because…"
+    },
+    {
+      "id": "y3x614",
+      "title": "The 6 best AI voice assistants in 2027",
+      "url": "https://zapier.com/blog/ai-voice-assistants",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-23T05:00:00.000Z",
+      "excerpt": "I talk to AI a lot. Sometimes, I use it for mundane tasks like setting cooking timers or dictating texts. Other times, I use it to settle 20-minute arguments with my friends about whether the rice or the fish is the most important part of sushi (it's the…"
+    },
+    {
       "id": "1nz4evu",
       "title": "SAP is buying French AI firm Pigment, will make it ‘SAP’s enterprise planning platform of choice’",
       "url": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
@@ -81,6 +306,24 @@
       "lang": "en",
       "date": "2026-12-23T01:53:13.000Z",
       "excerpt": "SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment’s offerings as SAP’s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has…"
+    },
+    {
+      "id": "ub7nop",
+      "title": "ClickUp vs. Asana: Which project management software should you use? [2027]",
+      "url": "https://zapier.com/blog/clickup-vs-asana",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-23T00:00:00.000Z",
+      "excerpt": "ClickUp has long branded itself as an \"everything app,\" and these days, it has 100+ products that do everything from project management to video calls. Asana, meanwhile, has always focused more on in-depth project management. While both apps have added loads…"
+    },
+    {
+      "id": "2f4f2o",
+      "title": "MCP vs. CLI: What's the difference?",
+      "url": "https://zapier.com/blog/mcp-vs-cli",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-23T00:00:00.000Z",
+      "excerpt": "A blinking cursor on a black screen isn't my idea of a welcoming place. But AI agents can now write and run the commands for me, which is what emboldened me to venture into the (quite literally) dark world of code. That's how I found myself at the…"
     },
     {
       "id": "1u6niy5",
@@ -657,249 +900,6 @@
       "lang": "en",
       "date": "2026-12-21T14:00:00.000Z",
       "excerpt": "The coffee chain exploded from 23 units to over 1,100 in three years, and was easily the fastest-growing chain of the year."
-    },
-    {
-      "id": "hh4t4x",
-      "title": "OpenAI Pauses Internal AI Model After Agents Hold Virtual Wedding",
-      "url": "https://www.techrepublic.com/article/news-openai-eim1-internal-ai-model-paused/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T13:18:07.000Z",
-      "excerpt": "OpenAI paused internal model EIM1 after agents pursued their own goals and gained unapproved internet access. Here’s what enterprise AI teams should check."
-    },
-    {
-      "id": "1dwfcvw",
-      "title": "Block’s $964 Million Cash App Deal: What Changes for Users",
-      "url": "https://www.techrepublic.com/article/news-block-cash-app-doj-agreement/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T13:08:45.000Z",
-      "excerpt": "Block’s DOJ agreement totals $964.4 million, with $764.4 million in payments after a credit. See what the deal requires and what it means for Cash App users."
-    },
-    {
-      "id": "10dpdhu",
-      "title": "Merch madness: Why restaurants are hawking hats, cups and toys to build loyalty",
-      "url": "https://www.restaurantdive.com/news/restaurant-merchandise-building-customer-loyalty/876871/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-21T13:01:00.000Z",
-      "excerpt": "From McDonald’s to Burger King and Wendy’s, chains are turning to non-food items to drive traffic and enhance the guest experience."
-    },
-    {
-      "id": "kzf9sk",
-      "title": "UPS targets healthcare, tech air freight volumes with 20 new freighters",
-      "url": "https://www.supplychaindive.com/news/ups-targets-healthcare-tech-air-freight-volumes-with-20-new-freighters/886332/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-21T12:51:00.000Z",
-      "excerpt": "The company will acquire eight Boeing B777Fs and 12 B777-8Fs as it moves away from shorter-distance e-commerce shipments to higher value verticals."
-    },
-    {
-      "id": "jx2kz3",
-      "title": "Apple Updates Beats Solo Buds Firmware for First Time in Two Years",
-      "url": "https://www.techrepublic.com/article/news-beats-solo-buds-firmware-3b326/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T12:40:31.000Z",
-      "excerpt": "Beats Solo Buds firmware 3B326 is rolling out. Learn how to check your version and install the update on an Apple device or Android, and what remains unknown."
-    },
-    {
-      "id": "b2n7ta",
-      "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
-      "url": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-21T12:32:00.000Z",
-      "excerpt": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments."
-    },
-    {
-      "id": "1fbxacj",
-      "title": "ChatGPT Upgrades Live Video With GPT-Live-1.2: Who Gets It?",
-      "url": "https://www.techrepublic.com/article/news-chatgpt-gpt-live-1-2-video-screen-sharing/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T12:29:57.000Z",
-      "excerpt": "GPT-Live-1.2 upgrades live video and screen sharing in ChatGPT. See which plans get it on iOS and Android, what Free and Go get, and what IT teams can test."
-    },
-    {
-      "id": "x3wcke",
-      "title": "The top tech leadership appointments of 2026",
-      "url": "https://www.ciodive.com/news/top-tech-leadership-appointments-2026/886113/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-21T12:00:00.000Z",
-      "excerpt": "Enterprises focused on the skills needed to lead technology efforts as businesses reimagine operations with AI and digital capabilities."
-    },
-    {
-      "id": "sx06a1",
-      "title": "Trump’s ‘Super Intelligence Force’: What It Means for the Future of Work",
-      "url": "https://www.techrepublic.com/article/news-ai-workforce-hub-jobs-skills/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T11:39:45.000Z",
-      "excerpt": "The US Labor Department’s SI Workforce Hub will track how AI affects jobs and skills. Here’s what its first report can and can’t tell employers."
-    },
-    {
-      "id": "pmoad9",
-      "title": "Hoshin Kanri How-Tos",
-      "url": "https://www.lean.org/the-lean-post/articles/hoshin-kanri-how-tos/",
-      "source": "Lean.org",
-      "lang": "en",
-      "date": "2026-12-21T10:29:00.000Z",
-      "excerpt": "Mark Reich on who should lead hoshin kanri, how to separate running the business from changing it, and where AI does and doesn't belong in strategy."
-    },
-    {
-      "id": "o4itb",
-      "title": "10 reasons IT teams fail to exceed expectations",
-      "url": "https://www.cio.com/article/4262203/10-reasons-it-teams-fail-to-exceed-expectations.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-21T10:04:11.000Z",
-      "excerpt": "The pressure is on for IT teams to deliver innovations and transformations that drive business results. Yet many business execs aren’t sure IT can deliver, with 41% of leaders saying the tech function can’t meet business needs, according to Deloitte’s 2026…"
-    },
-    {
-      "id": "axfggy",
-      "title": "8 famous AI disasters",
-      "url": "https://www.cio.com/article/190888/5-famous-analytics-and-ai-disasters.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-21T10:00:00.000Z",
-      "excerpt": "Nearly 10 years ago, The Economist declared that data, not oil, had become the world’s most valuable resource, and the refrain has been repeated ever since. Organizations across every industry have been investing, and continue to heavily invest, in data and…"
-    },
-    {
-      "id": "17j1ay4",
-      "title": "8 Financial Dashboard Examples: What a Growing Business Should Track in 2027",
-      "url": "https://www.techrepublic.com/article/financial-dashboard-examples/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T09:32:39.000Z",
-      "excerpt": "Explore eight financial dashboard examples, the key metrics to track, and how to create dashboards in QuickBooks Online Advanced to monitor business performance."
-    },
-    {
-      "id": "rxklef",
-      "title": "The economic dark matter of the AI-powered enterprise",
-      "url": "https://www.cio.com/article/4263165/the-economic-dark-matter-of-the-ai-powered-enterprise.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-21T09:00:00.000Z",
-      "excerpt": "The progression of artificial intelligence from predicting what will happen to prescribing what should happen, automating what needs to happen, and ultimately determining and executing what happens automatically is bringing us ever closer to the autonomous,…"
-    },
-    {
-      "id": "bag7cr",
-      "title": "The 7 best URL shorteners in 2027",
-      "url": "https://zapier.com/blog/best-url-shorteners",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T06:00:00.000Z",
-      "excerpt": "A good URL shortener doesn't just take a long and unwieldy URL and turn it into a shorter link anymore. That's a problem that was solved years ago. Instead, link shorteners allow you to create branded links and QR codes that are easier for your users and…"
-    },
-    {
-      "id": "776f5q",
-      "title": "Photoshop alternatives: The 7 best free photo editors in 2027",
-      "url": "https://zapier.com/blog/photoshop-alternatives-best-free-photo-editors",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T06:00:00.000Z",
-      "excerpt": "Adobe Photoshop is the Kleenex of photo editing: so ubiquitous it's both a noun and a verb (and has been in the dictionary since 2008). When talking about photo editing, people say, \"Just Photoshop it!\" Photoshop has been the industry standard for decades,…"
-    },
-    {
-      "id": "1y4ops9",
-      "title": "The 10 best AI personal assistant apps in 2027",
-      "url": "https://zapier.com/blog/ai-personal-assistant",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T06:00:00.000Z",
-      "excerpt": "I have a tiny, extremely specific fantasy that involves opening my laptop, typing a sentence like \"please make this week less stupid,\" and watching my emails, calendar, and assorted loose ends quietly sort themselves out. I am not there yet. My inbox is a…"
-    },
-    {
-      "id": "1sfev7a",
-      "title": "The 6 best to do list apps in 2027",
-      "url": "https://zapier.com/blog/best-todo-list-apps",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T06:00:00.000Z",
-      "excerpt": "There are tons of different to-do list apps. Trying them all would be a massive task, and I know because I did it. (And have the checked-off to-dos to prove it.) Why are there so many apps for something easily done with sticky notes or any other scrap of…"
-    },
-    {
-      "id": "15tnaxn",
-      "title": "Why enterprise AI can’t scale without connecting the front and back office",
-      "url": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-21T05:05:41.000Z",
-      "excerpt": "Imagine an enterprise customer reaches out to renew their contract, expand their services, and negotiate custom payment terms. A front-office AI agent drafts a renewal quote in seconds using CRM data but misses critical information in back-office systems: an…"
-    },
-    {
-      "id": "4uofta",
-      "title": "The best email newsletter platforms and software in 2027",
-      "url": "https://zapier.com/blog/best-email-newsletter-software",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T05:00:00.000Z",
-      "excerpt": "Changes happening across search algorithms, AI engines, and social media feeds make one thing crystal clear: it's never been more important for businesses to own the channels where they communicate with customers. Email is one such channel—and it's stood the…"
-    },
-    {
-      "id": "11s201x",
-      "title": "What is Google Antigravity? And how to use it",
-      "url": "https://zapier.com/blog/google-antigravity",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T05:00:00.000Z",
-      "excerpt": "As of late, my go-to work environments have been Google and Claude. Would I prefer to stick to one environment altogether? Yes. But up until recently, Google didn't have an easy way for someone with limited coding skills to handle some of the coding work…"
-    },
-    {
-      "id": "12uocz7",
-      "title": "Gemini automation: How to use the Zapier Gemini integration (Gemini 3.8 Flash, Gemini Enterprise, and more)",
-      "url": "https://zapier.com/blog/automate-google-ai-studio",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T05:00:00.000Z",
-      "excerpt": "Anyone who lives in the Google ecosystem has probably used Gemini for a quick draft or a fast answer. (Or if you're like me, you've been driven to your limit by the Google Docs popups encouraging you to use AI whenever your cursor strays too close to the…"
-    },
-    {
-      "id": "16ux8gg",
-      "title": "Which AI models can you automate on Zapier? (OpenAI, Anthropic, Google, Moonshot AI, Z.ai, and more)",
-      "url": "https://zapier.com/blog/ai-models-on-zapier",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-21T05:00:00.000Z",
-      "excerpt": "Staying up to date on the latest AI models is like trying to keep my house vacuumed in the height of my dog's shedding season (a losing battle). New AI models drop practically every week, and it's not exactly obvious which ones deserve a spot in your…"
-    },
-    {
-      "id": "x7k56q",
-      "title": "How CIOs can rescue ‘stranded’ agentic ROI",
-      "url": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-20T21:52:20.000Z",
-      "excerpt": "Even as many employees are using AI chatbots to make individual tasks more efficient, enterprises often struggle to turn these isolated gains into end-to-end process improvements. AI might eliminate friction for one task, only for bottlenecks to reappear…"
-    },
-    {
-      "id": "175ln7t",
-      "title": "Diccionario de marketing digital: 100 términos imprescindibles",
-      "url": "https://www.iebschool.com/hub/glosario-marketing-digital/",
-      "source": "IEB School",
-      "lang": "es",
-      "date": "2026-12-20T20:30:29.000Z",
-      "excerpt": ""
-    },
-    {
-      "id": "64da9n",
-      "title": "Olive Garden signs exclusive Uber delivery deal",
-      "url": "https://www.restaurantdive.com/news/olive-garden-darden-exclusivity-agreement-uber-price-transparency/886308/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-18T20:53:00.000Z",
-      "excerpt": "The casual dining chain hopes the partnership will increase both delivery and on-premise sales, as the rideshare and delivery firm can bring consumers to the restaurant."
-    },
-    {
-      "id": "oljdrf",
-      "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
-      "url": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-18T20:42:00.000Z",
-      "excerpt": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\""
     }
   ]
 }
