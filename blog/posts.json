@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:24:23.202Z",
+  "updated": "2026-12-25T13:12:48.573Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,51 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1lp7iii",
+      "title": "Making AI intelligence a collective effort",
+      "url": "https://www.cio.com/article/4263166/making-ai-intelligence-a-collective-effort.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-25T10:01:51.000Z",
+      "excerpt": "The next real gains in tech will come from collective intelligence where multiple specialized and independently built agents can collaborate, negotiate, and reason together. And as we look ahead, the practical question is how to move from individual model…"
+    },
+    {
+      "id": "xzq3vq",
+      "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
+      "url": "https://www.cio.com/article/4265171/ai-is-embedding-intelligence-and-efficiency-into-the-it-operations-landscape-at-lower-costs.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-25T08:43:53.000Z",
+      "excerpt": "Enterprise technology architectures have undergone significant change over the last decade as core technology hardware infrastructure adapted to the cloud, ‘software-defined’ protocols became prevalent, applications became modular & agile with microservices…"
+    },
+    {
+      "id": "1hwua1s",
+      "title": "Own a Full PDF Editor for Less Than One Month of Acrobat",
+      "url": "https://www.techrepublic.com/article/induspdf-editor-converter-lifetime-subscription/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-24T14:30:04.000Z",
+      "excerpt": "IndusPDF processes files locally on your device and includes editing, OCR, signing, and conversion for life."
+    },
+    {
+      "id": "1lnob4b",
+      "title": "Autodesk’s AutoCAD LT Is $145 for One Year Right Now",
+      "url": "https://www.techrepublic.com/article/autodesk-autocad-lt-subscription/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-24T14:00:37.000Z",
+      "excerpt": "AutoLISP & Smart Blocks can reduce repetitive work and help keep frequently used drawing elements consistent."
+    },
+    {
+      "id": "14wsme8",
+      "title": "Windows Backup vs File History: What Actually Comes Back on Your New PC?",
+      "url": "https://www.techrepublic.com/article/news-windows-backup-vs-file-history/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-24T13:50:31.000Z",
+      "excerpt": "Your new PC may have your familiar settings but not all your files. Find out what Windows Backup and File History can actually recover."
     },
     {
       "id": "1hq8fyl",
@@ -641,6 +686,15 @@
       "excerpt": "OpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their business needs. The invitation-only program, called Voyager,…"
     },
     {
+      "id": "16ux8gg",
+      "title": "Which AI models can you automate on Zapier? (OpenAI, Anthropic, Google, Moonshot AI, Z.ai, and more)",
+      "url": "https://zapier.com/blog/ai-models-on-zapier",
+      "source": "Zapier",
+      "lang": "en",
+      "date": "2026-12-22T05:00:00.000Z",
+      "excerpt": "Staying up to date on the latest AI models is like trying to keep my house vacuumed in the height of my dog's shedding season (a losing battle). New AI models drop practically every week, and it's not exactly obvious which ones deserve a spot in your…"
+    },
+    {
       "id": "1rsj7os",
       "title": "Claude models: Fable vs. Opus vs. Sonnet vs. Haiku",
       "url": "https://zapier.com/blog/claude-models",
@@ -846,60 +900,6 @@
       "lang": "en",
       "date": "2026-12-21T15:00:00.000Z",
       "excerpt": "Mohammed Abbas, who has held multiple senior roles at the produce company, will take over the top job from Mohammad Abu-Ghazaleh on Jan. 4."
-    },
-    {
-      "id": "qkamri",
-      "title": "Publix extends its reach beyond Florida",
-      "url": "https://www.grocerydive.com/news/publix-six-more-stores-florida-virginia-carolinas-kentucky/886351/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-21T14:54:00.000Z",
-      "excerpt": "The Sunshine State-based grocer shared plans for six new stores in Virginia, Kentucky and the Carolinas."
-    },
-    {
-      "id": "18dve6t",
-      "title": "Cerberus, Rocket Lab complete space entity acquisitions",
-      "url": "https://www.manufacturingdive.com/news/airbus-cerberus-rocket-lab-iridium-communications-mda-space-acquisitions/886409/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-21T14:18:26.000Z",
-      "excerpt": "Additionally, Canada-based MDA Space purchased a 70% ownership stake in Collecte Localisation Satellites, an AI-powered Earth geointelligence provider."
-    },
-    {
-      "id": "g0l9p9",
-      "title": "Buying AI Training Images? Check the License, Shutterstock Expert Says",
-      "url": "https://www.techrepublic.com/article/news-ai-training-image-license-shutterstock/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T14:02:46.000Z",
-      "excerpt": "Shutterstock’s Dan Daugherty explains what buyers should verify before licensing images for AI training, from source records to rights for commercial use."
-    },
-    {
-      "id": "1m4is1",
-      "title": "Dutch Bros creates brand president role",
-      "url": "https://www.restaurantdive.com/news/utch-bros-appoints-tana-davila-brand-president/886297/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-21T14:01:00.000Z",
-      "excerpt": "CMO Tana Davila will move into her new job at the start of the year, and will oversee the people team and enterprise strategy in addition to her current responsibilities."
-    },
-    {
-      "id": "195v263",
-      "title": "This 20TB Cloud Storage Lifetime Subscription is on Sale for $315",
-      "url": "https://www.techrepublic.com/article/scramble-cloud-storage-lifetime-subscription/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T14:00:57.000Z",
-      "excerpt": "Instead of paying iCloud or Dropbox more every month, get a 20TB cloud storage that stays with you for life."
-    },
-    {
-      "id": "10t3vbo",
-      "title": "7 Brew opened record-breaking 500 units in 2026",
-      "url": "https://www.restaurantdive.com/news/7brew-opens-record-breaking-500-units-2026/886315/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-21T14:00:00.000Z",
-      "excerpt": "The coffee chain exploded from 23 units to over 1,100 in three years, and was easily the fastest-growing chain of the year."
     }
   ]
 }
