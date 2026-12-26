@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:12:48.573Z",
+  "updated": "2026-12-26T12:34:25.006Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,51 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1wnksfi",
+      "title": "This Week in Tech: AI Agents Go Off Script, Gmail Backtracks, and Arc Shuts Down",
+      "url": "https://www.techrepublic.com/article/this-week-in-tech-ai-agents-go-off-script-gmail-backtracks-and-arc-shuts-down/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-25T15:00:37.000Z",
+      "excerpt": "See what you missed in Daily Tech Insider from Dec. 21–24."
+    },
+    {
+      "id": "1u6mvo6",
+      "title": "Systweak Keeps Sensitive PDF Work Off the Cloud for $39.99",
+      "url": "https://www.techrepublic.com/article/systweak-pdf-editor-pro/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-25T14:30:32.000Z",
+      "excerpt": "Edit sensitive PDFs locally with Systweak tools for conversion, compression, signatures, security, and more."
+    },
+    {
+      "id": "1lzyf0r",
+      "title": "MobiPDF Lifetime License Offers Full PDF Editing for $34.97",
+      "url": "https://www.techrepublic.com/article/mobipdf-ultimate-plan/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-25T14:00:54.000Z",
+      "excerpt": "A cross-platform PDF solution with advanced editing and conversion tools built for professional efficiency."
+    },
+    {
+      "id": "g0l9p9",
+      "title": "Buying AI Training Images? Check the License, Shutterstock Expert Says",
+      "url": "https://www.techrepublic.com/article/news-ai-training-image-license-shutterstock/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-25T14:00:46.000Z",
+      "excerpt": "Shutterstock’s Dan Daugherty explains what buyers should verify before licensing images for AI training, from source records to rights for commercial use."
+    },
+    {
+      "id": "okjv3b",
+      "title": "Got a New Phone for Christmas? Here’s How Long You Have to Change Your Mind",
+      "url": "https://www.techrepublic.com/article/news-christmas-phone-return-policy/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-25T12:56:24.000Z",
+      "excerpt": "Your Christmas phone's return window may expire before you unwrap it. Check retailer deadlines, restocking fees and trade-in rules before setting it up."
     },
     {
       "id": "1lp7iii",
@@ -855,51 +900,6 @@
       "lang": "en",
       "date": "2026-12-21T15:51:00.000Z",
       "excerpt": "Kroger, Ahold Delhaize and Sprouts Farmers Market were among the approximately 20 retailers that named new chief executives this year."
-    },
-    {
-      "id": "11hqx49",
-      "title": "Produce sales rise even as shoppers buy less",
-      "url": "https://www.grocerydive.com/news/produce-sales-november-2026-circana-210-analytics/886185/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-21T15:51:00.000Z",
-      "excerpt": "Higher prices drove dollar sales gains for fresh fruits and vegetables in November, but the quantity sold fell, 210 Analytics reported."
-    },
-    {
-      "id": "jmuuvb",
-      "title": "Xiaomi 18 Pro Max vs Vivo X500 Pro Max: Same Storage, Different Prices in Indonesia",
-      "url": "https://www.techrepublic.com/article/news-xiaomi-18-vs-vivo-x500-indonesia-apac/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T15:39:52.000Z",
-      "excerpt": "Xiaomi's discounted 512GB flagship costs Rp5 million less than Vivo's list price in Indonesia. Here's how their hardware and features compare."
-    },
-    {
-      "id": "r90a2d",
-      "title": "UNFI brings full-case automation online at Illinois site",
-      "url": "https://www.supplychaindive.com/news/unfi-brings-full-case-automation-online-at-illinois-site/886361/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-21T15:15:31.000Z",
-      "excerpt": "The grocery distributor has also finished implementing a warehouse management system at 11 facilities, President and COO Giorgio “Matteo” Tarditi said."
-    },
-    {
-      "id": "50klaa",
-      "title": "HONOR Magic9 Pro Max vs Xiaomi 18 Pro: UAE Launch Bundles Pit Camera Gear Against Device Protection",
-      "url": "https://www.techrepublic.com/article/news-honor-magic9-xiaomi-18-pro-uae-emea/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T15:00:43.000Z",
-      "excerpt": "HONOR starts AED 200 below Xiaomi in the UAE, but which flagship offers better value once camera accessories, battery capacity and protection enter the equation?"
-    },
-    {
-      "id": "1hgxyl7",
-      "title": "Del Monte appoints 20-year insider as CEO",
-      "url": "https://www.fooddive.com/news/del-monte-appoints-20-year-insider-as-ceo/886314/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-21T15:00:00.000Z",
-      "excerpt": "Mohammed Abbas, who has held multiple senior roles at the produce company, will take over the top job from Mohammad Abu-Ghazaleh on Jan. 4."
     }
   ]
 }
