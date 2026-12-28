@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:46:42.874Z",
+  "updated": "2026-12-28T15:45:50.543Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,105 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1tm85s9",
+      "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+      "url": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-28T14:12:16.000Z",
+      "excerpt": "AI is helping security researchers uncover vulnerabilities that might otherwise have remained hidden for years. But finding flaws faster doesn’t necessarily mean fixing them before attackers strike. In 2026, several AI-assisted discoveries were followed by…"
+    },
+    {
+      "id": "4tb5lx",
+      "title": "Google Brings Phone-Based Passkey Sign-Ins to Cars With Google Built-in",
+      "url": "https://www.techrepublic.com/article/news-google-passkeys-phone-cars-google-built-in/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T13:39:48.000Z",
+      "excerpt": "Google Play services adds phone-based passkeys for Google Accounts in cars with Google built-in, including Advanced Protection. What should drivers check?"
+    },
+    {
+      "id": "ll8k7g",
+      "title": "CIOs’ hard-earned IT leadership lessons of 2026",
+      "url": "https://www.cio.com/article/4262205/cios-hard-earned-it-leadership-lessons-of-2026.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-28T10:04:03.000Z",
+      "excerpt": "November 2026 was a low point for tech: Microsoft 365 and Workday outages impacted thousands of companies, a US air traffic control system glitch grounded all planes, and widespread customer account lockouts took hold at major banks. Those events were a…"
+    },
+    {
+      "id": "i130ji",
+      "title": "If AI speeds up coding, why don’t companies see real benefits?",
+      "url": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-28T10:02:04.000Z",
+      "excerpt": "One of AI’s most advanced abilities is coding but math is a strong contender, too. Math moves quickly because it’s easy to double-check the work. The answer is either right or it isn’t. As a result, it’s possible to generate an infinite amount of training…"
+    },
+    {
+      "id": "1puhfs1",
+      "title": "Dos verdades y una mentira: ¿cuánto sabes del 2026 de IEBS?",
+      "url": "https://www.iebschool.com/hub/dos-verdades-y-una-mentira-cuanto-sabes-del-2026-de-iebs/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-28T07:00:00.000Z",
+      "excerpt": "Dos verdades, una mentira y un quiz sobre el año de IEBS. ¿Adivinas cuál es falsa?"
+    },
+    {
+      "id": "1pgttsn",
+      "title": "Cómo revisar una ficha de producto entre diseño, UX y SEO antes de publicarla",
+      "url": "https://www.iebschool.com/hub/disenador-ux-seo-marketing-analitica-usabilidad/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-27T19:30:00.000Z",
+      "excerpt": "Una mochila verde, una variante agotada y un bolsillo que no se ve. Así pueden probar juntos diseño, UX y SEO si la ficha móvil ayuda a elegir y describe el mismo producto al buscador."
+    },
+    {
+      "id": "dizskj",
+      "title": "Microlearning para el onboarding: enseña una decisión y comprueba si se aplica",
+      "url": "https://www.iebschool.com/hub/microlearning-en-formacion-empresarial-rrhh-2-0/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-27T18:15:00.000Z",
+      "excerpt": "Un ejercicio de atención al cliente muestra cómo convertir un error de incorporación en práctica breve y medir su efecto en casos nuevos."
+    },
+    {
+      "id": "v5ad5j",
+      "title": "Qué mostrar al cliente cuando vuelve del banco y su pago móvil sigue pendiente",
+      "url": "https://www.iebschool.com/hub/experiencia-cliente-metodos-pago-moviles-tecnologia-tecnologia/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-27T17:00:00.000Z",
+      "excerpt": "La app del banco se cierra y la tienda sigue esperando. Cuatro estados, un número de pedido y una prueba de compra permiten recuperar la experiencia sin duplicar el cobro."
+    },
+    {
+      "id": "e1tth9",
+      "title": "Cómo probar si la IA prioriza mejor las oportunidades de venta entre empresas",
+      "url": "https://www.iebschool.com/hub/como-utilizar-la-inteligencia-artificial-para-generacion-de-leads/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-27T15:45:00.000Z",
+      "excerpt": "Compara el orden que propone el modelo con una regla sencilla. Un ejemplo con 40 cuentas B2B para detectar aciertos, descartes y errores de seguimiento."
+    },
+    {
+      "id": "e8ooz5",
+      "title": "Cómo conservar el conocimiento de un equipo cuando se marcha quien conoce el proceso",
+      "url": "https://www.iebschool.com/hub/como-conservar-el-conocimiento-de-un-equipo-cuando-se-marcha-quien-conoce-el-proceso/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-27T14:30:00.000Z",
+      "excerpt": "Un relevo se comprueba cuando la persona que entra puede resolver una excepción. Un caso de inventario muestra qué observar, qué documentar y cómo probar el traspaso."
+    },
+    {
+      "id": "8unlhj",
+      "title": "John Molina, antiguo alumno del MBA en Transformación Digital, se incorpora como embajador de IEBS",
+      "url": "https://www.iebschool.com/hub/john-molina-antiguo-alumno-del-mba-en-transformacion-digital-se-incorpora-como-embajador-de-iebs/",
+      "source": "IEB School",
+      "lang": "es",
+      "date": "2026-12-27T13:15:00.000Z",
+      "excerpt": "El antiguo alumno cuenta qué pudo trasladar a los procesos de sus clientes en Centroamérica. Ahora se ofrece a hablar con quienes valoran el MBA."
     },
     {
       "id": "1y3hdtt",
@@ -801,105 +900,6 @@
       "lang": "en",
       "date": "2026-12-22T09:02:40.000Z",
       "excerpt": "CIOs are evaluating AI vendors on the wrong layer. I see technology leaders putting enormous energy into weighing vendors and deciding which AI model is best. That energy is misplaced. Models converge and get swapped quarterly, which makes them the least…"
-    },
-    {
-      "id": "1q1sbyu",
-      "title": "OpenAI launches invite-only Voyager program to build custom AI with enterprises",
-      "url": "https://www.cio.com/article/4264271/openai-launches-invite-only-voyager-program-to-build-custom-ai-with-enterprises.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-22T09:02:07.000Z",
-      "excerpt": "OpenAI has launched a program that gives select companies early access to its most advanced AI technology and allows them to work with the ChatGPT maker to develop capabilities tailored to their business needs. The invitation-only program, called Voyager,…"
-    },
-    {
-      "id": "16ux8gg",
-      "title": "Which AI models can you automate on Zapier? (OpenAI, Anthropic, Google, Moonshot AI, Z.ai, and more)",
-      "url": "https://zapier.com/blog/ai-models-on-zapier",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-22T05:00:00.000Z",
-      "excerpt": "Staying up to date on the latest AI models is like trying to keep my house vacuumed in the height of my dog's shedding season (a losing battle). New AI models drop practically every week, and it's not exactly obvious which ones deserve a spot in your…"
-    },
-    {
-      "id": "1rsj7os",
-      "title": "Claude models: Fable vs. Opus vs. Sonnet vs. Haiku",
-      "url": "https://zapier.com/blog/claude-models",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-22T04:00:00.000Z",
-      "excerpt": "Anthropic's Claude family has four primary models: Haiku, Sonnet, Opus, and Fable. (There's also Mythos, but the general public doesn't have access to that.) All four Claude models are incredibly capable. Even the smallest model, Haiku, is better than the…"
-    },
-    {
-      "id": "1fx0amw",
-      "title": "OpenAI models: Every model (including GPT-6.3) and what it's best for",
-      "url": "https://zapier.com/blog/openai-models",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-22T04:00:00.000Z",
-      "excerpt": "Keeping track of all the new AI models getting released at the moment is practically a full-time job. The GPT-6 models were first released about two months after the GPT-5.6 series, which itself was released less than three months after GPT 5.5—you get the…"
-    },
-    {
-      "id": "htj4a9",
-      "title": "The best large language models (LLMs) in 2027",
-      "url": "https://zapier.com/blog/best-llm",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-22T04:00:00.000Z",
-      "excerpt": "Large language models (LLMs) are the AI models that power chatbots like ChatGPT and Claude, coding tools like Claude Code and Codex, and other AI features like Google's AI Answers in search and Apple Intelligence. The same kind of model can draft an email,…"
-    },
-    {
-      "id": "1ypt9c0",
-      "title": "Is MCP secure? 6 MCP security risks and how to mitigate them",
-      "url": "https://zapier.com/blog/mcp-security",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-22T00:00:00.000Z",
-      "excerpt": "Not to brag, but I read the entire terms of agreement before registering for my first email address. So it's safe to say that on a scale of 0 (recklessly carefree) to 10 (endlessly paranoid), I'm an 11. Even if you're not quite at my level, that fine-print…"
-    },
-    {
-      "id": "wven1d",
-      "title": "Elon Musk, SpaceX Donate Stock to 9.2M Kids’ Trump Accounts",
-      "url": "https://www.techrepublic.com/article/news-spacex-elon-musk-shares-trump-accounts/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T21:58:28.000Z",
-      "excerpt": "SpaceX and Elon Musk gave two shares to 9.2 million Trump Accounts. Find out who qualified, where parents can check, and how the stock gift differs from cash."
-    },
-    {
-      "id": "97dsrh",
-      "title": "Utah Ads Give Parents AI Chatbot Lines to Make a Case for Safety",
-      "url": "https://www.techrepublic.com/article/news-utah-ai-chatbot-safety-campaign/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-21T20:23:33.000Z",
-      "excerpt": "A Utah campaign dramatizes AI chatbot replies to make the case for teen safeguards. Here’s what the films show and what families and schools can check."
-    },
-    {
-      "id": "1wtqiu9",
-      "title": "Enterprises find technical debt lurking in AI-generated code",
-      "url": "https://www.ciodive.com/news/technical-debt-ai-generated-code/886497/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-21T20:23:00.000Z",
-      "excerpt": "Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian."
-    },
-    {
-      "id": "3gpeu6",
-      "title": "Church’s Texas Chicken hires Starbucks vet as CFO",
-      "url": "https://www.restaurantdive.com/news/churchs-texas-chicken-hires-marc-munson-cfo/886449/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-21T20:12:00.000Z",
-      "excerpt": "Marc Munson, who spent nearly 20 years at the coffee chain, will guide the chain’s financial strategy, business planning and investment as it returns to growth mode."
-    },
-    {
-      "id": "1c405ly",
-      "title": "Third-party access is a first-line cybersecurity priority",
-      "url": "https://www.cio.com/article/4264098/third-party-access-is-a-first-line-cybersecurity-priority.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-21T19:57:08.000Z",
-      "excerpt": "Most CIOs believe they have a handle on third-party risk — until an incident proves otherwise. It’s a blind spot that sits directly atop an organization’s most critical assets, from automation integrators linking sensors to enterprise networks in…"
     }
   ]
 }
