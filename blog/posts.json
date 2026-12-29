@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T15:45:50.543Z",
+  "updated": "2026-12-29T14:39:51.964Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,87 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "d298d3",
+      "title": "9 Best Online Business Bank Accounts in 2027",
+      "url": "https://www.techrepublic.com/article/best-online-business-bank-accounts/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T06:00:01.000Z",
+      "excerpt": "Find an online business bank account that fits how you manage your money, whether you want to earn interest on your balance or simplify bill payments."
+    },
+    {
+      "id": "1aatosc",
+      "title": "Process Street Wins Best Compliance Workflow Software Award",
+      "url": "https://www.process.st/best-compliance-workflow-software-award/",
+      "source": "Process.st",
+      "lang": "en",
+      "date": "2026-12-29T01:53:52.000Z",
+      "excerpt": "Process Street won Best Compliance Workflow Software at World Business Honors and Best Process Management Software for Small Businesses at the Global Enterprise Awards. The post Process Street Wins Best Compliance Workflow Software Award first appeared on…"
+    },
+    {
+      "id": "cbnq38",
+      "title": "Gemini’s New Cryptography Safeguards: What Researchers Need to Know",
+      "url": "https://www.techrepublic.com/article/news-google-gemini-cryptography-safeguards/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T19:11:25.000Z",
+      "excerpt": "Google is adding cryptography safeguards to Gemini Carbon and Neon. Learn which security and research tasks remain supported and what IT teams should check."
+    },
+    {
+      "id": "k6e0uu",
+      "title": "Should Companies Be Allowed to Charge You More Based on Your Data?",
+      "url": "https://www.techrepublic.com/article/news-surveillance-pricing-personal-data/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T16:58:08.000Z",
+      "excerpt": "New York’s veto reignites the debate over surveillance pricing. Learn how personal data can influence prices and what shoppers can do to compare offers."
+    },
+    {
+      "id": "h47e87",
+      "title": "OpenAI Expands ChatGPT’s Financial Tools With GPT-6.3 Astra",
+      "url": "https://www.techrepublic.com/article/openai-expands-chatgpts-financial-tools-with-gpt-6-3-astra/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T16:36:58.000Z",
+      "excerpt": "OpenAI expands ChatGPT for Financial Services with GPT-6.3 Astra, enhanced research tools, Office integrations, and new financial data. See what's new."
+    },
+    {
+      "id": "hvplsf",
+      "title": "Atmos vs. Windows 11: What IT Teams Should Know Before Switching",
+      "url": "https://www.techrepublic.com/article/news-atmos-linux-desktop-windows-11-alternative/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T16:01:01.000Z",
+      "excerpt": "Atmos promises a lighter Windows-inspired Linux desktop. Here's what IT teams should know about its performance claims, compatibility, security, and support."
+    },
+    {
+      "id": "15i7dye",
+      "title": "Pocketalk Z Promises Offline AI Translation in 34 Languages",
+      "url": "https://www.techrepublic.com/article/news-pocketalk-z-offline-ai-translation/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T15:39:29.000Z",
+      "excerpt": "Pocketalk Z promises offline AI translation in 34 languages without Wi-Fi. Explore its planned $899 price, privacy features, and enterprise use cases."
+    },
+    {
+      "id": "1rufpzb",
+      "title": "Save Big on Microsoft Project 2024 While Codes Last",
+      "url": "https://www.techrepublic.com/article/microsoft-project-professional-2024-for-windows/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T15:30:37.000Z",
+      "excerpt": "Whether you’re a business leader or professional, this project management tool will streamline your workdays."
+    },
+    {
+      "id": "15il19d",
+      "title": "Get Secure Cloud Storage on a 2TB Lifetime Plan with Internxt for $190",
+      "url": "https://www.techrepublic.com/article/internxt-cloud-storage-lifetime-subscription-2tb-plan/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-28T15:00:45.000Z",
+      "excerpt": "This secure storage platform uses open source code, zero-knowledge file systems, and end-to-end encryption to keep your online data truly private."
     },
     {
       "id": "1tm85s9",
@@ -819,87 +900,6 @@
       "lang": "en",
       "date": "2026-12-22T14:11:49.000Z",
       "excerpt": "The new rules, modeled on similar regulations governing retailers, are meant to give workers more predictable schedules and reduce “clopening” shifts."
-    },
-    {
-      "id": "1oustn2",
-      "title": "SmilePlanet Unveils ROCCO Series",
-      "url": "https://www.techrepublic.com/article/smileplanet-unveils-rocco-series/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T14:06:40.000Z",
-      "excerpt": "SmilePlanet has unveiled its ROCCO series, a personality-based AI companion device designed specifically for adults aged 18 and over. The series features four customizable characters with distinct facial expressions and conversational styles."
-    },
-    {
-      "id": "gt8mg1",
-      "title": "Cancel Microsoft 365 and Get Microsoft Office for Life for $40",
-      "url": "https://www.techrepublic.com/article/microsoft-office-2024-professional-plus-lifetime/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T14:00:57.000Z",
-      "excerpt": "Microsoft 365 costs $99.99/year, but Microsoft Office Pro gives you the same apps for life for only $39.97."
-    },
-    {
-      "id": "11wvnjs",
-      "title": "DHL Supply Chain ramps up robot use during peak season",
-      "url": "https://www.supplychaindive.com/news/dhl-supply-chain-ramps-up-robot-use-during-peak-season/886470/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-22T14:00:00.000Z",
-      "excerpt": "The contract logistics provider has kept holiday hiring consistent the past few years by having robots shoulder more of the workload."
-    },
-    {
-      "id": "10ikbxg",
-      "title": "The AI bill comes due in 2027, and changes everything",
-      "url": "https://www.cio.com/article/4264045/the-ai-bill-comes-due-in-2027-and-changes-everything.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-22T12:02:11.000Z",
-      "excerpt": "Investors took aim at AI stocks in recent weeks, and CIOs will put the same scrutiny to AI budgets in 2027. Gartner predicts AI spend will more than double by 2030. But while “tokenmaxxing” had a hot minute in 2026, ROI from AI investments will rule the next…"
-    },
-    {
-      "id": "1silrqc",
-      "title": "How AI shaped retailer operations, customer relationships in 2026",
-      "url": "https://www.ciodive.com/news/ai-shaped-retailer-operations-customer-relationships-2026/886478/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-22T12:00:00.000Z",
-      "excerpt": "From personalized shopping assistants to modernizing internal workflows, the biggest names in retail sought to find their footing with AI this year."
-    },
-    {
-      "id": "gzxl93",
-      "title": "The AI Change Radar for governing your portfolio and scaling value",
-      "url": "https://www.cio.com/article/4264031/the-ai-change-radar-for-governing-your-portfolio-and-scaling-value.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-22T11:01:56.000Z",
-      "excerpt": "AI now tests executive judgment: leaders must turn investment into measurable performance without scaling initiatives the organization cannot adopt or sustain. Yet technology, finance, risk, operations and workforce reviews often remain siloed, obscuring…"
-    },
-    {
-      "id": "du7eyk",
-      "title": "The AI rush is over",
-      "url": "https://www.cio.com/article/4263240/the-ai-rush-is-over.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-22T10:03:57.000Z",
-      "excerpt": "Many IT leaders have put the brakes on the mad rush to roll out AI tools, as they shift their priorities to security, compliance, and data control rather than pushing out as many AI pilots as their organizations can handle. Although overall AI spending isn’t…"
-    },
-    {
-      "id": "47yiws",
-      "title": "Why AI has elevated business process management to the C-suite",
-      "url": "https://www.cio.com/article/4264021/why-ai-has-elevated-business-process-management-to-the-c-suite.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-22T10:01:53.000Z",
-      "excerpt": "For much of the past three decades, business process management has occupied a relatively modest place in corporate strategy. It has been important, certainly, but largely the domain of operational excellence teams, IT departments and specialists responsible…"
-    },
-    {
-      "id": "13sc272",
-      "title": "AI vendor dependence: Why the model is the wrong layer to rely on",
-      "url": "https://www.cio.com/article/4263935/ai-vendor-dependence-why-the-model-is-the-wrong-layer-to-rely-on.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-22T09:02:40.000Z",
-      "excerpt": "CIOs are evaluating AI vendors on the wrong layer. I see technology leaders putting enormous energy into weighing vendors and deciding which AI model is best. That energy is misplaced. Models converge and get swapped quarterly, which makes them the least…"
     }
   ]
 }
