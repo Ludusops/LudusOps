@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:39:51.964Z",
+  "updated": "2026-12-30T13:46:54.743Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,123 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1hcpmr2",
+      "title": "5 AI lessons to leverage in 2027",
+      "url": "https://www.cio.com/article/4263832/5-ai-lessons-to-leverage-in-2027.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-30T10:02:29.000Z",
+      "excerpt": "The main pursuits going into next year are fine-tuning how AI can see a job through from start to finish, which pilots are working well enough to expand, and achieving peace of mind with free-range agents. Here, IT experts elaborate on five points to…"
+    },
+    {
+      "id": "xbgup0",
+      "title": "IT jobs report: AI and ML skills still calling the shots",
+      "url": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-30T10:00:00.000Z",
+      "excerpt": "November saw a slight drop in tech job postings, with data from the Dice November 2026 Jobs Report showing a 24% month-over-month decline following a 4% increase in October’s reporting. While this trend appears widespread, reflected across the top 10 states…"
+    },
+    {
+      "id": "1nunsso",
+      "title": "US AI Chip Bill Set to Become Law: What IT Teams Should Check",
+      "url": "https://www.techrepublic.com/article/news-us-ai-chip-export-controls-apac-china/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T19:08:51.000Z",
+      "excerpt": "New US AI chip export restrictions are set to become law Jan. 1. Here’s what IT teams should check about GPU procurement, cloud access, and suppliers."
+    },
+    {
+      "id": "1o7tcek",
+      "title": "OPPO A7 Ultra vs. Redmi Note 18 Pro Max: Is a 12,000mAh Battery Worth the Extra Cost?",
+      "url": "https://www.techrepublic.com/article/news-oppo-a7-ultra-vs-redmi-note-18-pro-max-china-apac/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T19:06:20.000Z",
+      "excerpt": "Compare OPPO A7 Ultra and Redmi Note 18 Pro Max in China: battery capacity, charging, launch prices and the trade-offs that matter before you buy."
+    },
+    {
+      "id": "r65y25",
+      "title": "China’s Draft AI Law: Four Checks IT Teams Can Make Now",
+      "url": "https://www.techrepublic.com/article/news-draft-ai-law-it-checks-apac-china/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T19:03:58.000Z",
+      "excerpt": "China’s draft AI law proposes lifecycle safety oversight. Explore four practical checks IT teams can make now to prepare for potential regulatory changes."
+    },
+    {
+      "id": "lfty92",
+      "title": "Codex Cloud Enables iOS App Previews: Four Checks for IT Teams",
+      "url": "https://www.techrepublic.com/article/news-codex-cloud-iphone-ipad-app-previews/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T18:58:20.000Z",
+      "excerpt": "OpenAI's Codex Cloud previews iPhone and iPad apps without a Mac. Learn what IT teams should check before building, signing and deploying native apps."
+    },
+    {
+      "id": "1lkhqda",
+      "title": "When Local AI Needs Cloud Help, What Should Leave Your PC? Ollama Co-Founder Weighs In",
+      "url": "https://www.techrepublic.com/article/local-ai-cloud-handoff-ollama/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T18:53:43.000Z",
+      "excerpt": "Running AI on your computer can reduce reliance on cloud services. The harder question is what happens when the local model needs help."
+    },
+    {
+      "id": "1a2yqj1",
+      "title": "Windows 3.1 Source Code Turns Up on an Old IBM CD",
+      "url": "https://www.techrepublic.com/article/windows-3-1-source-code-turns-up-on-an-old-ibm-cd/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T18:49:24.000Z",
+      "excerpt": "More than three decades after its debut, Windows 3.1 is giving retro computing enthusiasts a second look under the hood."
+    },
+    {
+      "id": "1yet0vy",
+      "title": "UniUni winding down business, owes Gofo over $34M",
+      "url": "https://www.supplychaindive.com/news/uniuni-winding-down-business-owes-gofo-over-34m/886794/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-29T18:06:00.000Z",
+      "excerpt": "The parcel carrier has already ceased U.S. operations as competitor Gofo works to retrieve and deliver stranded packages."
+    },
+    {
+      "id": "194etbi",
+      "title": "Get 1 TB of secure cloud storage for just $150",
+      "url": "https://www.techrepublic.com/article/get-secure-cloud-storage/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T15:00:44.000Z",
+      "excerpt": "With lifetime access, this could be the only storage solution you need."
+    },
+    {
+      "id": "2cpsi9",
+      "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
+      "url": "https://www.cio.com/article/4265521/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-2.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-29T14:55:58.000Z",
+      "excerpt": "Attackers have breached production environment of Citrix Endpoint Management cloud service and stolen customer data, including potentially sensitive authentication information. Citrix is now urging customers to rotate credentials to mitigate risks. The…"
+    },
+    {
+      "id": "1nwg6dl",
+      "title": "Upgrade to Microsoft Windows 11 Home for Just $10",
+      "url": "https://www.techrepublic.com/article/microsoft-windows-11-home/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-29T14:30:12.000Z",
+      "excerpt": "You can now upgrade up to five computers to Microsoft Windows 11 Home for one low price and get a new sleek interface, advanced tools and enhanced security."
+    },
+    {
+      "id": "unjbpy",
+      "title": "The 12 IT outages that defined 2026",
+      "url": "https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-29T10:03:07.000Z",
+      "excerpt": "Every year has its share of IT disasters, but 2026 was the Year of the Outage. The year saw a four-and-a-half-hour halt to airline flights across the US, due to a poorly installed router, and major interruptions to other services that millions of people…"
     },
     {
       "id": "d298d3",
@@ -783,123 +900,6 @@
       "lang": "en",
       "date": "2026-12-22T17:00:00.000Z",
       "excerpt": "House lawmakers approved the Export Controls Modernization Act of 2026 in a 331-0 vote, sending it to President Donald Trump’s desk for his signature."
-    },
-    {
-      "id": "lqjfjl",
-      "title": "How c-stores are built to win with GLP-1 customers",
-      "url": "https://www.fooddive.com/news/how-c-stores-are-built-to-win-with-glp-1-customers/886554/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-22T16:24:00.000Z",
-      "excerpt": "Shoppers who take the weight loss medications are still looking for the taste and indulgence convenience retailers provide, just in slightly different formats."
-    },
-    {
-      "id": "g4rwr3",
-      "title": "General Mills innovation pays off, but company ‘must do better’",
-      "url": "https://www.fooddive.com/news/general-mills-innovation-is-paying-off-but-company-must-do-better/886521/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-22T16:00:00.000Z",
-      "excerpt": "While new products like Cheerios Protein are strong, incoming CEO Dana McNabb said the company needs to do more work to boost growth."
-    },
-    {
-      "id": "eslfcr",
-      "title": "Activist investor pushes for overhaul at Wonder bread maker",
-      "url": "https://www.fooddive.com/news/activist-investor-flowers-foods-wonder-bread-board/886552/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-22T16:00:00.000Z",
-      "excerpt": "Hestia called for Flowers Foods to refresh its board and abandon a “failed ‘better-for-you strategy’” as shares near a 20-year low."
-    },
-    {
-      "id": "ujtwz2",
-      "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
-      "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-22T15:49:37.000Z",
-      "excerpt": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved."
-    },
-    {
-      "id": "1pjz4gc",
-      "title": "Sizing up 2026: A look back at our top grocery forecasts",
-      "url": "https://www.grocerydive.com/news/grading-2026-top-grocery-trends/886263/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-22T15:43:00.000Z",
-      "excerpt": "At the start of the year, Grocery Dive predicted that retailers would see GLP-1s shift food consumption and more shopper interest in multicultural cuisine while limiting digital innovation. So how’d we do?"
-    },
-    {
-      "id": "146iy91",
-      "title": "Experts debate impact of tariffs on US manufacturing in 2026",
-      "url": "https://www.manufacturingdive.com/news/experts-dispute-impact-tariffs-us-manufacturing-reshoring-pmi/886412/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-22T15:25:00.000Z",
-      "excerpt": "Trade protections have boosted some sectors but hurt others. Other factors have contributed to the domestic manufacturing resurgence, analysts and industry representatives said."
-    },
-    {
-      "id": "1jgih48",
-      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
-      "url": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-22T15:20:00.000Z",
-      "excerpt": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target."
-    },
-    {
-      "id": "1i9s71g",
-      "title": "Port of Los Angeles: Cargo momentum expected through February",
-      "url": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-22T15:12:00.000Z",
-      "excerpt": "Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said."
-    },
-    {
-      "id": "cwn750",
-      "title": "Meritage Hospitality Group to sell 215 Wendy’s restaurants for $90M",
-      "url": "https://www.restaurantdive.com/news/meritage-hospitality-group-sale-215-wendys-restaurants-90-million/886499/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-22T15:02:00.000Z",
-      "excerpt": "The units will be sold across three transactions, with Wendy’s buying out 163 restaurants for $53 million."
-    },
-    {
-      "id": "a63szw",
-      "title": "Get Lifetime Access to Microsoft Office 2021 for Just $25",
-      "url": "https://www.techrepublic.com/article/windows-mac-users-get-lifetime-access-to-microsoft-office-2021/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T15:00:28.000Z",
-      "excerpt": "Whether you're starting a new business venture and need Microsoft Office's help or you just want to get better organized in your personal life, it's a good time to take advantage of this deal."
-    },
-    {
-      "id": "bysbp0",
-      "title": "Hy-Vee to acquire 11 stores from family-owned grocer",
-      "url": "https://www.grocerydive.com/news/hy-vee-expansion-acquisition-mkeevers-price-chopper-kansas-city/886527/",
-      "source": "Grocery Dive",
-      "lang": "en",
-      "date": "2026-12-22T14:43:45.000Z",
-      "excerpt": "The Midwest grocer plans to purchase McKeever’s 10 Price Chopper stores as well as the McKeever’s Market & Eatery."
-    },
-    {
-      "id": "itat30",
-      "title": "Price Drop: Upgrade to Windows 11 Pro for Only $10",
-      "url": "https://www.techrepublic.com/article/microsoft-windows-11-pro-deal/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T14:30:53.000Z",
-      "excerpt": "Unlock the latest user interface, enhanced security features, and new tools for hybrid and remote workers."
-    },
-    {
-      "id": "hbzo99",
-      "title": "LA Mayor extends fair work week rules to fast food",
-      "url": "https://www.restaurantdive.com/news/los-angeles-fair-workweek-fast-food-scheduling-rules/886545/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-22T14:11:49.000Z",
-      "excerpt": "The new rules, modeled on similar regulations governing retailers, are meant to give workers more predictable schedules and reduce “clopening” shifts."
     }
   ]
 }
