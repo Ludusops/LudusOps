@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:46:54.743Z",
+  "updated": "2026-12-31T13:59:08.257Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,60 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "pnb9em",
+      "title": "The bottom line on what ‘business benefit’ really means",
+      "url": "https://www.cio.com/article/4262214/the-bottom-line-on-what-business-benefit-really-means.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2026-12-31T09:31:48.000Z",
+      "excerpt": "IT leaders are subject to no end of advice about the importance of delivering business benefits with their every move. But if you’re like most IT leaders, no one has broken down what business benefit really means. Take a friend of mine who recently bemoaned…"
+    },
+    {
+      "id": "swrxy6",
+      "title": "Google Forms Shared Drive Migration: What IT Teams Should Check",
+      "url": "https://www.techrepublic.com/article/news-google-forms-shared-drive-migration-checklist/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T18:00:24.000Z",
+      "excerpt": "Learn how to move Google Forms to shared drives, preserve existing uploads, verify file permissions, and test linked spreadsheets and connected workflows."
+    },
+    {
+      "id": "z0wiuf",
+      "title": "This AI Book Generator Makes Passive Income",
+      "url": "https://www.techrepublic.com/article/youbooks-book-generator-lifetime-subscription/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T15:00:45.000Z",
+      "excerpt": "Youbooks helps professionals create non-fiction manuscripts from idea to publication in hours, not months."
+    },
+    {
+      "id": "itat30",
+      "title": "Price Drop: Upgrade to Windows 11 Pro for Only $10",
+      "url": "https://www.techrepublic.com/article/microsoft-windows-11-pro-deal/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T14:30:53.000Z",
+      "excerpt": "Unlock the latest user interface, enhanced security features, and new tools for hybrid and remote workers."
+    },
+    {
+      "id": "gt8mg1",
+      "title": "Cancel Microsoft 365 and Get Microsoft Office for Life for $40",
+      "url": "https://www.techrepublic.com/article/microsoft-office-2024-professional-plus-lifetime/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T14:00:57.000Z",
+      "excerpt": "Microsoft 365 costs $99.99/year, but Microsoft Office Pro gives you the same apps for life for only $39.97."
+    },
+    {
+      "id": "3fd1co",
+      "title": "Which AI Subscriptions Should You Renew? A Rydoo Executive Weighs In",
+      "url": "https://www.techrepublic.com/article/news-ai-subscription-renewal-rydoo-expert/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T14:00:46.000Z",
+      "excerpt": "Before renewing AI subscriptions, compare essential workflows, overlapping software, and contract costs. Rydoo’s COFO explains why usage figures alone fall short."
     },
     {
       "id": "1hcpmr2",
@@ -27,6 +81,33 @@
       "lang": "en",
       "date": "2026-12-30T10:00:00.000Z",
       "excerpt": "November saw a slight drop in tech job postings, with data from the Dice November 2026 Jobs Report showing a 24% month-over-month decline following a 4% increase in October’s reporting. While this trend appears widespread, reflected across the top 10 states…"
+    },
+    {
+      "id": "14zmx2a",
+      "title": "7 Best Employee Self-Service Software for Small Businesses in 2027",
+      "url": "https://www.techrepublic.com/article/best-employee-self-service-software/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T09:45:15.000Z",
+      "excerpt": "The best employee self-service software lets employees handle routine HR tasks independently. Compare seven platforms based on pricing, features, and small business needs."
+    },
+    {
+      "id": "1eae9sr",
+      "title": "6 Best Free VPNs for 2027: Features & Limitations",
+      "url": "https://www.techrepublic.com/article/best-free-vpns/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T06:01:12.000Z",
+      "excerpt": "The best free VPNs for 2027 include Proton VPN, hide.me, PrivadoVPN, TunnelBear, Bitdefender, and Hotspot Shield for secure browsing and online privacy."
+    },
+    {
+      "id": "1o0ip8b",
+      "title": "10 Best Payroll Services for One Employee in 2027",
+      "url": "https://www.techrepublic.com/article/best-payroll-services-for-one-employee/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-30T06:00:31.000Z",
+      "excerpt": "Payroll services for one employee simplify wage calculations, tax filings, and payments. Compare pricing and features to find the right fit for your business."
     },
     {
       "id": "1nunsso",
@@ -819,87 +900,6 @@
       "lang": "en",
       "date": "2026-12-22T20:41:00.000Z",
       "excerpt": "The closures spanned multiple states, including Florida, North Carolina and Georgia, and are meant to provide long-term stability for the company."
-    },
-    {
-      "id": "mfcian",
-      "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "url": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
-      "source": "Food Dive",
-      "lang": "en",
-      "date": "2026-12-22T20:19:00.000Z",
-      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies."
-    },
-    {
-      "id": "puibub",
-      "title": "SAP sets out to boost AI capabilities with Pigment acquisition",
-      "url": "https://www.ciodive.com/news/sap-aims-aquire-pigment/886633/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-22T20:01:46.000Z",
-      "excerpt": "After shoring up its cloud offerings, the ERP giant has been working to hone its enterprise AI strategy as the software market evolves."
-    },
-    {
-      "id": "15gbsxw",
-      "title": "Amazon Lets Instinct AI Agent Recommend Products but Keeps Checkout to Itself",
-      "url": "https://www.techrepublic.com/article/news-amazon-instinct-ai-shopping-checkout/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T18:33:44.000Z",
-      "excerpt": "Amazon product recommendations now appear in Instinct chats for US users. Here’s what works without linking an account and where checkout happens."
-    },
-    {
-      "id": "1yow5o0",
-      "title": "AI ruled tech investments for financial services firms in 2026",
-      "url": "https://www.ciodive.com/news/ai-ruled-tech-investments-financial-services-firms-2026/886604/",
-      "source": "CIO Dive",
-      "lang": "en",
-      "date": "2026-12-22T18:23:15.000Z",
-      "excerpt": "In the wake of widespread adoption efforts, rising costs associated with the technology led IT leaders to lean on model routing to control spend."
-    },
-    {
-      "id": "f9mmuo",
-      "title": "Xteink X4 Pro vs Kindle: Which E-Reader Should You Buy?",
-      "url": "https://www.techrepublic.com/article/news-xteink-x4-pro-vs-kindle/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T18:22:48.000Z",
-      "excerpt": "Compare the Xteink X4 Pro and 2026 Kindle on US prices, screen size, and book transfers. See which fits your commute, Kindle purchases, or library loans."
-    },
-    {
-      "id": "6cbpz3",
-      "title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
-      "url": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-22T17:34:00.000Z",
-      "excerpt": "The parcel carrier has no liquidity, a lender alleged, while its customers are struggling to recover their packages as Christmas nears."
-    },
-    {
-      "id": "18oyrtn",
-      "title": "3 Best Small Tablets: iPad Mini OLED, Lenovo Legion Tab Gen 5, and Amazon Alexa Tablet 8",
-      "url": "https://www.techrepublic.com/article/news-best-small-tablets-2026/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T17:31:06.000Z",
-      "excerpt": "Three tablets under 9 inches for three different jobs: reading and notes, Android gaming, and streaming on a budget."
-    },
-    {
-      "id": "1n3yfig",
-      "title": "iOS 27.3.1 Released: Which iPhones and iPads Should Update?",
-      "url": "https://www.techrepublic.com/article/news-ios-27-3-1-apple-iphone-ipad-security-update/",
-      "source": "TechRepublic",
-      "lang": "en",
-      "date": "2026-12-22T17:25:05.000Z",
-      "excerpt": "Apple patched an iPhone flaw that may have been used in targeted attacks. Check which iPhones and iPads need the update and how to verify it’s installed."
-    },
-    {
-      "id": "1j6f4pe",
-      "title": "Congress passes bill that tightens chip export controls",
-      "url": "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-22T17:00:00.000Z",
-      "excerpt": "House lawmakers approved the Export Controls Modernization Act of 2026 in a 331-0 vote, sending it to President Donald Trump’s desk for his signature."
     }
   ]
 }
