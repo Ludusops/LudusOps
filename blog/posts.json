@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T13:59:08.257Z",
+  "updated": "2027-01-01T14:37:59.212Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,60 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "1xz8jdm",
+      "title": "10 AI predictions for 2027",
+      "url": "https://www.cio.com/article/3630070/12-ai-predictions-for-2025.html",
+      "source": "CIO",
+      "lang": "en",
+      "date": "2027-01-01T10:00:00.000Z",
+      "excerpt": "Knowing what the future holds is never an exact science, but here are the 10 most practical and useful, or scariest, predictions for what will happen with AI in 2027, and what CIOs should do to prepare. AI ROI has its day of reckoning AI became nearly…"
+    },
+    {
+      "id": "1u3vu9",
+      "title": "US to install 15% tariff on refined copper starting Jan. 1",
+      "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2027-01-01T00:43:00.000Z",
+      "excerpt": "The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, per a proclamation signed Wednesday."
+    },
+    {
+      "id": "ng4m09",
+      "title": "Trump hikes tariffs on cars, auto parts from Canada",
+      "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+      "source": "Supply Chain Dive",
+      "lang": "en",
+      "date": "2026-12-31T23:24:49.000Z",
+      "excerpt": "The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation signed Thursday."
+    },
+    {
+      "id": "1i4afpb",
+      "title": "Get 50+ AI Models for Life in One Plan for $28",
+      "url": "https://www.techrepublic.com/article/askanymodel-ai-lifetime-subscription/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-31T15:00:46.000Z",
+      "excerpt": "Cancel your individual AI subscriptions and get lifetime access to 50+ models for only $27.97 (reg. $499) with code GET12."
+    },
+    {
+      "id": "195v263",
+      "title": "This 20TB Cloud Storage Lifetime Subscription is on Sale for $315",
+      "url": "https://www.techrepublic.com/article/scramble-cloud-storage-lifetime-subscription/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-31T14:30:57.000Z",
+      "excerpt": "Instead of paying iCloud or Dropbox more every month, get a 20TB cloud storage that stays with you for life."
+    },
+    {
+      "id": "1p32rhm",
+      "title": "Why Outlook Shared Mailbox Replies Go Missing and How to Fix Them",
+      "url": "https://www.techrepublic.com/article/news-outlook-shared-mailbox-missing-replies-fix/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-31T14:00:58.000Z",
+      "excerpt": "Learn why Outlook shared mailbox replies go missing from Sent Items, how to configure Microsoft 365, and how to verify that teammates can see sent replies."
     },
     {
       "id": "pnb9em",
@@ -846,60 +900,6 @@
       "lang": "en",
       "date": "2026-12-23T05:00:00.000Z",
       "excerpt": "I talk to AI a lot. Sometimes, I use it for mundane tasks like setting cooking timers or dictating texts. Other times, I use it to settle 20-minute arguments with my friends about whether the rice or the fish is the most important part of sushi (it's the…"
-    },
-    {
-      "id": "1nz4evu",
-      "title": "SAP is buying French AI firm Pigment, will make it ‘SAP’s enterprise planning platform of choice’",
-      "url": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
-      "source": "CIO",
-      "lang": "en",
-      "date": "2026-12-23T01:53:13.000Z",
-      "excerpt": "SAP on Tuesday announced what amounts to a deal to acquire 7-year-old French AI-powered financial planning vendor Pigment, with stated plans to position Pigment’s offerings as SAP’s enterprise planning centerpiece. Pigment, backed by Nvidia among others, has…"
-    },
-    {
-      "id": "ub7nop",
-      "title": "ClickUp vs. Asana: Which project management software should you use? [2027]",
-      "url": "https://zapier.com/blog/clickup-vs-asana",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-23T00:00:00.000Z",
-      "excerpt": "ClickUp has long branded itself as an \"everything app,\" and these days, it has 100+ products that do everything from project management to video calls. Asana, meanwhile, has always focused more on in-depth project management. While both apps have added loads…"
-    },
-    {
-      "id": "2f4f2o",
-      "title": "MCP vs. CLI: What's the difference?",
-      "url": "https://zapier.com/blog/mcp-vs-cli",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-23T00:00:00.000Z",
-      "excerpt": "A blinking cursor on a black screen isn't my idea of a welcoming place. But AI agents can now write and run the commands for me, which is what emboldened me to venture into the (quite literally) dark world of code. That's how I found myself at the…"
-    },
-    {
-      "id": "1u6niy5",
-      "title": "Krispy Kreme refranchises Canada business for $60M",
-      "url": "https://www.restaurantdive.com/news/krispy-kreme-doughnuts-refranchises-canada-obelysk/886600/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-22T21:13:00.000Z",
-      "excerpt": "The doughnut chain is still looking to sell its Mexico, U.K., Ireland and New Zealand businesses as it works to reduce liabilities on its balance sheet."
-    },
-    {
-      "id": "h19qpr",
-      "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
-      "url": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
-      "source": "Supply Chain Dive",
-      "lang": "en",
-      "date": "2026-12-22T20:52:00.000Z",
-      "excerpt": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability."
-    },
-    {
-      "id": "1iaxjzp",
-      "title": "Ruby Tuesday closed 60 units this year",
-      "url": "https://www.restaurantdive.com/news/ruby-tuesday-closes-60-restaurants-2026/886601/",
-      "source": "Restaurant Dive",
-      "lang": "en",
-      "date": "2026-12-22T20:41:00.000Z",
-      "excerpt": "The closures spanned multiple states, including Florida, North Carolina and Georgia, and are meant to provide long-term stability for the company."
     }
   ]
 }
