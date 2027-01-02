@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:37:59.212Z",
+  "updated": "2027-01-02T13:10:09.425Z",
   "posts": [
     {
       "id": "18vnq26",
@@ -9,6 +9,24 @@
       "lang": "en",
       "date": "2027-11-10T05:00:00.000Z",
       "excerpt": "I've been using Notion to take notes and organize my life for a few years now. As you might expect with a popular app like Notion, there are quite a few alternatives these days. Superhuman Docs (formerly known as Coda) might be the clearest 1:1 substitute for…"
+    },
+    {
+      "id": "be8n0b",
+      "title": "4K Monitor Stuck at 30Hz: What to Check Before Buying New Gear",
+      "url": "https://www.techrepublic.com/article/news-4k-monitor-stuck-30hz-fix/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2027-01-01T14:00:12.000Z",
+      "excerpt": "Learn why a 4K monitor may be stuck at 30Hz and how to check Windows and Mac display settings, cables, ports, and docks before replacing your hardware."
+    },
+    {
+      "id": "1ptrc68",
+      "title": "Dexcom Coverage Changes Jan. 1: What to Check Before Your Next Refill",
+      "url": "https://www.techrepublic.com/article/news-dexcom-coverage-changes-january-2027/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2027-01-01T12:00:14.000Z",
+      "excerpt": "Some CVS Caremark and Aetna plans change Dexcom coverage Jan. 1. Check your exact sensor, medical benefit, and exception options before your next refill."
     },
     {
       "id": "1xz8jdm",
@@ -36,6 +54,15 @@
       "lang": "en",
       "date": "2026-12-31T23:24:49.000Z",
       "excerpt": "The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation signed Thursday."
+    },
+    {
+      "id": "kw971g",
+      "title": "Moving iCloud Photos to Google Photos? Check What Won’t Transfer",
+      "url": "https://www.techrepublic.com/article/news-move-icloud-photos-google-photos/",
+      "source": "TechRepublic",
+      "lang": "en",
+      "date": "2026-12-31T15:22:59.000Z",
+      "excerpt": "Your photos may make the move to Google Photos, but their original versions, Live Photo motion and album details may be left behind."
     },
     {
       "id": "1i4afpb",
@@ -873,33 +900,6 @@
       "lang": "en",
       "date": "2026-12-23T10:00:00.000Z",
       "excerpt": "For their year-end hansei, the authors asked their AI assistants to go through their own 2026 records and find where their thinking had really changed. Then they sat down together to work out what the AI got right (and what it missed)."
-    },
-    {
-      "id": "1ilve1i",
-      "title": "[Podcast] From Telemetry to Intelligence: The Data Layer for Industrial AI",
-      "url": "https://www.manufacturingdive.com/spons/podcast-from-telemetry-to-intelligence-the-data-layer-for-industrial-ai/833757/",
-      "source": "Manufacturing Dive",
-      "lang": "en",
-      "date": "2026-12-23T09:25:27.000Z",
-      "excerpt": "Explore how manufacturers can scale industrial data systems while maintaining database performance, speed, and cost efficiency."
-    },
-    {
-      "id": "122ecko",
-      "title": "The best IT automation software in 2027",
-      "url": "https://zapier.com/blog/it-automation-software",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-23T05:00:00.000Z",
-      "excerpt": "The list of mind-numbing IT chores like basic server management and ticketing that we'd gladly hand over to a robot is endless. IT automation software is built for this: it streamlines your IT department and eliminates the things you don't want to do—because…"
-    },
-    {
-      "id": "y3x614",
-      "title": "The 6 best AI voice assistants in 2027",
-      "url": "https://zapier.com/blog/ai-voice-assistants",
-      "source": "Zapier",
-      "lang": "en",
-      "date": "2026-12-23T05:00:00.000Z",
-      "excerpt": "I talk to AI a lot. Sometimes, I use it for mundane tasks like setting cooking timers or dictating texts. Other times, I use it to settle 20-minute arguments with my friends about whether the rice or the fish is the most important part of sushi (it's the…"
     }
   ]
 }
